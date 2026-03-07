@@ -1,4 +1,5 @@
 import { AboutSection } from "@/components/about-section";
+import { BioSection } from "@/components/bio-section";
 import { ContactSection } from "@/components/contact-section";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
@@ -14,6 +15,7 @@ export default function Home() {
       <Header />
       <HeroSection />
       <AboutSection />
+      <BioSection />
       <PortfolioSection />
       <InsightsSection />
       <ContactSection />

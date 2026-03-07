@@ -47,26 +47,26 @@ export function HeroSection() {
               </a>
             </div>
           </div>
-          <div className="rounded-[2rem] border border-white/10 bg-[rgba(17,17,17,0.76)] p-8 text-white shadow-card backdrop-blur-sm">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-white/60">
+          <div className="rounded-[2rem] border border-white/35 bg-[rgba(255,255,255,0.88)] p-8 text-ink shadow-card backdrop-blur-sm">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#7e5a1f]">
               Built for real programs
             </p>
             <div className="mt-8 space-y-8">
               <div>
-                <p className="text-4xl font-bold tracking-[-0.04em] text-white">Every level</p>
-                <p className="mt-2 text-sm leading-6 text-white/70">
+                <p className="text-4xl font-bold tracking-[-0.04em] text-ink">Every level</p>
+                <p className="mt-2 text-sm leading-6 text-steel">
                   Middle school, high school, competitive finalists, and growing programs alike.
                 </p>
               </div>
               <div>
-                <p className="text-4xl font-bold tracking-[-0.04em] text-white">Teacher-first</p>
-                <p className="mt-2 text-sm leading-6 text-white/70">
+                <p className="text-4xl font-bold tracking-[-0.04em] text-ink">Teacher-first</p>
+                <p className="mt-2 text-sm leading-6 text-steel">
                   Collaboration that supports your season, your students, and your larger design goals.
                 </p>
               </div>
               <div>
-                <p className="text-4xl font-bold tracking-[-0.04em] text-white">Substance-led</p>
-                <p className="mt-2 text-sm leading-6 text-white/70">
+                <p className="text-4xl font-bold tracking-[-0.04em] text-ink">Substance-led</p>
+                <p className="mt-2 text-sm leading-6 text-steel">
                   Clear orchestration, real educational value, and writing shaped around your ensemble&apos;s voice.
                 </p>
               </div>
@@ -77,21 +77,12 @@ export function HeroSection() {
           {proofMetrics.map((metric) => (
             <div
               key={metric.value}
-              className="rounded-[1.5rem] border border-white/10 bg-white/12 px-5 py-5 backdrop-blur-sm"
+              className="rounded-[1.5rem] border border-white/35 bg-white/80 px-5 py-5 backdrop-blur-sm"
             >
-              <p className="text-lg font-bold tracking-[-0.03em] text-white">{metric.value}</p>
-              <p className="mt-2 text-sm leading-6 text-white/72">{metric.label}</p>
+              <p className="text-lg font-bold tracking-[-0.03em] text-ink">{metric.value}</p>
+              <p className="mt-2 text-sm leading-6 text-steel">{metric.label}</p>
             </div>
           ))}
-        </div>
-        <div className="pointer-events-none absolute bottom-8 right-8 hidden h-40 w-56 overflow-hidden rounded-[1.5rem] border border-white/15 shadow-card lg:block">
-          <Image
-            src="/field-2.png"
-            alt="Wide view of football field at sunrise"
-            fill
-            className="object-cover"
-          />
-          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(17,17,17,0.08),rgba(17,17,17,0.22))]" />
         </div>
         </div>
       </div>

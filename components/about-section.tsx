@@ -31,11 +31,11 @@ export function AboutSection() {
               <p className="text-base leading-7 text-steel">{point}</p>
             </article>
           ))}
-          <article className="rounded-[1.75rem] bg-[linear-gradient(160deg,#1a1a1a,#26352a)] p-7 text-white shadow-card">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#f1c97f]">
+          <article className="rounded-[1.75rem] border border-white/12 bg-[linear-gradient(160deg,rgba(255,255,255,0.9),rgba(239,244,239,0.92))] p-7 text-ink shadow-card">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#7e5a1f]">
               Mark Saenz
             </p>
-            <blockquote className="mt-8 text-xl font-semibold leading-8 tracking-[-0.03em]">
+            <blockquote className="mt-8 text-xl font-semibold leading-8 tracking-[-0.03em] text-ink">
               &quot;My goal is to unlock what&apos;s special about your students and help your
               band thrive together.&quot;
             </blockquote>

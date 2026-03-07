@@ -44,32 +44,32 @@ export function ContactSection() {
   return (
     <section
       id="contact"
-      className="border-t border-black/5 bg-[linear-gradient(145deg,#111111,#1a251d)] px-6 py-20 text-white lg:px-8 lg:py-28"
+      className="border-t border-black/5 bg-[linear-gradient(145deg,rgba(255,255,255,0.82),rgba(239,244,239,0.88))] px-6 py-20 text-ink lg:px-8 lg:py-28"
     >
       <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[0.8fr_1.2fr]">
         <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.24em] text-white/60">
+          <p className="text-sm font-semibold uppercase tracking-[0.24em] text-steel">
             Contact
           </p>
           <h2 className="mt-4 text-4xl font-bold tracking-[-0.04em] sm:text-5xl">
             Let&apos;s Connect
           </h2>
-          <p className="mt-6 max-w-xl text-lg leading-8 text-white/72">
+          <p className="mt-6 max-w-xl text-lg leading-8 text-steel">
             Ready to elevate your percussion? Or just want to trade ideas? Let&apos;s
             talk-no pressure, just professional conversation.
           </p>
           <a
             href={`mailto:${CONTACT_EMAIL}`}
-            className="mt-6 inline-flex text-sm font-semibold text-[#f1c97f] underline decoration-[#f1c97f]/30 underline-offset-4 transition hover:decoration-[#f1c97f]"
+            className="mt-6 inline-flex text-sm font-semibold text-[#7e5a1f] underline decoration-[#f1c97f]/50 underline-offset-4 transition hover:decoration-[#c08c2e]"
           >
             {CONTACT_EMAIL}
           </a>
         </div>
-        <div className="rounded-[2rem] border border-white/10 bg-white/6 p-8 backdrop-blur-sm shadow-card">
+        <div className="rounded-[2rem] border border-black/5 bg-white/80 p-8 backdrop-blur-sm shadow-card">
           <form className="space-y-6" onSubmit={handleSubmit}>
             <div className="grid gap-6 md:grid-cols-2">
               <label className="block">
-                <span className="mb-2 block text-sm font-medium text-white/80">Name</span>
+                <span className="mb-2 block text-sm font-medium text-steel">Name</span>
                 <input
                   required
                   type="text"
@@ -77,11 +77,11 @@ export function ContactSection() {
                   onChange={(event) =>
                     setFormState((current) => ({ ...current, name: event.target.value }))
                   }
-                  className="w-full rounded-2xl border border-white/10 bg-white/10 px-4 py-3 text-white outline-none transition placeholder:text-white/35 focus:border-white/40"
+                  className="w-full rounded-2xl border border-black/10 bg-white px-4 py-3 text-ink outline-none transition placeholder:text-steel/45 focus:border-[#c08c2e]"
                 />
               </label>
               <label className="block">
-                <span className="mb-2 block text-sm font-medium text-white/80">
+                <span className="mb-2 block text-sm font-medium text-steel">
                   School / Program
                 </span>
                 <input
@@ -90,12 +90,12 @@ export function ContactSection() {
                   onChange={(event) =>
                     setFormState((current) => ({ ...current, school: event.target.value }))
                   }
-                  className="w-full rounded-2xl border border-white/10 bg-white/10 px-4 py-3 text-white outline-none transition placeholder:text-white/35 focus:border-white/40"
+                  className="w-full rounded-2xl border border-black/10 bg-white px-4 py-3 text-ink outline-none transition placeholder:text-steel/45 focus:border-[#c08c2e]"
                 />
               </label>
             </div>
             <label className="block">
-              <span className="mb-2 block text-sm font-medium text-white/80">Email</span>
+              <span className="mb-2 block text-sm font-medium text-steel">Email</span>
               <input
                 required
                 type="email"
@@ -103,11 +103,11 @@ export function ContactSection() {
                 onChange={(event) =>
                   setFormState((current) => ({ ...current, email: event.target.value }))
                 }
-                className="w-full rounded-2xl border border-white/10 bg-white/10 px-4 py-3 text-white outline-none transition placeholder:text-white/35 focus:border-white/40"
+                className="w-full rounded-2xl border border-black/10 bg-white px-4 py-3 text-ink outline-none transition placeholder:text-steel/45 focus:border-[#c08c2e]"
               />
             </label>
             <label className="block">
-              <span className="mb-2 block text-sm font-medium text-white/80">
+              <span className="mb-2 block text-sm font-medium text-steel">
                 Tell me about your needs, challenges, or ideas
               </span>
               <textarea
@@ -117,7 +117,7 @@ export function ContactSection() {
                 onChange={(event) =>
                   setFormState((current) => ({ ...current, message: event.target.value }))
                 }
-                className="w-full rounded-[1.5rem] border border-white/10 bg-white/10 px-4 py-3 text-white outline-none transition placeholder:text-white/35 focus:border-white/40"
+                className="w-full rounded-[1.5rem] border border-black/10 bg-white px-4 py-3 text-ink outline-none transition placeholder:text-steel/45 focus:border-[#c08c2e]"
               />
             </label>
             <button
@@ -127,7 +127,7 @@ export function ContactSection() {
               Connect with Mark
             </button>
           </form>
-          <p className="mt-6 max-w-2xl text-sm leading-6 text-white/60">
+          <p className="mt-6 max-w-2xl text-sm leading-6 text-steel">
             Every inquiry is confidential, and I reply personally. Even if my
             schedule is full, I&apos;ll do my best to help or point you in the right
             direction.

@@ -22,6 +22,12 @@ export function Header() {
               {item.label}
             </a>
           ))}
+          <a
+            href="#bio"
+            className="text-sm font-medium text-steel transition-colors hover:text-ink"
+          >
+            Bio
+          </a>
         </nav>
         <a
           href="#contact"

@@ -13,22 +13,34 @@ export const differencePoints = [
 
 export const testimonials = [
   {
-    name: "[Name]",
-    school: "[School]",
-    quote:
-      "[Quote] A short testimonial about clarity, collaboration, and how the book fit the students well.",
+    name: "Cleveland High School",
+    school: "Albuquerque, NM",
+    quote: "",
   },
   {
-    name: "[Name]",
-    school: "[School]",
-    quote:
-      "[Quote] A short testimonial about musical growth, confidence, and the impact on the full ensemble.",
+    name: "Andress High School",
+    school: "El Paso, TX",
+    quote: "",
   },
   {
-    name: "[Name]",
-    school: "[School]",
-    quote:
-      "[Quote] A short testimonial about responsiveness, trust, and the value of a true design partner.",
+    name: "Coronado High School",
+    school: "El Paso, TX",
+    quote: "",
+  },
+  {
+    name: "Chapin High School",
+    school: "El Paso, TX",
+    quote: "",
+  },
+  {
+    name: "Montwood High School",
+    school: "El Paso, TX",
+    quote: "",
+  },
+  {
+    name: "Santa Teresa High School",
+    school: "Santa Teresa, NM",
+    quote: "",
   },
 ];
 
@@ -54,4 +66,10 @@ export const proofMetrics = [
   { value: "BOA / UIL", label: "Experience across major Texas and national pathways" },
   { value: "All Levels", label: "Writing scaled for developing and elite programs alike" },
   { value: "Teacher-Led", label: "Partnership built around director clarity and support" },
+];
+
+export const bioParagraphs = [
+  "Mark Saenz is the Instrumental Music Facilitator for the El Paso Independent School District and a longtime educator, arranger, and percussion specialist serving programs across Texas and New Mexico.",
+  "He earned both his bachelor's and master's degrees in Music Education from New Mexico State University. He began his teaching career at Coronado High School as an assistant director in 2001 and later became Director of Bands, helping lead the program to appearances at the UIL State Marching Band Contest, the TMEA State Honor Band Finals, and recognition as New Mexico State Tournament of Bands Grand Champions.",
+  "In addition to his work as an educator and consultant, Saenz performs with the El Paso Symphony Orchestra and other ensembles in the El Paso area.",
 ];
