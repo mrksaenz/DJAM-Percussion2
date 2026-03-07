@@ -16,6 +16,8 @@ const initialFormState: FormState = {
   message: "",
 };
 
+const CONTACT_EMAIL = "msaenz@aspiretechdev.com";
+
 export function ContactSection() {
   const [formState, setFormState] = useState<FormState>(initialFormState);
 
@@ -36,7 +38,7 @@ export function ContactSection() {
       ].join("\n"),
     );
 
-    window.location.href = `mailto:msaenz@aspiretechdev.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
   };
 
   return (
@@ -56,6 +58,12 @@ export function ContactSection() {
             Ready to elevate your percussion? Or just want to trade ideas? Let&apos;s
             talk-no pressure, just professional conversation.
           </p>
+          <a
+            href={`mailto:${CONTACT_EMAIL}`}
+            className="mt-6 inline-flex text-sm font-semibold text-white underline decoration-white/25 underline-offset-4 transition hover:decoration-white"
+          >
+            {CONTACT_EMAIL}
+          </a>
         </div>
         <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8 backdrop-blur-sm">
           <form className="space-y-6" onSubmit={handleSubmit}>
