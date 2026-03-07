@@ -1,12 +1,22 @@
+import Image from "next/image";
 import { testimonials } from "@/lib/content";
 
 export function PortfolioSection() {
   return (
     <section
       id="portfolio"
-      className="border-t border-black/5 bg-white/60 px-6 py-20 lg:px-8 lg:py-28"
+      className="relative overflow-hidden border-t border-black/5 bg-white/60 px-6 py-20 lg:px-8 lg:py-28"
     >
-      <div className="mx-auto max-w-6xl">
+      <div aria-hidden="true" className="absolute inset-0">
+        <Image
+          src="/field-2.png"
+          alt=""
+          fill
+          className="object-cover object-center opacity-[0.16]"
+        />
+        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(255,255,255,0.88),rgba(245,244,239,0.96))]" />
+      </div>
+      <div className="relative mx-auto max-w-6xl">
         <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.24em] text-steel">
