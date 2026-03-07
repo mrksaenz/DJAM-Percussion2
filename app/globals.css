@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.95), rgba(245, 244, 239, 0.92) 36%, rgba(236, 233, 225, 0.85) 100%);
+  color: #111111;
+  font-family: var(--font-sans), sans-serif;
+}
+
+::selection {
+  background: #111111;
+  color: #f5f4ef;
+}
