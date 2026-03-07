@@ -32,7 +32,7 @@ export function HeroSection() {
             <h2 className="mt-6 max-w-3xl text-2xl font-semibold tracking-[-0.04em] text-white sm:text-3xl lg:text-[2.55rem]">
               Elite Marching Percussion Arranging
             </h2>
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-white/78 sm:text-xl">
+            <p className="mt-6 max-w-2xl text-lg leading-8 text-white sm:text-xl">
               Custom battery &amp; front ensemble books for every level, unwavering
               quality, individualized for your program&apos;s unique sound.
             </p>
@@ -81,10 +81,10 @@ export function HeroSection() {
           {proofMetrics.map((metric) => (
             <div
               key={metric.value}
-              className="rounded-[1.5rem] border border-white/35 bg-white/82 px-5 py-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.75)] backdrop-blur-sm"
+              className="rounded-[1.5rem] border border-white/35 bg-white/14 px-5 py-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.3)] backdrop-blur-sm"
             >
-              <p className="text-lg font-bold tracking-[-0.03em] text-ink">{metric.value}</p>
-              <p className="mt-2 text-sm leading-6 text-steel">{metric.label}</p>
+              <p className="text-lg font-bold tracking-[-0.03em] text-white">{metric.value}</p>
+              <p className="mt-2 text-sm leading-6 text-white/82">{metric.label}</p>
             </div>
           ))}
         </div>
