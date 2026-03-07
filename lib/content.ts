@@ -69,7 +69,9 @@ export const proofMetrics = [
 ];
 
 export const bioParagraphs = [
-  "Mark Saenz is the Instrumental Music Facilitator for the El Paso Independent School District and a longtime educator, arranger, and percussion specialist serving programs across Texas and New Mexico.",
-  "He earned both his bachelor's and master's degrees in Music Education from New Mexico State University. He began his teaching career at Coronado High School as an assistant director in 2001 and later became Director of Bands, helping lead the program to appearances at the UIL State Marching Band Contest, the TMEA State Honor Band Finals, and recognition as New Mexico State Tournament of Bands Grand Champions.",
-  "In addition to his work as an educator and consultant, Saenz performs with the El Paso Symphony Orchestra and other ensembles in the El Paso area.",
+  "Mark Saenz is the Instrumental Music Facilitator for the El Paso Independent School District. He received his Bachelor's and Master's degrees in Music Education from New Mexico State University.",
+  "Mr. Saenz began his teaching journey at Coronado High School in 2001, serving as Assistant Director before assuming the role of Director of Bands in 2012. During his eighteen-year tenure, the Coronado Band achieved numerous accolades, including multiple appearances at the Percussive Arts Society International Convention and the UIL State Marching Band Contest. The ensemble also garnered consistent recognition in jazz band competitions and was a TMEA State Honor Band Finalist.",
+  "Mr. Saenz's experience also includes collaborations with the Rochester Patriots and the Denver Blue Knights Drum & Bugle Corps. He currently serves as an Adjunct Percussion Professor at the University of Texas at El Paso and is a tenured member of the El Paso Symphony Orchestra percussion section. His musical versatility is further evidenced by performances with touring Broadway productions such as Beautiful and Wicked.",
+  "An active participant in the music community, Mr. Saenz is a sought-after clinician, adjudicator, and mentor. He holds memberships in the Texas Bandmasters Association, Texas Music Educators Association, Texas Fine Arts Administrators Association, and is a member of the Phi Beta Mu, International Band Fraternity Alpha Chapter.",
+  "In his spare time, Mr. Saenz enjoys outdoor activities such as playing golf, running, and mountain biking. He resides in El Paso, Texas with his wife Dionne, and their three children, Jarren, Miles, and Aria.",
 ];
