@@ -69,7 +69,7 @@ export function HeroSection() {
                 </p>
               </div>
               <div>
-                <p className="text-4xl font-bold tracking-[-0.04em] text-ink">Substance-led</p>
+                <p className="text-4xl font-bold tracking-[-0.04em] text-ink">Tailored for you</p>
                 <p className="mt-2 text-sm leading-6 text-steel">
                   Clear orchestration, real educational value, and writing shaped around your ensemble&apos;s voice.
                 </p>
