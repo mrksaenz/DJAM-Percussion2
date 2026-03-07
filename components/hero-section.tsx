@@ -83,8 +83,12 @@ export function HeroSection() {
               key={metric.value}
               className="rounded-[1.5rem] border border-white/35 bg-white/14 px-5 py-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.3)] backdrop-blur-sm"
             >
-              <p className="text-lg font-bold tracking-[-0.03em] text-white">{metric.value}</p>
-              <p className="mt-2 text-sm leading-6 text-white/82">{metric.label}</p>
+              <p className="text-lg font-bold tracking-[-0.03em] text-white [text-shadow:0_1px_8px_rgba(0,0,0,0.35)]">
+                {metric.value}
+              </p>
+              <p className="mt-2 text-sm leading-6 text-white [text-shadow:0_1px_10px_rgba(0,0,0,0.38)]">
+                {metric.label}
+              </p>
             </div>
           ))}
         </div>
