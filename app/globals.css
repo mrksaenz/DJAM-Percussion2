@@ -46,3 +46,16 @@ body::after {
   mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.28), transparent 40%);
   z-index: -1;
 }
+
+.section-sheen {
+  position: relative;
+}
+
+.section-sheen::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.22), transparent 30%);
+  mix-blend-mode: screen;
+}

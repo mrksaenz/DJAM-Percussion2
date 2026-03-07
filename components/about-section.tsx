@@ -23,11 +23,14 @@ export function AboutSection() {
           {differencePoints.map((point, index) => (
             <article
               key={point}
-              className="rounded-[1.75rem] border border-black/5 bg-white/80 p-7 shadow-card"
+              className="group rounded-[1.75rem] border border-black/5 bg-white/80 p-7 shadow-card transition-transform duration-300 hover:-translate-y-1"
             >
-              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#7e5a1f]">
+              <div className="mb-5 flex items-center justify-between">
+                <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#7e5a1f]">
                 0{index + 1}
-              </p>
+                </p>
+                <span className="h-2 w-2 rounded-full bg-[#4f7a5a]/50 transition-colors group-hover:bg-[#c08c2e]" />
+              </div>
               <p className="text-base leading-7 text-steel">{point}</p>
             </article>
           ))}

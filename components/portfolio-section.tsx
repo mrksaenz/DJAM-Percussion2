@@ -37,15 +37,22 @@ export function PortfolioSection() {
             {testimonials.map((testimonial, index) => (
               <article
                 key={`${testimonial.name}-${testimonial.school}`}
-                className="flex h-full flex-col rounded-[1.75rem] border border-black/5 bg-[linear-gradient(180deg,rgba(255,255,255,0.82),rgba(245,244,239,0.96))] p-7 shadow-card"
+                className="group relative flex h-full flex-col overflow-hidden rounded-[1.75rem] border border-black/5 bg-[linear-gradient(180deg,rgba(255,255,255,0.9),rgba(245,244,239,0.98))] p-7 shadow-card transition-transform duration-300 hover:-translate-y-1"
               >
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#355a41] via-[#f1c97f] to-transparent opacity-70"
+                />
                 <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#7e5a1f]">
                   Client 0{index + 1}
                 </p>
                 <p className="mt-5 text-2xl font-semibold tracking-[-0.03em] text-ink">
                   {testimonial.name}
                 </p>
-                <p className="mt-3 text-base leading-7 text-steel">{testimonial.school}</p>
+                <div className="mt-4 flex items-center gap-3">
+                  <span className="h-2 w-2 rounded-full bg-[#355a41]/60 transition-colors group-hover:bg-[#c08c2e]" />
+                  <p className="text-base leading-7 text-steel">{testimonial.school}</p>
+                </div>
               </article>
             ))}
           </div>

@@ -4,7 +4,7 @@ import { proofMetrics } from "@/lib/content";
 export function HeroSection() {
   return (
     <section className="px-6 pb-18 pt-16 lg:px-8 lg:pb-24 lg:pt-22">
-      <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2.5rem] border border-black/5 shadow-card">
+      <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2.5rem] border border-black/5 shadow-card ring-1 ring-white/25">
         <div className="absolute inset-0">
           <Image
             src="/field-1.png"
@@ -17,6 +17,10 @@ export function HeroSection() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_78%_24%,rgba(255,201,127,0.34),transparent_18%),radial-gradient(circle_at_22%_18%,rgba(63,112,76,0.18),transparent_24%)]" />
         </div>
         <div className="relative bg-[linear-gradient(135deg,rgba(255,255,255,0.08),rgba(255,255,255,0.02))] p-8 sm:p-10 lg:p-12">
+        <div className="absolute right-8 top-8 hidden items-center gap-3 rounded-full border border-white/15 bg-black/12 px-4 py-2 text-xs font-semibold uppercase tracking-[0.22em] text-white/78 backdrop-blur-sm lg:flex">
+          <span className="h-2 w-2 rounded-full bg-[#f1c97f]" />
+          Custom writing with director collaboration
+        </div>
         <div className="grid gap-12 lg:grid-cols-[1.25fr_0.75fr] lg:items-end">
           <div>
             <p className="mb-6 inline-flex rounded-full border border-[#d5b57a] bg-[#f8efdf] px-4 py-2 text-xs font-semibold uppercase tracking-[0.28em] text-[#7e5a1f]">
@@ -35,7 +39,7 @@ export function HeroSection() {
             <div className="mt-10 flex flex-col gap-4 sm:flex-row">
               <a
                 href="#contact"
-                className="inline-flex items-center justify-center rounded-full bg-ink px-7 py-3 text-sm font-semibold text-white transition hover:bg-black"
+                className="inline-flex items-center justify-center rounded-full bg-ink px-7 py-3 text-sm font-semibold text-white shadow-[0_14px_30px_rgba(17,17,17,0.22)] transition hover:bg-black"
               >
                 Let&apos;s Talk
               </a>
@@ -47,7 +51,7 @@ export function HeroSection() {
               </a>
             </div>
           </div>
-          <div className="rounded-[2rem] border border-white/35 bg-[rgba(255,255,255,0.88)] p-8 text-ink shadow-card backdrop-blur-sm">
+          <div className="rounded-[2rem] border border-white/35 bg-[rgba(255,255,255,0.9)] p-8 text-ink shadow-card backdrop-blur-sm">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#7e5a1f]">
               Built for real programs
             </p>
@@ -77,7 +81,7 @@ export function HeroSection() {
           {proofMetrics.map((metric) => (
             <div
               key={metric.value}
-              className="rounded-[1.5rem] border border-white/35 bg-white/80 px-5 py-5 backdrop-blur-sm"
+              className="rounded-[1.5rem] border border-white/35 bg-white/82 px-5 py-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.75)] backdrop-blur-sm"
             >
               <p className="text-lg font-bold tracking-[-0.03em] text-ink">{metric.value}</p>
               <p className="mt-2 text-sm leading-6 text-steel">{metric.label}</p>
