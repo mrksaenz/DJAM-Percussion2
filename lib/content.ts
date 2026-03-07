@@ -49,3 +49,9 @@ export const insightCards = [
       "Why the right percussion book depends on more than difficulty, and how the right fit can accelerate a program's trajectory.",
   },
 ];
+
+export const proofMetrics = [
+  { value: "BOA / UIL", label: "Experience across major Texas and national pathways" },
+  { value: "All Levels", label: "Writing scaled for developing and elite programs alike" },
+  { value: "Teacher-Led", label: "Partnership built around director clarity and support" },
+];

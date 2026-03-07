@@ -17,13 +17,13 @@ export function InsightsSection() {
           </p>
         </div>
         <div className="mt-12 grid gap-5 lg:grid-cols-3">
-          {insightCards.map((card) => (
+          {insightCards.map((card, index) => (
             <article
               key={card.title}
-              className="rounded-[1.75rem] border border-black/5 bg-white/80 p-7 shadow-card"
+              className="rounded-[1.75rem] border border-black/5 bg-white/80 p-7 shadow-card transition-transform duration-300 hover:-translate-y-1"
             >
-              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-steel">
-                Blog Preview
+              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#355a41]">
+                Blog Preview 0{index + 1}
               </p>
               <h3 className="mt-6 text-2xl font-semibold tracking-[-0.03em] text-ink">
                 {card.title}
@@ -31,7 +31,7 @@ export function InsightsSection() {
               <p className="mt-4 text-base leading-7 text-steel">{card.description}</p>
               <a
                 href="#"
-                className="mt-8 inline-flex text-sm font-semibold text-ink underline decoration-black/20 underline-offset-4 transition hover:decoration-black"
+                className="mt-8 inline-flex text-sm font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
               >
                 Read More
               </a>

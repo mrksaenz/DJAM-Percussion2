@@ -19,13 +19,19 @@ export function PortfolioSection() {
               Experience with finalists, BOA/UIL, middle school, high school, and
               more. Testimonials and samples available.
             </p>
+            <div className="mt-8 inline-flex rounded-full border border-[#355a41]/15 bg-[#edf2ee] px-4 py-2 text-sm font-medium text-[#355a41]">
+              Competitive insight with educational range
+            </div>
           </div>
           <div className="grid gap-5 md:grid-cols-3">
-            {testimonials.map((testimonial) => (
+            {testimonials.map((testimonial, index) => (
               <article
                 key={`${testimonial.name}-${testimonial.school}`}
-                className="flex h-full flex-col rounded-[1.75rem] border border-black/5 bg-canvas p-7 shadow-card"
+                className="flex h-full flex-col rounded-[1.75rem] border border-black/5 bg-[linear-gradient(180deg,rgba(255,255,255,0.82),rgba(245,244,239,0.96))] p-7 shadow-card"
               >
+                <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#7e5a1f]">
+                  Testimonial 0{index + 1}
+                </p>
                 <p className="text-base leading-7 text-steel">{testimonial.quote}</p>
                 <div className="mt-auto pt-8">
                   <p className="text-sm font-semibold uppercase tracking-[0.18em] text-ink">

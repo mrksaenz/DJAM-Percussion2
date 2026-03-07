@@ -4,25 +4,35 @@ export function AboutSection() {
   return (
     <section id="about" className="border-t border-black/5 px-6 py-20 lg:px-8 lg:py-28">
       <div className="mx-auto max-w-6xl">
-        <div className="max-w-3xl">
-          <p className="text-sm font-semibold uppercase tracking-[0.24em] text-steel">
-            About / Approach
+        <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
+          <div className="max-w-3xl">
+            <p className="text-sm font-semibold uppercase tracking-[0.24em] text-steel">
+              About / Approach
+            </p>
+            <h2 className="mt-4 text-4xl font-bold tracking-[-0.04em] text-ink sm:text-5xl">
+              The DJAM Difference
+            </h2>
+          </div>
+          <p className="max-w-2xl text-lg leading-8 text-steel">
+            The goal is not just a stronger percussion book. It is a more coherent
+            program, a more confident teaching process, and writing that lets your
+            students sound like their best selves.
           </p>
-          <h2 className="mt-4 text-4xl font-bold tracking-[-0.04em] text-ink sm:text-5xl">
-            The DJAM Difference
-          </h2>
         </div>
         <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
-          {differencePoints.map((point) => (
+          {differencePoints.map((point, index) => (
             <article
               key={point}
               className="rounded-[1.75rem] border border-black/5 bg-white/80 p-7 shadow-card"
             >
+              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#7e5a1f]">
+                0{index + 1}
+              </p>
               <p className="text-base leading-7 text-steel">{point}</p>
             </article>
           ))}
-          <article className="rounded-[1.75rem] bg-ink p-7 text-white shadow-card">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-white/60">
+          <article className="rounded-[1.75rem] bg-[linear-gradient(160deg,#1a1a1a,#26352a)] p-7 text-white shadow-card">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#f1c97f]">
               Mark Saenz
             </p>
             <blockquote className="mt-8 text-xl font-semibold leading-8 tracking-[-0.03em]">

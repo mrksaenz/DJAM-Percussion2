@@ -44,7 +44,7 @@ export function ContactSection() {
   return (
     <section
       id="contact"
-      className="border-t border-black/5 bg-ink px-6 py-20 text-white lg:px-8 lg:py-28"
+      className="border-t border-black/5 bg-[linear-gradient(145deg,#111111,#1a251d)] px-6 py-20 text-white lg:px-8 lg:py-28"
     >
       <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[0.8fr_1.2fr]">
         <div>
@@ -60,12 +60,12 @@ export function ContactSection() {
           </p>
           <a
             href={`mailto:${CONTACT_EMAIL}`}
-            className="mt-6 inline-flex text-sm font-semibold text-white underline decoration-white/25 underline-offset-4 transition hover:decoration-white"
+            className="mt-6 inline-flex text-sm font-semibold text-[#f1c97f] underline decoration-[#f1c97f]/30 underline-offset-4 transition hover:decoration-[#f1c97f]"
           >
             {CONTACT_EMAIL}
           </a>
         </div>
-        <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8 backdrop-blur-sm">
+        <div className="rounded-[2rem] border border-white/10 bg-white/6 p-8 backdrop-blur-sm shadow-card">
           <form className="space-y-6" onSubmit={handleSubmit}>
             <div className="grid gap-6 md:grid-cols-2">
               <label className="block">
@@ -122,7 +122,7 @@ export function ContactSection() {
             </label>
             <button
               type="submit"
-              className="inline-flex items-center justify-center rounded-full bg-white px-7 py-3 text-sm font-semibold text-ink transition hover:bg-mist"
+              className="inline-flex items-center justify-center rounded-full bg-[#f1c97f] px-7 py-3 text-sm font-semibold text-ink transition hover:bg-[#e3b45b]"
             >
               Connect with Mark
             </button>
