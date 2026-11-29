@@ -9,16 +9,26 @@ export function generateStaticParams() {
   return insightCards.map((card) => ({ slug: card.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }) {
-  const post = insightCards.find((card) => card.slug === params.slug);
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const post = insightCards.find((card) => card.slug === slug);
   return {
     title: post ? `${post.title} | DJAM Percussion` : "Insights | DJAM Percussion",
     description: post?.description,
   };
 }
 
-export default function InsightPost({ params }: { params: { slug: string } }) {
-  const post = insightCards.find((card) => card.slug === params.slug);
+export default async function InsightPost({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const post = insightCards.find((card) => card.slug === slug);
   if (!post) {
     notFound();
   }
