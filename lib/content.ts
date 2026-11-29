@@ -50,16 +50,39 @@ export const insightCards = [
     title: "How I Tailor Arrangements to Fit Any Ensemble",
     description:
       "A practical look at matching challenge, instrumentation, and identity so the writing serves your students instead of fighting them.",
+    slug: "tailor-arrangements-fit-any-ensemble",
+    body: [
+      "Every book I write starts with your students, not with my last show.",
+      "Before I write a note, I ask the director to walk me through the program, section by section. Snare, tenors, bass line, front ensemble: how many players you have, what they can already do, where they are thriving, and what they are still working to improve. You rate each section and give me honest notes. That conversation is the foundation of the whole book.",
+      "Past show videos help a lot. So do arrangements your group has played before, mine or anyone else's. They tell me what your students respond to, what stuck, and what didn't, faster than any description can.",
+      "From there, the writing is a series of decisions made on purpose. Where can the top players stretch? Where does a younger section need the writing to carry them? What does the winds book need from the percussion, moment by moment? The answers are different for every program, which is exactly why no two of my books are the same.",
+      "The goal is a book your students can grow into all season: playable in July, rewarding in November, and unmistakably yours.",
+    ],
   },
   {
     title: "Arranger as Team Member: Collaborating for Student Success",
     description:
       "What a healthy arranger-director relationship looks like when feedback is direct, expectations are clear, and everyone is building toward the same outcome.",
+    slug: "arranger-as-team-member",
+    body: [
+      "I have been on every side of this work: band director, clinician, adjudicator, and arranger. The best seasons I have been part of had one thing in common. The arranger worked like a member of the team, not a vendor who emails a PDF and disappears.",
+      "When I write for your program, I am signing up for the season, not just the score. Revisions are part of the game, not an extra. If a section of the book is not landing the way we pictured it, tell me. I would rather hear it in August and fix it than have your students fight a setting that is not right for them all fall.",
+      "Sometimes the fix is small: a moved entrance, a rewritten mallet line, a simplified tenor feature. Sometimes we revisit a whole moment together. Either way, the arrangement serves the students. Never the other way around.",
+      "Creating the conditions where students can be successful is my highest priority in writing. The results a program wants follow from that. They never come first.",
+    ],
   },
   {
     title: "Choosing Your Book: Building Programs at Any Level",
     description:
       "Why the right percussion book depends on more than difficulty, and how the right fit can accelerate a program's trajectory.",
+    slug: "choosing-your-book",
+    body: [
+      "Choosing or commissioning a percussion book is one of the biggest calls a director makes all year. The right fit can carry a program. The wrong one gets exposed a little more every Friday night.",
+      "The first question is not 'how hard should it be?' It is 'what does this show need?' My first goal with any book is to create the right pulse and tempo conditions for the production, so the percussion is driving the show instead of chasing it.",
+      "From there, the writing should show your ensemble's strengths and never expose its weaknesses. Sometimes that means getting creative with instrumentation: building the book around the players you actually have, not the section you wish you had. Sometimes it means careful scoring that puts your best players in the light and gives your developing players parts they can perform with confidence.",
+      "Features matter too. Every show has moments that belong to someone: a battery break, a front ensemble feature, a solo voice. I write so the right elements get exposure at the right time, whatever model of marching show you are building.",
+      "That is how you choose a book: not by difficulty on a page, but by fit for your students, your show, and your season.",
+    ],
   },
 ];
 
