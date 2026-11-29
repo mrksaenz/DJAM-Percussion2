@@ -51,6 +51,7 @@ export const insightCards = [
     description:
       "A practical look at matching challenge, instrumentation, and identity so the writing serves your students instead of fighting them.",
     slug: "tailor-arrangements-fit-any-ensemble",
+    accent: "linear-gradient(90deg, #2f4fb8, #e8b23a)",
     body: [
       "Every book I write starts with your students, not with my last show.",
       "Before I write a note, I ask the director to walk me through the program, section by section. Snare, tenors, bass line, front ensemble: how many players you have, what they can already do, where they are thriving, and what they are still working to improve. You rate each section and give me honest notes. That conversation is the foundation of the whole book.",
@@ -64,6 +65,7 @@ export const insightCards = [
     description:
       "What a healthy arranger-director relationship looks like when feedback is direct, expectations are clear, and everyone is building toward the same outcome.",
     slug: "arranger-as-team-member",
+    accent: "linear-gradient(90deg, #1d8a5f, #9be7c4)",
     body: [
       "I have been on every side of this work: band director, clinician, adjudicator, and arranger. The best seasons I have been part of had one thing in common. The arranger worked like a member of the team, not a vendor who emails a PDF and disappears.",
       "When I write for your program, I am signing up for the season, not just the score. Revisions are part of the game, not an extra. If a section of the book is not landing the way we pictured it, tell me. I would rather hear it in August and fix it than have your students fight a setting that is not right for them all fall.",
@@ -76,6 +78,7 @@ export const insightCards = [
     description:
       "Why the right percussion book depends on more than difficulty, and how the right fit can accelerate a program's trajectory.",
     slug: "choosing-your-book",
+    accent: "linear-gradient(90deg, #8a3fa8, #f0b84a)",
     body: [
       "Choosing or commissioning a percussion book is one of the biggest calls a director makes all year. The right fit can carry a program. The wrong one gets exposed a little more every Friday night.",
       "The first question is not 'how hard should it be?' It is 'what does this show need?' My first goal with any book is to create the right pulse and tempo conditions for the production, so the percussion is driving the show instead of chasing it.",
@@ -102,49 +105,54 @@ export const bioParagraphs = [
 
 export const sampleTracks = [
   {
-    title: "Movement 1",
-    program: "Cleveland High School \u00b7 2025 program: Grainger Things",
-    detail: "Percussion mix (VDL demo)",
-    src: "/samples/cleveland-2025-mvt-1-percussion.mp3",
-    wave: "/samples/wave-cleveland-2025-mvt-1-percussion.png",
-  },
-  {
-    title: "Movement 2",
-    program: "Cleveland High School \u00b7 2025 program: Grainger Things",
-    detail: "Percussion mix (VDL demo)",
-    src: "/samples/cleveland-2025-mvt-2-percussion.mp3",
-    wave: "/samples/wave-cleveland-2025-mvt-2-percussion.png",
-  },
-  {
-    title: "Movement 3",
-    program: "Cleveland High School \u00b7 2025 program: Grainger Things",
-    detail: "Percussion mix (VDL demo)",
-    src: "/samples/cleveland-2025-mvt-3-percussion.mp3",
-    wave: "/samples/wave-cleveland-2025-mvt-3-percussion.png",
-  },
-  {
-    title: "Movement 4",
-    program: "Cleveland High School \u00b7 2025 program: Grainger Things",
-    detail: "Percussion mix (VDL demo)",
-    src: "/samples/cleveland-2025-mvt-4-percussion.mp3",
-    wave: "/samples/wave-cleveland-2025-mvt-4-percussion.png",
-  },
-  {
-    title: "Movement 4 - Full Band Context",
-    program: "Cleveland High School \u00b7 2025 program: Grainger Things",
+    title: "Part 1 \u00b7 Opener",
+    program: "Cleveland High School \u00b7 2026 program",
     detail: "Full ensemble demo (VDL)",
-    src: "/samples/cleveland-2025-mvt-4-full-band.mp3",
-    wave: "/samples/wave-cleveland-2025-mvt-4-full-band.png",
+    src: "/samples/cleveland-2026-opener-full-ensemble.mp3",
+    cover: "/samples/cover-cleveland-2026-opener.jpg",
+    wide: false,
+  },
+  {
+    title: "Part 3",
+    program: "Cleveland High School \u00b7 2026 program",
+    detail: "Full ensemble demo (VDL)",
+    src: "/samples/cleveland-2026-part-3-full-ensemble.mp3",
+    cover: "/samples/cover-cleveland-2026-part3.jpg",
+    wide: false,
+  },
+  {
+    title: "Part 1 \u00b7 Snake Charmer",
+    program: "Andress High School \u00b7 2025 program",
+    detail: "Percussion mix (VDL demo)",
+    src: "/samples/andress-2025-snake-charmer-part-1.mp3",
+    cover: "/samples/cover-andress-2025-snake-charmer.jpg",
+    wide: false,
+  },
+  {
+    title: "Movement 4 \u00b7 Grainger",
+    program: "Cleveland High School \u00b7 2025 program",
+    detail: "Percussion mix (VDL demo)",
+    src: "/samples/cleveland-2025-grainger-mvt-4-percussion.mp3",
+    cover: "/samples/cover-cleveland-2025-grainger.jpg",
+    wide: false,
+  },
+  {
+    title: "Part 2 \u00b7 Early Mock-Up",
+    program: "From sketch to full demo \u00b7 an early-stage example",
+    detail: "GarageBand sketch",
+    src: "/samples/program-2026-part-2-mockup.mp3",
+    cover: "/samples/cover-2026-part2-mockup.jpg",
+    wide: true,
   },
 ];
 
 export const sampleScores = [
   {
-    title: "Percussion Score Excerpt - Movement 4",
-    program: "Cleveland High School \u00b7 2025 program: Grainger Things",
+    title: "Percussion Score Excerpt \u00b7 Part 1 (Opener)",
+    program: "Cleveland High School \u00b7 2026 program",
     note: "First two pages \u00b7 PDF",
-    href: "/samples/cleveland-2025-mvt-4-percussion-score-excerpt.pdf",
-    thumbs: ["/samples/score-page-1.png", "/samples/score-page-2.png"],
+    href: "/samples/cleveland-2026-part-1-percussion-score-excerpt.pdf",
+    thumbs: ["/samples/score-2026-page-1.png", "/samples/score-2026-page-2.png"],
   },
 ];
 

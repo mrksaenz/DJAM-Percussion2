@@ -23,7 +23,12 @@ export function InsightsSection() {
               key={card.title}
               className="rounded-[1.75rem] border border-black/5 bg-white/80 p-7 shadow-card transition-transform duration-300 hover:-translate-y-1"
             >
-              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#355a41]">
+              <div
+                aria-hidden
+                className="h-1.5 w-16 rounded-full"
+                style={{ background: card.accent }}
+              />
+              <p className="mt-4 text-sm font-semibold uppercase tracking-[0.18em] text-[#355a41]">
                 Blog Preview 0{index + 1}
               </p>
               <h3 className="mt-6 text-2xl font-semibold tracking-[-0.03em] text-ink">
