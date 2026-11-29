@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { tailoredPoints } from "@/lib/content";
 
 export function TailoredSection() {
@@ -33,6 +34,15 @@ export function TailoredSection() {
                 finding their sound to state and national finalists, always
                 with the students&apos; success as the measure.
               </p>
+            </div>
+            <div className="mt-6 overflow-hidden rounded-[1.75rem] border border-black/5 shadow-card">
+              <Image
+                src="/photo-bass-drum.jpg"
+                alt="Bass drum and mallets ready for rehearsal"
+                width={1600}
+                height={1066}
+                className="h-56 w-full object-cover opacity-90"
+              />
             </div>
           </div>
           <div className="grid gap-5">

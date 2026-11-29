@@ -9,7 +9,7 @@ export function PortfolioSection() {
     >
       <div aria-hidden="true" className="absolute inset-0">
         <Image
-          src="/field-2.png"
+          src="/photo-trumpets-grass.jpg"
           alt=""
           fill
           className="object-cover object-center opacity-[0.16]"

@@ -7,8 +7,8 @@ export function HeroSection() {
       <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2.5rem] border border-black/5 shadow-card ring-1 ring-white/25">
         <div className="absolute inset-0">
           <Image
-            src="/field-1.png"
-            alt="Football stadium at sunrise"
+            src="/photo-brass-bell.jpg"
+            alt="Marching band brass bell reflecting the field"
             fill
             priority
             className="object-cover object-center"
