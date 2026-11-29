@@ -41,7 +41,7 @@ export function ContactSection() {
           school_or_program: formState.school,
           email: formState.email,
           message: formState.message,
-          _subject: `DJAM Percussion inquiry from ${formState.name || "prospective client"}`,
+          _subject: `Percussion Writing inquiry from ${formState.name || "prospective client"}`,
           _replyto: formState.email,
           _template: "table",
           _captcha: "false",

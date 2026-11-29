@@ -6,10 +6,15 @@ export function Header() {
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4 lg:px-8">
         <a href="/" className="flex items-center gap-3 text-ink">
           <span className="flex h-9 w-9 items-center justify-center rounded-full border border-black/10 bg-white/80 text-xs font-bold tracking-[0.2em] shadow-card">
-            DJ
+            PW
           </span>
-          <span className="text-sm font-semibold tracking-[0.22em] uppercase">
-            DJAM Percussion
+          <span className="leading-tight">
+            <span className="block text-sm font-semibold tracking-[0.22em] uppercase">
+              Percussion Writing
+            </span>
+            <span className="block text-[0.65rem] font-medium tracking-[0.14em] text-steel">
+              by Mark Saenz
+            </span>
           </span>
         </a>
         <nav className="hidden items-center gap-8 md:flex">

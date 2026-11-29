@@ -9,7 +9,7 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "DJAM Percussion | Mark Saenz",
+  title: "Percussion Writing by Mark Saenz",
   description:
     "Custom marching percussion arranging for programs of every level, led by Mark Saenz.",
 };

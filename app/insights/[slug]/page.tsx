@@ -17,7 +17,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = insightCards.find((card) => card.slug === slug);
   return {
-    title: post ? `${post.title} | DJAM Percussion` : "Insights | DJAM Percussion",
+    title: post ? `${post.title} | Percussion Writing` : "Insights | Percussion Writing",
     description: post?.description,
   };
 }
@@ -52,7 +52,7 @@ export default async function InsightPost({
             {post.title}
           </h1>
           <p className="mt-4 text-sm font-semibold uppercase tracking-[0.2em] text-[#7e5a1f]">
-            Mark Saenz &middot; DJAM Percussion
+            Mark Saenz &middot; Percussion Writing
           </p>
           <div className="mt-10 space-y-6 rounded-[2rem] border border-black/5 bg-white/85 p-8 shadow-card sm:p-10">
             {post.body.map((paragraph) => (

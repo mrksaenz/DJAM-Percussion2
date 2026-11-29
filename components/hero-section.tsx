@@ -27,7 +27,7 @@ export function HeroSection() {
               Marching percussion arranging by Mark Saenz
             </p>
             <h1 className="max-w-4xl text-5xl font-extrabold tracking-[-0.06em] text-white sm:text-6xl lg:text-[5.4rem]">
-              DJAM Percussion
+              Percussion Writing
             </h1>
             <h2 className="mt-6 max-w-3xl text-2xl font-semibold tracking-[-0.04em] text-white sm:text-3xl lg:text-[2.55rem]">
               Elite Marching Percussion Arranging
