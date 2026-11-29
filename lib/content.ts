@@ -83,30 +83,35 @@ export const sampleTracks = [
     program: "Cleveland High School \u00b7 2025 program: Grainger Things",
     detail: "Percussion mix (VDL demo)",
     src: "/samples/cleveland-2025-mvt-1-percussion.mp3",
+    wave: "/samples/wave-cleveland-2025-mvt-1-percussion.png",
   },
   {
     title: "Movement 2",
     program: "Cleveland High School \u00b7 2025 program: Grainger Things",
     detail: "Percussion mix (VDL demo)",
     src: "/samples/cleveland-2025-mvt-2-percussion.mp3",
+    wave: "/samples/wave-cleveland-2025-mvt-2-percussion.png",
   },
   {
     title: "Movement 3",
     program: "Cleveland High School \u00b7 2025 program: Grainger Things",
     detail: "Percussion mix (VDL demo)",
     src: "/samples/cleveland-2025-mvt-3-percussion.mp3",
+    wave: "/samples/wave-cleveland-2025-mvt-3-percussion.png",
   },
   {
     title: "Movement 4",
     program: "Cleveland High School \u00b7 2025 program: Grainger Things",
     detail: "Percussion mix (VDL demo)",
     src: "/samples/cleveland-2025-mvt-4-percussion.mp3",
+    wave: "/samples/wave-cleveland-2025-mvt-4-percussion.png",
   },
   {
     title: "Movement 4 - Full Band Context",
     program: "Cleveland High School \u00b7 2025 program: Grainger Things",
     detail: "Full ensemble demo (VDL)",
     src: "/samples/cleveland-2025-mvt-4-full-band.mp3",
+    wave: "/samples/wave-cleveland-2025-mvt-4-full-band.png",
   },
 ];
 
@@ -116,5 +121,21 @@ export const sampleScores = [
     program: "Cleveland High School \u00b7 2025 program: Grainger Things",
     note: "First two pages \u00b7 PDF",
     href: "/samples/cleveland-2025-mvt-4-percussion-score-excerpt.pdf",
+    thumbs: ["/samples/score-page-1.png", "/samples/score-page-2.png"],
+  },
+];
+
+export const tailoredPoints = [
+  {
+    title: "Built to your personnel",
+    body: "Battery and front ensemble parts shaped around who you actually have this year: your numbers, their experience, and the players you want to feature.",
+  },
+  {
+    title: "Paced to your students",
+    body: "Difficulty set where your group can succeed early and keep growing, with the demand rising as the season does.",
+  },
+  {
+    title: "Matched to your show",
+    body: "Orchestration that serves the concept and the winds book, so the percussion lifts the whole production instead of fighting it.",
   },
 ];

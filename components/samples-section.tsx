@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { sampleTracks, sampleScores } from "@/lib/content";
 
 export function SamplesSection() {
@@ -32,11 +33,20 @@ export function SamplesSection() {
                 {track.title}
               </h3>
               <p className="mt-2 text-sm leading-6 text-steel">{track.program}</p>
+              <div className="mt-5 overflow-hidden rounded-2xl border border-black/5 bg-[#f8f6f1]">
+                <Image
+                  src={track.wave}
+                  alt={`Waveform of ${track.title}, ${track.detail}`}
+                  width={1400}
+                  height={260}
+                  className="h-24 w-full object-cover"
+                />
+              </div>
               <audio
                 controls
                 preload="none"
                 src={track.src}
-                className="mt-6 w-full"
+                className="mt-5 w-full"
               />
             </article>
           ))}
@@ -61,6 +71,18 @@ export function SamplesSection() {
                   {score.title}
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-steel">{score.program}</p>
+                <div className="mt-5 grid grid-cols-2 gap-3">
+                  {score.thumbs.map((thumb, index) => (
+                    <Image
+                      key={thumb}
+                      src={thumb}
+                      alt={`${score.title}, page ${index + 1}`}
+                      width={850}
+                      height={1100}
+                      className="rounded-xl border border-black/10 shadow-sm transition-transform duration-300 group-hover:-translate-y-0.5"
+                    />
+                  ))}
+                </div>
                 <span className="mt-6 inline-flex text-sm font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition group-hover:decoration-[#c08c2e]">
                   View PDF
                 </span>
