@@ -54,6 +54,9 @@ export function ContactSection() {
 
       setStatus("sent");
       setFormState(initialFormState);
+      (window as any).posthog?.capture("quote-form-submitted", {
+        has_school_or_program: Boolean(formState.school.trim()),
+      });
     } catch {
       setStatus("error");
     }

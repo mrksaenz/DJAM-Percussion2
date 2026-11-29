@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import { sampleTracks, sampleScores } from "@/lib/content";
 
@@ -59,6 +61,12 @@ export function SamplesSection() {
                   preload="none"
                   src={track.src}
                   className="mt-5 w-full"
+                  onPlay={() =>
+                    (window as any).posthog?.capture("sample-play", {
+                      track: track.title,
+                      program: track.program,
+                    })
+                  }
                 />
               </div>
             </article>
