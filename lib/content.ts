@@ -1,9 +1,9 @@
 export const navigationItems = [
-  { label: "About", href: "#about" },
-  { label: "Results", href: "#portfolio" },
-  { label: "Samples", href: "#samples" },
-  { label: "Insights", href: "#insights" },
-  { label: "Contact", href: "#contact" },
+  { label: "About", href: "/#about" },
+  { label: "Results", href: "/#portfolio" },
+  { label: "Samples", href: "/#samples" },
+  { label: "Insights", href: "/#insights" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export const differencePoints = [
