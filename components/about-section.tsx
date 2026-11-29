@@ -10,7 +10,7 @@ export function AboutSection() {
               About / Approach
             </p>
             <h2 className="mt-4 text-4xl font-bold tracking-[-0.04em] text-ink sm:text-5xl">
-              The DJAM Difference
+              The Percussion Writing Difference
             </h2>
           </div>
           <p className="max-w-2xl text-lg leading-8 text-steel">

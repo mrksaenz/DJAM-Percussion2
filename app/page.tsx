@@ -6,6 +6,8 @@ import { Header } from "@/components/header";
 import { HeroSection } from "@/components/hero-section";
 import { InsightsSection } from "@/components/insights-section";
 import { PortfolioSection } from "@/components/portfolio-section";
+import { SamplesSection } from "@/components/samples-section";
+import { TailoredSection } from "@/components/tailored-section";
 import { SiteBackdrop } from "@/components/site-backdrop";
 
 export default function Home() {
@@ -17,6 +19,8 @@ export default function Home() {
       <AboutSection />
       <BioSection />
       <PortfolioSection />
+      <SamplesSection />
+      <TailoredSection />
       <InsightsSection />
       <ContactSection />
       <Footer />

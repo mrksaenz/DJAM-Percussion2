@@ -7,8 +7,8 @@ export function HeroSection() {
       <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2.5rem] border border-black/5 shadow-card ring-1 ring-white/25">
         <div className="absolute inset-0">
           <Image
-            src="/field-1.png"
-            alt="Football stadium at sunrise"
+            src="/photo-brass-bell.jpg"
+            alt="Marching band brass bell reflecting the field"
             fill
             priority
             className="object-cover object-center"
@@ -27,7 +27,7 @@ export function HeroSection() {
               Marching percussion arranging by Mark Saenz
             </p>
             <h1 className="max-w-4xl text-5xl font-extrabold tracking-[-0.06em] text-white sm:text-6xl lg:text-[5.4rem]">
-              DJAM Percussion
+              Percussion Writing
             </h1>
             <h2 className="mt-6 max-w-3xl text-2xl font-semibold tracking-[-0.04em] text-white sm:text-3xl lg:text-[2.55rem]">
               Elite Marching Percussion Arranging

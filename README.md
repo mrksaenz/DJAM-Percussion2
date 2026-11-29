@@ -1,6 +1,6 @@
-# DJAM Percussion
+# Percussion Writing
 
-Single-page marketing website for DJAM Percussion, a custom marching percussion arranging service led by Mark Saenz.
+Single-page marketing website for Percussion Writing by Mark Saenz, a custom marching percussion arranging service.
 
 ## Stack
 
