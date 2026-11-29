@@ -14,7 +14,7 @@ export function PortfolioSection() {
           fill
           className="object-cover object-center opacity-[0.28]"
         />
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(255,255,255,0.88),rgba(245,244,239,0.96))]" />
+        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(255,255,255,0.6),rgba(245,244,239,0.8))]" />
       </div>
       <div className="relative mx-auto max-w-6xl">
         <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
