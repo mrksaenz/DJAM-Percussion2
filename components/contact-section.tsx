@@ -18,8 +18,8 @@ const initialFormState: FormState = {
   message: "",
 };
 
-const CONTACT_EMAIL = "mrksaenz@gmail.com";
-const FORM_ENDPOINT = `https://formsubmit.co/ajax/${CONTACT_EMAIL}`;
+const FORMSUBMIT_ALIAS = "d63b05e726f2e1461c819c98b6957f5f";
+const FORM_ENDPOINT = `https://formsubmit.co/ajax/${FORMSUBMIT_ALIAS}`;
 
 export function ContactSection() {
   const [formState, setFormState] = useState<FormState>(initialFormState);
@@ -54,6 +54,9 @@ export function ContactSection() {
 
       setStatus("sent");
       setFormState(initialFormState);
+      (window as any).posthog?.capture("quote-form-submitted", {
+        has_school_or_program: Boolean(formState.school.trim()),
+      });
     } catch {
       setStatus("error");
     }
@@ -78,12 +81,6 @@ export function ContactSection() {
             works too. Either way, your message lands directly in my inbox and
             I reply personally.
           </p>
-          <a
-            href={`mailto:${CONTACT_EMAIL}`}
-            className="mt-6 inline-flex text-sm font-semibold text-[#7e5a1f] underline decoration-[#f1c97f]/50 underline-offset-4 transition hover:decoration-[#c08c2e]"
-          >
-            {CONTACT_EMAIL}
-          </a>
         </div>
         <div className="rounded-[2rem] border border-black/5 bg-white/80 p-8 backdrop-blur-sm shadow-card">
           {status === "sent" ? (
@@ -170,12 +167,8 @@ export function ContactSection() {
               </button>
               {status === "error" && (
                 <p className="text-sm leading-6 text-[#8a3b2e]">
-                  Something went wrong sending that. Please email Mark directly
-                  at{" "}
-                  <a href={`mailto:${CONTACT_EMAIL}`} className="font-semibold underline">
-                    {CONTACT_EMAIL}
-                  </a>
-                  .
+                  Something went wrong sending that. Please try again in a few
+                  minutes.
                 </p>
               )}
             </form>

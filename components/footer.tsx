@@ -4,10 +4,10 @@ export function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col gap-2 text-sm text-steel sm:flex-row sm:items-center sm:justify-between">
         <p className="font-medium text-ink">Percussion Writing by Mark Saenz</p>
         <a
-          href="mailto:mrksaenz@gmail.com"
+          href="#contact"
           className="transition-colors hover:text-ink"
         >
-          mrksaenz@gmail.com
+          Request a Quote
         </a>
       </div>
     </footer>
