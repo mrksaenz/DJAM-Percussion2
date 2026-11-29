@@ -29,12 +29,6 @@ export function InsightsSection() {
                 {card.title}
               </h3>
               <p className="mt-4 text-base leading-7 text-steel">{card.description}</p>
-              <a
-                href="#"
-                className="mt-8 inline-flex text-sm font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
-              >
-                Read More
-              </a>
             </article>
           ))}
         </div>

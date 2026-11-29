@@ -1,6 +1,7 @@
 export const navigationItems = [
   { label: "About", href: "#about" },
   { label: "Results", href: "#portfolio" },
+  { label: "Samples", href: "#samples" },
   { label: "Insights", href: "#insights" },
   { label: "Contact", href: "#contact" },
 ];
@@ -74,4 +75,46 @@ export const bioParagraphs = [
   "Mr. Saenz's experience also includes collaborations with the Rochester Patriots and the Denver Blue Knights Drum & Bugle Corps. He currently serves as an Adjunct Percussion Professor at the University of Texas at El Paso and is a tenured member of the El Paso Symphony Orchestra percussion section. His musical versatility is further evidenced by performances with touring Broadway productions such as Beautiful and Wicked.",
   "An active participant in the music community, Mr. Saenz is a sought-after clinician, adjudicator, and mentor. He holds memberships in the Texas Bandmasters Association, Texas Music Educators Association, Texas Fine Arts Administrators Association, and is a member of the Phi Beta Mu, International Band Fraternity Alpha Chapter.",
   "In his spare time, Mr. Saenz enjoys outdoor activities such as playing golf, running, and mountain biking. He resides in El Paso, Texas with his wife Dionne, and their three children, Jarren, Miles, and Aria.",
+];
+
+export const sampleTracks = [
+  {
+    title: "Movement 1",
+    program: "Cleveland High School \u00b7 2025 program: Grainger Things",
+    detail: "Percussion mix (VDL demo)",
+    src: "/samples/cleveland-2025-mvt-1-percussion.mp3",
+  },
+  {
+    title: "Movement 2",
+    program: "Cleveland High School \u00b7 2025 program: Grainger Things",
+    detail: "Percussion mix (VDL demo)",
+    src: "/samples/cleveland-2025-mvt-2-percussion.mp3",
+  },
+  {
+    title: "Movement 3",
+    program: "Cleveland High School \u00b7 2025 program: Grainger Things",
+    detail: "Percussion mix (VDL demo)",
+    src: "/samples/cleveland-2025-mvt-3-percussion.mp3",
+  },
+  {
+    title: "Movement 4",
+    program: "Cleveland High School \u00b7 2025 program: Grainger Things",
+    detail: "Percussion mix (VDL demo)",
+    src: "/samples/cleveland-2025-mvt-4-percussion.mp3",
+  },
+  {
+    title: "Movement 4 - Full Band Context",
+    program: "Cleveland High School \u00b7 2025 program: Grainger Things",
+    detail: "Full ensemble demo (VDL)",
+    src: "/samples/cleveland-2025-mvt-4-full-band.mp3",
+  },
+];
+
+export const sampleScores = [
+  {
+    title: "Percussion Score Excerpt - Movement 4",
+    program: "Cleveland High School \u00b7 2025 program: Grainger Things",
+    note: "First two pages \u00b7 PDF",
+    href: "/samples/cleveland-2025-mvt-4-percussion-score-excerpt.pdf",
+  },
 ];
