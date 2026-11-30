@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 import { bioParagraphs } from "@/lib/content";
 
 export function BioSection() {
@@ -22,6 +24,20 @@ export function BioSection() {
             <span className="h-px w-12 bg-gradient-to-r from-[#c08c2e] to-transparent" />
             <span>Educator. Arranger. Performer.</span>
           </div>
+          <figure className="mt-10 max-w-xs">
+            <div className="overflow-hidden rounded-[1.75rem] border border-black/5 shadow-card">
+              <Image
+                src="/photo-mark-saenz.jpg"
+                alt="Mark Saenz, percussion arranger and educator"
+                width={900}
+                height={900}
+                className="h-auto w-full object-cover opacity-95"
+              />
+            </div>
+            <figcaption className="mt-4 text-center text-sm font-medium text-steel">
+              Mark Saenz, Percussion Arranger &amp; Educator
+            </figcaption>
+          </figure>
         </div>
         <div className="relative rounded-[2rem] border border-black/6 bg-[linear-gradient(180deg,rgba(255,255,255,0.92),rgba(247,245,239,0.96))] p-8 shadow-card backdrop-blur-sm sm:p-10">
           <div
