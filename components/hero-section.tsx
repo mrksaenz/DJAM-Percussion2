@@ -17,7 +17,7 @@ export function HeroSection() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_78%_24%,rgba(255,201,127,0.34),transparent_18%),radial-gradient(circle_at_22%_18%,rgba(63,112,76,0.18),transparent_24%)]" />
         </div>
         <div className="relative bg-[linear-gradient(135deg,rgba(255,255,255,0.08),rgba(255,255,255,0.02))] p-8 sm:p-10 lg:p-12">
-        <div className="absolute right-8 top-8 hidden items-center gap-3 rounded-full border border-white/15 bg-black/12 px-4 py-2 text-xs font-semibold uppercase tracking-[0.22em] text-white/78 backdrop-blur-sm lg:flex">
+        <div className="absolute right-8 top-8 hidden items-center gap-3 rounded-full border border-white/10 bg-ink px-4 py-2 text-xs font-semibold uppercase tracking-[0.22em] text-white shadow-[0_10px_24px_rgba(17,17,17,0.28)] lg:flex">
           <span className="h-2 w-2 rounded-full bg-[#f1c97f]" />
           Custom writing with director collaboration
         </div>
