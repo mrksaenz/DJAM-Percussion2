@@ -28,8 +28,8 @@ export function InsightsSection() {
             From Sketch to Field: Inside Cleveland&apos;s 2026 Battery Book
           </h3>
           <p className="mt-3 max-w-3xl text-base leading-7 text-steel">
-            The early GarageBand sketch, the finished opener with score, and the
-            revisions that made it work for the students, with audio you can play.
+            The finished opener with score and playable audio, and the revisions
+            that made it work for the students.
           </p>
           <span className="mt-5 inline-flex text-sm font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition group-hover:decoration-[#c08c2e]">
             Read the walkthrough
