@@ -1,0 +1,15 @@
+import type { MetadataRoute } from "next";
+import { insightCards } from "@/lib/content";
+
+const BASE = "https://www.percussionwriting.com";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  return [
+    { url: `${BASE}/`, changeFrequency: "weekly", priority: 1 },
+    ...insightCards.map((card) => ({
+      url: `${BASE}/insights/${card.slug}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+  ];
+}

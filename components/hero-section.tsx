@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { proofMetrics } from "@/lib/content";
+import { HeroListen } from "@/components/hero-listen";
 
 export function HeroSection() {
   return (
@@ -50,6 +51,7 @@ export function HeroSection() {
                 See Results
               </a>
             </div>
+            <HeroListen />
           </div>
           <div className="rounded-[2rem] border border-white/35 bg-[rgba(255,255,255,0.9)] p-8 text-ink shadow-card backdrop-blur-sm">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#7e5a1f]">
