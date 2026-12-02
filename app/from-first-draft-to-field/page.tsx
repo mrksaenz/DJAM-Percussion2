@@ -7,12 +7,12 @@ import { SiteBackdrop } from "@/components/site-backdrop";
 import { ArticleAudio } from "@/components/article-audio";
 
 export const metadata: Metadata = {
-  title: "From Sketch to Field: Inside Cleveland's 2026 Battery Book",
+  title: "From First Draft to Field: Inside Cleveland's 2026 Battery Book",
   description:
     "A firsthand walkthrough of a custom marching percussion book: the finished opener with score and audio, and the revisions that made it work for the students. By Mark Saenz.",
-  alternates: { canonical: "/from-sketch-to-field" },
+  alternates: { canonical: "/from-first-draft-to-field" },
   openGraph: {
-    title: "From Sketch to Field: Inside Cleveland's 2026 Battery Book",
+    title: "From First Draft to Field: Inside Cleveland's 2026 Battery Book",
     description:
       "How a real battery book comes together for the field: opener audio, score excerpts, and the revisions behind them. By Mark Saenz.",
     images: ["/samples/score-2026-page-1.png"],
@@ -22,10 +22,10 @@ export const metadata: Metadata = {
 const articleLd = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "From Sketch to Field: Inside Cleveland's 2026 Battery Book",
+  headline: "From First Draft to Field: Inside Cleveland's 2026 Battery Book",
   author: { "@id": "https://www.percussionwriting.com/#mark-saenz" },
   datePublished: "2026-12-02",
-  mainEntityOfPage: "https://www.percussionwriting.com/from-sketch-to-field",
+  mainEntityOfPage: "https://www.percussionwriting.com/from-first-draft-to-field",
 };
 
 function H2({ children }: { children: React.ReactNode }) {
@@ -61,7 +61,7 @@ export default function FromSketchToField() {
             Inside the Book
           </p>
           <h1 className="mt-4 text-4xl font-bold tracking-[-0.05em] text-ink sm:text-5xl">
-            From Sketch to Field: Inside Cleveland&apos;s 2026 Battery Book
+            From First Draft to Field: Inside Cleveland&apos;s 2026 Battery Book
           </h1>
           <p className="mt-4 text-sm font-medium text-steel">
             By Mark Saenz &middot; Percussion Writing
@@ -145,9 +145,9 @@ export default function FromSketchToField() {
 
           <H2>Steal this for your program</H2>
           <P>
-            Three questions any director can ask of their own book: Does the
-            pulse serve the production? Is every part written to a strength my
-            students actually have? What would I cut first?
+            Three questions any director can ask of their own book: Is the
+            percussion book enhancing the production? Is every part written to
+            a strength my students actually have? What would I cut first?
           </P>
           <div className="mt-10 rounded-[1.75rem] border border-black/5 bg-white/80 p-8 shadow-card">
             <p className="text-lg font-semibold tracking-[-0.02em] text-ink">
