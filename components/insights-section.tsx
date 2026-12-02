@@ -17,7 +17,25 @@ export function InsightsSection() {
             education and artistry go hand in hand.
           </p>
         </div>
-        <div className="mt-12 grid gap-5 lg:grid-cols-3">
+        <Link
+          href="/from-first-draft-to-field"
+          className="group mt-12 block rounded-[1.75rem] border border-black/5 bg-[linear-gradient(135deg,rgba(241,201,127,0.16),rgba(255,255,255,0.9))] p-7 shadow-card transition-transform duration-300 hover:-translate-y-1 sm:p-8"
+        >
+          <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#7e5a1f]">
+            Inside the Book · New
+          </p>
+          <h3 className="mt-4 text-2xl font-semibold tracking-[-0.03em] text-ink sm:text-3xl">
+            From First Draft to Field: Inside Cleveland&apos;s 2026 Battery Book
+          </h3>
+          <p className="mt-3 max-w-3xl text-base leading-7 text-steel">
+            The finished opener with score and playable audio, and the revisions
+            that made it work for the students.
+          </p>
+          <span className="mt-5 inline-flex text-sm font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition group-hover:decoration-[#c08c2e]">
+            Read the walkthrough
+          </span>
+        </Link>
+        <div className="mt-5 grid gap-5 lg:grid-cols-3">
           {insightCards.map((card, index) => (
             <article
               key={card.title}
