@@ -81,7 +81,7 @@ export default function FromSketchToField() {
             year. I understood what the snare line in particular could do:
             triplet rolls, good levels of flam, advanced rudiments. So the
             writing builds on the skills they do well: intricate rhythm, strong
-            roll quality, good-to-height groove, and a strong overall
+            roll quality, good two-height groove figures, and a strong overall
             fundamental demand.
           </P>
 
