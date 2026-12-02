@@ -84,6 +84,16 @@ export default function FromSketchToField() {
             fundamental demand.
           </P>
 
+          <H2>Start with the show</H2>
+          <P>
+            Before I write a note, I meet with the design team. For this show,
+            those meetings gave me a real sense of the overall show design and
+            the concept we were going for, along with the visual and musical
+            goals. Through conversations with the wind arranger and the
+            program coordinator, we settled on the role we wanted the battery
+            to play in the production.
+          </P>
+
           <H2>The book as played</H2>
           <P>
             Here is the opener as the students played it, with the first two
