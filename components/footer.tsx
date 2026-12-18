@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CONTACT_EMAIL } from "@/lib/contact";
 
 export function Footer() {
   return (
@@ -8,10 +9,13 @@ export function Footer() {
           <p className="font-medium text-ink">Percussion Writing by Mark Saenz</p>
           <p>Custom marching percussion arranging &middot; El Paso, Texas</p>
         </div>
-        <nav className="flex gap-5">
+        <nav className="flex flex-wrap gap-x-5 gap-y-1">
           <Link href="/#contact" className="transition-colors hover:text-ink">
             Request a Quote
           </Link>
+          <a href={`mailto:${CONTACT_EMAIL}`} className="transition-colors hover:text-ink">
+            {CONTACT_EMAIL}
+          </a>
           <Link href="/privacy" className="transition-colors hover:text-ink">
             Privacy
           </Link>

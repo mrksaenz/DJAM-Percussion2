@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { SiteBackdrop } from "@/components/site-backdrop";
+import { CONTACT_EMAIL } from "@/lib/contact";
 
 export const metadata: Metadata = {
   title: "Privacy Policy | Percussion Writing",
@@ -81,7 +82,14 @@ export default function PrivacyPage() {
           <H2>Contact</H2>
           <P>
             For questions about this policy or to ask us to delete your
-            information, use the{" "}
+            information, email{" "}
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className="font-semibold text-[#7e5a1f] underline decoration-[#f1c97f]/50 underline-offset-4 hover:decoration-[#c08c2e]"
+            >
+              {CONTACT_EMAIL}
+            </a>{" "}
+            or use the{" "}
             <Link
               href="/#contact"
               className="font-semibold text-[#7e5a1f] underline decoration-[#f1c97f]/50 underline-offset-4 hover:decoration-[#c08c2e]"
