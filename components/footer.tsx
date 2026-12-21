@@ -16,6 +16,14 @@ export function Footer() {
           <a href={`mailto:${CONTACT_EMAIL}`} className="transition-colors hover:text-ink">
             {CONTACT_EMAIL}
           </a>
+          <a
+            href="https://www.facebook.com/profile.php?id=61597084950218"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition-colors hover:text-ink"
+          >
+            Facebook
+          </a>
           <Link href="/privacy" className="transition-colors hover:text-ink">
             Privacy
           </Link>
