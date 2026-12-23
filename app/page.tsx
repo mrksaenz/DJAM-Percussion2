@@ -2,6 +2,7 @@ import { AboutSection } from "@/components/about-section";
 import { BioSection } from "@/components/bio-section";
 import { ContactSection } from "@/components/contact-section";
 import { Footer } from "@/components/footer";
+import { FacebookEmbedSection } from "@/components/facebook-embed-section";
 import { Header } from "@/components/header";
 import { HeroSection } from "@/components/hero-section";
 import { InsightsSection } from "@/components/insights-section";
@@ -22,6 +23,7 @@ export default function Home() {
       <SamplesSection />
       <TailoredSection />
       <InsightsSection />
+      <FacebookEmbedSection />
       <ContactSection />
       <Footer />
     </main>
