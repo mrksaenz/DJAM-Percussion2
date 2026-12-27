@@ -52,6 +52,10 @@ export interface Writer {
   status: "admired" | "published";
   /** Optional; only with the writer's permission. */
   photo?: string;
+  /** Tile image from the writer's public website (hotlinked). Writers are
+   * asked permission in outreach and can swap/remove it any time. */
+  image?: string;
+  imageSource?: string;
   /** Mark's voice, 60–90 words. Filled when the feature is written. */
   whyWeFeature?: string;
   /** 100–150 words, from interview Q1 + verifiable credits. */
@@ -67,7 +71,7 @@ export interface Writer {
   socialTag?: string;
 }
 
-// Seeded Dec 2026 with Mark's four personal picks. All start unconfirmed:
+// Seeded Dec 2026 with Mark's personal picks (mentors Romanowski and Ausdemore lead). All start unconfirmed:
 // admired writers with site links, no dates, no feature pages, until each
 // agrees to a feature and approves their draft.
 export const writers: Writer[] = [
@@ -82,6 +86,23 @@ export const writers: Writer[] = [
     region: "Georgia / Southeast",
     confirmed: false,
     status: "admired",
+    image: "https://www.hillgroveband.com/assets/06466/3b51cadb244e48105f3a7dfec221fa10",
+    imageSource: "hillgroveband.com bio photo",
+  },
+  {
+    slug: "jeff-ausdemore",
+    name: "Jeff Ausdemore",
+    descriptor:
+      "Percussion arranger & educator · formerly Blue Knights arranger/caption head · Ausdemore Music",
+    siteUrl: "https://ausdemore.com/",
+    siteLabel: "ausdemore.com",
+    specialties: ["battery", "full-ensemble"],
+    region: "Texas / New Mexico",
+    confirmed: false,
+    status: "admired",
+    image:
+      "https://www.ausdemore.com/uploads/1/3/3/1/133187803/dsc00178_orig.jpg",
+    imageSource: "ausdemore.com photo",
   },
   {
     slug: "bryan-harmsen",
@@ -93,6 +114,8 @@ export const writers: Writer[] = [
     region: "Georgia / Southeast",
     confirmed: false,
     status: "admired",
+    image: "https://visaud.io/cdn/shop/files/wooden-table-with-wireless-earphones.jpg?v=1726066589&width=800",
+    imageSource: "visaud.io homepage image",
   },
   {
     slug: "manny-maldonado",
@@ -104,6 +127,8 @@ export const writers: Writer[] = [
     region: "Texas",
     confirmed: false,
     status: "admired",
+    image: "https://www.mjmworks.com/img/bios/1.jpg",
+    imageSource: "mjmworks.com bio photo",
   },
   {
     slug: "jim-casella",
@@ -115,6 +140,8 @@ export const writers: Writer[] = [
     region: "Oregon / Pacific Northwest",
     confirmed: false,
     status: "admired",
+    image: "https://images.squarespace-cdn.com/content/v1/537ec6e2e4b098977ffcee2d/1725899150402-HZM0OCLO5JPGMXWXEO2Z/Jim_Casella.jpg?format=800w",
+    imageSource: "jimcasella.com photo",
   },
 ];
 

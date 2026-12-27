@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { specialtyLabels, type Writer } from "@/lib/writers";
 
@@ -14,29 +13,32 @@ function initials(name: string): string {
 export function WriterCard({ writer }: { writer: Writer }) {
   const published = writer.confirmed && writer.status === "published";
   return (
-    <article className="flex flex-col rounded-[1.75rem] border border-black/5 bg-white/80 p-7 shadow-card transition-transform duration-300 hover:-translate-y-1">
-      <div className="flex items-start justify-between gap-4">
-        {writer.photo ? (
-          <Image
-            src={writer.photo}
+    <article className="flex flex-col overflow-hidden rounded-[1.75rem] border border-black/5 bg-white/80 shadow-card transition-transform duration-300 hover:-translate-y-1">
+      <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#f8efdf]">
+        {writer.image ? (
+          // Hotlinked from the writer's public website; swapped for a
+          // writer-supplied photo (or removed) on request.
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={writer.image}
             alt={writer.name}
-            width={112}
-            height={112}
-            className="h-14 w-14 rounded-full object-cover"
+            loading="lazy"
+            className="h-full w-full object-cover"
           />
         ) : (
           <span
             aria-hidden="true"
-            className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-[#d5b57a] bg-[#f8efdf] text-base font-bold tracking-[0.08em] text-[#7e5a1f]"
+            className="flex h-full w-full items-center justify-center text-5xl font-bold tracking-[0.08em] text-[#7e5a1f]"
           >
             {initials(writer.name)}
           </span>
         )}
-        <span className="rounded-full border border-black/10 bg-white/80 px-3 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-steel">
+        <span className="absolute left-4 top-4 rounded-full border border-black/10 bg-white/90 px-3 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-steel">
           {published ? "Featured writer" : "Writer we admire"}
         </span>
       </div>
-      <h3 className="mt-5 text-2xl font-semibold tracking-[-0.03em] text-ink">
+      <div className="flex flex-1 flex-col p-7">
+      <h3 className="text-3xl font-semibold tracking-[-0.03em] text-ink">
         {writer.name}
       </h3>
       <p className="mt-2 text-base leading-7 text-steel">{writer.descriptor}</p>
@@ -68,6 +70,7 @@ export function WriterCard({ writer }: { writer: Writer }) {
         >
           {writer.siteLabel} ↗
         </a>
+      </div>
       </div>
     </article>
   );

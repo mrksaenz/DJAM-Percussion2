@@ -71,8 +71,8 @@ export function DirectoryHighlightsSection() {
             Browse all writers
           </Link>
         </div>
-        <div className="mt-10 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
-          {writers.slice(0, 4).map((writer) => (
+        <div className="mt-10 grid gap-6 sm:grid-cols-2">
+          {writers.map((writer) => (
             <WriterCard key={writer.slug} writer={writer} />
           ))}
         </div>

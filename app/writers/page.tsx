@@ -42,7 +42,7 @@ export default function WritersPage() {
             </Link>
             .
           </p>
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+          <div className="mt-12 grid gap-6 sm:grid-cols-2">
             {writers.map((writer) => (
               <WriterCard key={writer.slug} writer={writer} />
             ))}
