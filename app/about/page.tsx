@@ -8,7 +8,7 @@ import { SiteBackdrop } from "@/components/site-backdrop";
 export const metadata: Metadata = {
   title: "About — The Research Mission",
   description:
-    "Percussion Writing researches the best marching and indoor percussion writing sites and celebrates the writers behind great books. Oh, by the way — we write for schools too.",
+    "Percussion Writing researches the best marching and indoor percussion writing sites and celebrates the writers behind great books — and writes custom books for schools too.",
   alternates: { canonical: "/about" },
 };
 
@@ -48,7 +48,7 @@ export default function AboutPage() {
               goes somewhere else. That&apos;s the point.
             </p>
             <p>
-              Oh, by the way — we also write for schools. Custom battery and
+              We also write for schools. Custom battery and
               front ensemble books, 25+ years in, tailored to each
               program&apos;s students and show.{" "}
               <Link

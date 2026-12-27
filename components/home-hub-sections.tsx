@@ -1,16 +1,16 @@
 import Link from "next/link";
 import { WriterCard } from "@/components/writer-card";
 import { learnGuides } from "@/lib/learn";
-import { formatFeatureDate, writers } from "@/lib/writers";
+import { publishedWriters, writers } from "@/lib/writers";
 
-/** Latest published feature, or the next one coming, as a big card. */
+/** Latest published feature as a big card. Renders nothing until a writer
+ * has agreed to a feature and it has published — we never announce dated
+ * features for writers who haven't said yes. Until then, the directory
+ * highlights below carry the writers we admire. */
 export function LatestFeatureSection() {
-  const published = writers.filter((w) => w.status === "published");
-  const featured =
-    published[published.length - 1] ??
-    writers.find((w) => w.status === "coming-soon");
+  const published = publishedWriters();
+  const featured = published[published.length - 1];
   if (!featured) return null;
-  const comingSoon = featured.status === "coming-soon";
 
   return (
     <section className="px-6 py-14 lg:px-8 lg:py-20">
@@ -20,25 +20,20 @@ export function LatestFeatureSection() {
         </p>
         <div className="mt-6 rounded-[2rem] border border-black/5 bg-[linear-gradient(135deg,rgba(241,201,127,0.16),rgba(255,255,255,0.92))] p-8 shadow-card sm:p-10">
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#7e5a1f]">
-            {comingSoon
-              ? `First feature · ${formatFeatureDate(featured.featureDate)}`
-              : "Latest feature"}
+            Latest feature
           </p>
           <h2 className="mt-4 text-3xl font-bold tracking-[-0.04em] text-ink sm:text-4xl">
             {featured.name}
           </h2>
           <p className="mt-3 max-w-3xl text-lg leading-8 text-steel">
-            {featured.descriptor}.{" "}
-            {comingSoon
-              ? "Our opening feature in a series celebrating the writers behind great marching and indoor percussion books — their sound, a piece to hear, and one craft tip for directors."
-              : (featured.whyWeFeature ?? "")}
+            {featured.descriptor}. {featured.whyWeFeature ?? ""}
           </p>
           <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3">
             <Link
               href={`/writers/${featured.slug}`}
               className="text-sm font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
             >
-              {comingSoon ? "About the series" : "Read the feature"}
+              Read the feature
             </Link>
             <a
               href={featured.siteUrl}
@@ -55,7 +50,7 @@ export function LatestFeatureSection() {
   );
 }
 
-/** Directory highlights — the writers coming up in the series. */
+/** Directory highlights — writers we admire (features only once agreed). */
 export function DirectoryHighlightsSection() {
   return (
     <section className="border-t border-black/5 px-6 py-14 lg:px-8 lg:py-20">
@@ -103,7 +98,7 @@ export function StartHereSection() {
     },
     {
       title: "Want us to write yours",
-      body: "Oh, by the way — we write custom books for schools too, tailored to your students and your show.",
+      body: "We write custom books for schools too, tailored to your students and your show.",
       href: "/write-with-us",
       cta: "Write with us",
     },
@@ -148,7 +143,7 @@ export function StartHereSection() {
   );
 }
 
-/** The quiet "oh by the way" arranging strip. */
+/** The quiet arranging strip — the one "Oh, by the way" on the site. */
 export function ArrangingStripSection() {
   return (
     <section className="border-t border-black/5 px-6 py-14 lg:px-8 lg:py-20">

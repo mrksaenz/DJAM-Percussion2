@@ -8,12 +8,14 @@ import { SiteBackdrop } from "@/components/site-backdrop";
 import {
   formatFeatureDate,
   getWriter,
+  publishedWriters,
   specialtyLabels,
-  writers,
 } from "@/lib/writers";
 
+// Feature pages exist only for writers who have agreed to be featured and
+// whose feature has published. Unconfirmed writers get no page at all.
 export function generateStaticParams() {
-  return writers.map((writer) => ({ slug: writer.slug }));
+  return publishedWriters().map((writer) => ({ slug: writer.slug }));
 }
 
 export async function generateMetadata({
@@ -23,7 +25,8 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const writer = getWriter(slug);
-  if (!writer) return { title: "Writers Worth Knowing" };
+  if (!writer || !writer.confirmed || writer.status !== "published")
+    return { title: "Writers Worth Knowing" };
   return {
     title: `${writer.name} — ${writer.descriptor} | Writers Worth Knowing`,
     description: `${writer.name}, ${writer.descriptor}, featured by Percussion Writing in Writers Worth Knowing — great marching and indoor percussion writing, recognized.`,
@@ -57,12 +60,13 @@ export default async function WriterFeaturePage({
 }) {
   const { slug } = await params;
   const writer = getWriter(slug);
-  if (!writer) notFound();
+  if (!writer || !writer.confirmed || writer.status !== "published")
+    notFound();
 
-  const index = writers.findIndex((w) => w.slug === writer.slug);
-  const prev = writers[index - 1];
-  const next = writers[index + 1];
-  const comingSoon = writer.status === "coming-soon";
+  const published = publishedWriters();
+  const index = published.findIndex((w) => w.slug === writer.slug);
+  const prev = published[index - 1];
+  const next = published[index + 1];
 
   return (
     <main className="min-h-screen">
@@ -77,9 +81,9 @@ export default async function WriterFeaturePage({
             &larr; Writers Worth Knowing
           </Link>
           <p className="mt-10 text-sm font-semibold uppercase tracking-[0.24em] text-steel">
-            {comingSoon
-              ? `Feature coming ${formatFeatureDate(writer.featureDate)}`
-              : `Featured ${formatFeatureDate(writer.featureDate)}`}
+            {writer.featureDate
+              ? `Featured ${formatFeatureDate(writer.featureDate)}`
+              : "Featured writer"}
           </p>
           <h1 className="mt-4 text-4xl font-bold tracking-[-0.04em] text-ink sm:text-5xl">
             {writer.name}
@@ -110,38 +114,7 @@ export default async function WriterFeaturePage({
             </figure>
           ) : null}
 
-          {comingSoon ? (
-            <div className="mt-10 rounded-[2rem] border border-black/5 bg-white/85 p-8 shadow-card sm:p-10">
-              <p className="text-lg leading-8 text-steel">
-                {writer.name} is one of the first writers we&apos;re
-                featuring in Writers Worth Knowing — our series celebrating
-                the people behind great marching and indoor percussion books.
-                The full feature, with their sound, a piece to hear, and a
-                craft tip for directors, lands{" "}
-                {formatFeatureDate(writer.featureDate)}.
-              </p>
-              <p className="mt-4 text-lg leading-8 text-steel">
-                In the meantime, go straight to the source:{" "}
-                <a
-                  href={writer.siteUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
-                >
-                  {writer.siteLabel} ↗
-                </a>
-                . And if you&apos;re deciding what to look for in a book, our{" "}
-                <Link
-                  href="/learn"
-                  className="font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
-                >
-                  guides for directors
-                </Link>{" "}
-                are a good place to start.
-              </p>
-            </div>
-          ) : (
-            <>
+          <>
               {writer.whyWeFeature ? (
                 <Section heading="Why we're featuring them">
                   <p>{writer.whyWeFeature}</p>
@@ -200,8 +173,7 @@ export default async function WriterFeaturePage({
                 </a>
                 {writer.socialTag ? <> · {writer.socialTag}</> : null}.
               </p>
-            </>
-          )}
+          </>
 
           <div className="mt-12 rounded-[2rem] border border-black/5 bg-[linear-gradient(145deg,rgba(255,255,255,0.9),rgba(239,244,239,0.92))] p-8 shadow-card">
             <p className="text-base leading-7 text-steel">

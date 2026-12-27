@@ -31,8 +31,8 @@ export default function WriteWithUsPage() {
             Custom percussion books, written for your students.
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-steel">
-            Oh, by the way — alongside researching great percussion writing,
-            we write for schools too. 25+ years of custom battery and front
+            Alongside researching great percussion writing, we write for
+            schools too. 25+ years of custom battery and front
             ensemble arranging, tailored to your personnel, your show, and
             your season. Not sure we&apos;re your fit?{" "}
             <Link

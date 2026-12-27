@@ -29,10 +29,11 @@ export default function WritersPage() {
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-steel">
             We research the best percussion writing sites so directors
-            don&apos;t have to start from a blank search bar. Each feature
-            covers a writer&apos;s sound, one piece to hear, and one craft
-            tip — in their words, approved by them. New features land every
-            other Thursday. Not sure how to judge a book? Start with our{" "}
+            don&apos;t have to start from a blank search bar. Below are
+            writers we admire, with links straight to their work. As writers
+            agree to be featured, each feature covers their sound, one piece
+            to hear, and one craft tip — in their words, approved by them.
+            Not sure how to judge a book? Start with our{" "}
             <Link
               href="/learn"
               className="font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
@@ -52,7 +53,7 @@ export default function WritersPage() {
               href="/write-with-us"
               className="font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
             >
-              Oh, by the way — we write for schools too.
+              We write for schools too.
             </Link>
           </p>
         </div>

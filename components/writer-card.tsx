@@ -1,10 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import {
-  formatFeatureDate,
-  specialtyLabels,
-  type Writer,
-} from "@/lib/writers";
+import { specialtyLabels, type Writer } from "@/lib/writers";
 
 function initials(name: string): string {
   return name
@@ -16,7 +12,7 @@ function initials(name: string): string {
 }
 
 export function WriterCard({ writer }: { writer: Writer }) {
-  const comingSoon = writer.status === "coming-soon";
+  const published = writer.confirmed && writer.status === "published";
   return (
     <article className="flex flex-col rounded-[1.75rem] border border-black/5 bg-white/80 p-7 shadow-card transition-transform duration-300 hover:-translate-y-1">
       <div className="flex items-start justify-between gap-4">
@@ -37,9 +33,7 @@ export function WriterCard({ writer }: { writer: Writer }) {
           </span>
         )}
         <span className="rounded-full border border-black/10 bg-white/80 px-3 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-steel">
-          {comingSoon
-            ? `Feature · ${formatFeatureDate(writer.featureDate)}`
-            : "Featured writer"}
+          {published ? "Featured writer" : "Writer we admire"}
         </span>
       </div>
       <h3 className="mt-5 text-2xl font-semibold tracking-[-0.03em] text-ink">
@@ -58,12 +52,14 @@ export function WriterCard({ writer }: { writer: Writer }) {
         ))}
       </ul>
       <div className="mt-auto flex flex-wrap gap-x-5 gap-y-2 pt-6">
-        <Link
-          href={`/writers/${writer.slug}`}
-          className="text-sm font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
-        >
-          {comingSoon ? "Feature coming soon" : "Read the feature"}
-        </Link>
+        {published ? (
+          <Link
+            href={`/writers/${writer.slug}`}
+            className="text-sm font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
+          >
+            Read the feature
+          </Link>
+        ) : null}
         <a
           href={writer.siteUrl}
           target="_blank"

@@ -1,9 +1,15 @@
 // Writers Worth Knowing — the research hub's data file.
 //
-// One entry per featured writer. The directory (/writers), feature pages
+// One entry per writer. The directory (/writers), feature pages
 // (/writers/[slug]), homepage highlights, and sitemap all render from here.
-// Publishing a feature = filling in the interview fields on an entry and
-// flipping `status` to "published" in one small PR.
+//
+// A writer starts as `confirmed: false` — listed in the directory as a
+// writer we admire, with a link to their site, and nothing more: no
+// feature date, no feature page, no sitemap entry. Only when a writer
+// agrees to be featured do we set `confirmed: true`, add a `featureDate`,
+// fill in the interview fields, and flip `status` to "published" — all in
+// one small PR. We never announce a dated feature for someone who hasn't
+// said yes.
 //
 // Rules baked into the model:
 // - No entry publishes without the writer approving the draft.
@@ -39,9 +45,11 @@ export interface Writer {
   siteLabel: string;
   specialties: WriterSpecialty[];
   region: string;
-  /** ISO date the feature runs (Thursday slot). */
-  featureDate: string;
-  status: "coming-soon" | "published";
+  /** True only once the writer has agreed to be featured. */
+  confirmed: boolean;
+  /** ISO date the feature runs. Set only for confirmed writers. */
+  featureDate?: string;
+  status: "admired" | "published";
   /** Optional; only with the writer's permission. */
   photo?: string;
   /** Mark's voice, 60–90 words. Filled when the feature is written. */
@@ -59,32 +67,32 @@ export interface Writer {
   socialTag?: string;
 }
 
-// Seeded Dec 2026 with Mark's four personal picks, in feature order.
-// Entries stay "coming-soon" — with no interview content — until each
-// writer answers the three questions and approves their draft.
+// Seeded Dec 2026 with Mark's four personal picks. All start unconfirmed:
+// admired writers with site links, no dates, no feature pages, until each
+// agrees to a feature and approves their draft.
 export const writers: Writer[] = [
   {
     slug: "chris-romanowski",
     name: "Chris Romanowski",
     descriptor:
-      "Percussion director, Hillgrove HS · Atlanta CV caption head/arranger",
+      "Percussion director, Hillgrove HS · arranger, designer and judge, formerly Atlanta CV",
     siteUrl: "https://www.hillgroveband.com/chris_romanowski",
     siteLabel: "hillgroveband.com",
     specialties: ["battery", "indoor", "full-ensemble"],
     region: "Georgia / Southeast",
-    featureDate: "2027-01-28",
-    status: "coming-soon",
+    confirmed: false,
+    status: "admired",
   },
   {
     slug: "bryan-harmsen",
     name: "Bryan Harmsen",
-    descriptor: "Visaudio Designs · front ensemble arranger & sound designer",
+    descriptor: "Visaudio Designs",
     siteUrl: "https://visaud.io/",
     siteLabel: "visaud.io",
     specialties: ["front-ensemble", "indoor", "sound-design"],
     region: "Georgia / Southeast",
-    featureDate: "2027-02-11",
-    status: "coming-soon",
+    confirmed: false,
+    status: "admired",
   },
   {
     slug: "manny-maldonado",
@@ -94,8 +102,8 @@ export const writers: Writer[] = [
     siteLabel: "mjmworks.com",
     specialties: ["full-ensemble", "battery"],
     region: "Texas",
-    featureDate: "2027-02-25",
-    status: "coming-soon",
+    confirmed: false,
+    status: "admired",
   },
   {
     slug: "jim-casella",
@@ -105,13 +113,18 @@ export const writers: Writer[] = [
     siteLabel: "tapspace.com",
     specialties: ["publisher", "battery", "indoor"],
     region: "Oregon / Pacific Northwest",
-    featureDate: "2027-03-11",
-    status: "coming-soon",
+    confirmed: false,
+    status: "admired",
   },
 ];
 
 export function getWriter(slug: string): Writer | undefined {
   return writers.find((writer) => writer.slug === slug);
+}
+
+/** Writers with a public feature page: agreed, dated, published. */
+export function publishedWriters(): Writer[] {
+  return writers.filter((w) => w.confirmed && w.status === "published");
 }
 
 export function formatFeatureDate(iso: string): string {
