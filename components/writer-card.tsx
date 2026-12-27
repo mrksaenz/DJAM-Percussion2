@@ -13,7 +13,7 @@ function initials(name: string): string {
 export function WriterCard({ writer }: { writer: Writer }) {
   const published = writer.confirmed && writer.status === "published";
   return (
-    <article className="flex flex-col overflow-hidden rounded-[1.75rem] border border-black/5 bg-white/80 shadow-card transition-transform duration-300 hover:-translate-y-1">
+    <article className="relative flex flex-col overflow-hidden rounded-[1.75rem] border border-black/5 bg-white/80 shadow-card transition-transform duration-300 hover:-translate-y-1">
       <div
         className="relative flex aspect-[16/10] w-full items-center justify-center overflow-hidden"
         style={{ backgroundColor: writer.tileColor ?? "#f8efdf" }}
@@ -37,6 +37,11 @@ export function WriterCard({ writer }: { writer: Writer }) {
             alt={writer.name}
             loading="lazy"
             className="absolute inset-0 h-full w-full object-cover"
+            style={
+              writer.imagePosition
+                ? { objectPosition: writer.imagePosition }
+                : undefined
+            }
           />
         ) : (
           <span
@@ -70,16 +75,19 @@ export function WriterCard({ writer }: { writer: Writer }) {
         {published ? (
           <Link
             href={`/writers/${writer.slug}`}
-            className="text-sm font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
+            className="relative z-10 text-sm font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
           >
             Read the feature
           </Link>
         ) : null}
+        {/* Stretched link: the whole tile opens the writer's main site
+            in a new tab. "Read the feature" sits above it (z-10). */}
         <a
           href={writer.siteUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-sm font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
+          aria-label={`${writer.name} — ${writer.siteLabel} (opens in a new tab)`}
+          className="text-sm font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition after:absolute after:inset-0 hover:decoration-[#c08c2e] focus-visible:outline-none focus-visible:after:ring-2 focus-visible:after:ring-inset focus-visible:after:ring-[#c08c2e]"
         >
           {writer.siteLabel} ↗
         </a>

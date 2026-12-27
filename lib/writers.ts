@@ -56,6 +56,9 @@ export interface Writer {
    * asked permission in outreach and can swap/remove it any time. */
   image?: string;
   imageSource?: string;
+  /** CSS object-position for the tile crop, e.g. "center 15%" to keep a
+   * face in frame when the source photo is portrait. */
+  imagePosition?: string;
   /** Brand logo/mark from the writer's site, shown on a colored tile. */
   logo?: string;
   /** Tile header background (brand-ish color) behind logo/photo. */
@@ -92,6 +95,7 @@ export const writers: Writer[] = [
     status: "admired",
     image: "https://www.hillgroveband.com/assets/06466/3b51cadb244e48105f3a7dfec221fa10",
     imageSource: "hillgroveband.com bio photo",
+    imagePosition: "center 20%",
     tileColor: "#7a1f2b",
   },
   {
@@ -108,6 +112,7 @@ export const writers: Writer[] = [
     image:
       "https://www.ausdemore.com/uploads/1/3/3/1/133187803/dsc00178_orig.jpg",
     imageSource: "ausdemore.com photo",
+    imagePosition: "center 15%",
     tileColor: "#1d4e6b",
   },
   {
@@ -129,7 +134,7 @@ export const writers: Writer[] = [
     slug: "manny-maldonado",
     name: "Manny Maldonado",
     descriptor: "Founder & chief arranger, MJM Works",
-    siteUrl: "https://www.mjmworks.com/team/Manny-Maldonado",
+    siteUrl: "https://www.mjmworks.com/",
     siteLabel: "mjmworks.com",
     specialties: ["full-ensemble", "battery"],
     region: "Texas",
@@ -144,8 +149,8 @@ export const writers: Writer[] = [
     slug: "jim-casella",
     name: "Jim Casella",
     descriptor: "Composer & publisher · co-founder, Tapspace",
-    siteUrl: "https://tapspace.com/artist/jim-casella/",
-    siteLabel: "tapspace.com",
+    siteUrl: "https://jimcasella.com/",
+    siteLabel: "jimcasella.com",
     specialties: ["publisher", "battery", "indoor"],
     region: "Oregon / Pacific Northwest",
     confirmed: false,
