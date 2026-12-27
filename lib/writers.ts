@@ -56,6 +56,10 @@ export interface Writer {
    * asked permission in outreach and can swap/remove it any time. */
   image?: string;
   imageSource?: string;
+  /** Brand logo/mark from the writer's site, shown on a colored tile. */
+  logo?: string;
+  /** Tile header background (brand-ish color) behind logo/photo. */
+  tileColor?: string;
   /** Mark's voice, 60–90 words. Filled when the feature is written. */
   whyWeFeature?: string;
   /** 100–150 words, from interview Q1 + verifiable credits. */
@@ -88,6 +92,7 @@ export const writers: Writer[] = [
     status: "admired",
     image: "https://www.hillgroveband.com/assets/06466/3b51cadb244e48105f3a7dfec221fa10",
     imageSource: "hillgroveband.com bio photo",
+    tileColor: "#7a1f2b",
   },
   {
     slug: "jeff-ausdemore",
@@ -103,6 +108,7 @@ export const writers: Writer[] = [
     image:
       "https://www.ausdemore.com/uploads/1/3/3/1/133187803/dsc00178_orig.jpg",
     imageSource: "ausdemore.com photo",
+    tileColor: "#1d4e6b",
   },
   {
     slug: "bryan-harmsen",
@@ -116,6 +122,8 @@ export const writers: Writer[] = [
     status: "admired",
     image: "https://visaud.io/cdn/shop/files/wooden-table-with-wireless-earphones.jpg?v=1726066589&width=800",
     imageSource: "visaud.io homepage image",
+    tileColor: "#0f766e",
+    logo: "https://www.google.com/s2/favicons?domain=visaud.io&sz=256",
   },
   {
     slug: "manny-maldonado",
@@ -129,6 +137,8 @@ export const writers: Writer[] = [
     status: "admired",
     image: "https://www.mjmworks.com/img/bios/1.jpg",
     imageSource: "mjmworks.com bio photo",
+    tileColor: "#b45309",
+    logo: "https://www.mjmworks.com/apple-touch-icon.png",
   },
   {
     slug: "jim-casella",
@@ -142,6 +152,8 @@ export const writers: Writer[] = [
     status: "admired",
     image: "https://images.squarespace-cdn.com/content/v1/537ec6e2e4b098977ffcee2d/1725899150402-HZM0OCLO5JPGMXWXEO2Z/Jim_Casella.jpg?format=800w",
     imageSource: "jimcasella.com photo",
+    tileColor: "#111827",
+    logo: "https://www.google.com/s2/favicons?domain=tapspace.com&sz=256",
   },
 ];
 

@@ -14,8 +14,21 @@ export function WriterCard({ writer }: { writer: Writer }) {
   const published = writer.confirmed && writer.status === "published";
   return (
     <article className="flex flex-col overflow-hidden rounded-[1.75rem] border border-black/5 bg-white/80 shadow-card transition-transform duration-300 hover:-translate-y-1">
-      <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#f8efdf]">
-        {writer.image ? (
+      <div
+        className="relative flex aspect-[16/10] w-full items-center justify-center overflow-hidden"
+        style={{ backgroundColor: writer.tileColor ?? "#f8efdf" }}
+      >
+        {writer.logo ? (
+          // Brand mark from the writer's public website, on a clean plate
+          // so mismatched logos still look intentional.
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={writer.logo}
+            alt={`${writer.name} logo`}
+            loading="lazy"
+            className="max-h-[55%] max-w-[60%] rounded-2xl bg-white/95 object-contain p-4 shadow-card"
+          />
+        ) : writer.image ? (
           // Hotlinked from the writer's public website; swapped for a
           // writer-supplied photo (or removed) on request.
           // eslint-disable-next-line @next/next/no-img-element
@@ -23,7 +36,7 @@ export function WriterCard({ writer }: { writer: Writer }) {
             src={writer.image}
             alt={writer.name}
             loading="lazy"
-            className="h-full w-full object-cover"
+            className="absolute inset-0 h-full w-full object-cover"
           />
         ) : (
           <span
