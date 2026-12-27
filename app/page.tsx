@@ -1,15 +1,23 @@
-import { AboutSection } from "@/components/about-section";
-import { BioSection } from "@/components/bio-section";
-import { ContactSection } from "@/components/contact-section";
-import { Footer } from "@/components/footer";
+import type { Metadata } from "next";
 import { FacebookEmbedSection } from "@/components/facebook-embed-section";
+import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { HeroSection } from "@/components/hero-section";
-import { InsightsSection } from "@/components/insights-section";
-import { PortfolioSection } from "@/components/portfolio-section";
-import { SamplesSection } from "@/components/samples-section";
-import { TailoredSection } from "@/components/tailored-section";
+import {
+  ArrangingStripSection,
+  DirectoryHighlightsSection,
+  LatestFeatureSection,
+  StartHereSection,
+} from "@/components/home-hub-sections";
 import { SiteBackdrop } from "@/components/site-backdrop";
+
+export const metadata: Metadata = {
+  title:
+    "Percussion Writing — Writers Worth Knowing & Custom Arranging",
+  description:
+    "We research the best marching and indoor percussion writing sites, feature the writers behind great books, and teach directors what to look for. Oh, by the way — we write for schools too.",
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   return (
@@ -17,14 +25,11 @@ export default function Home() {
       <SiteBackdrop />
       <Header />
       <HeroSection />
-      <AboutSection />
-      <BioSection />
-      <PortfolioSection />
-      <SamplesSection />
-      <TailoredSection />
-      <InsightsSection />
+      <LatestFeatureSection />
+      <DirectoryHighlightsSection />
+      <StartHereSection />
+      <ArrangingStripSection />
       <FacebookEmbedSection />
-      <ContactSection />
       <Footer />
     </main>
   );
