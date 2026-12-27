@@ -71,7 +71,7 @@ export function DirectoryHighlightsSection() {
             Browse all writers
           </Link>
         </div>
-        <div className="mt-10 grid gap-6 sm:grid-cols-2">
+        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {writers.map((writer) => (
             <WriterCard key={writer.slug} writer={writer} />
           ))}
@@ -143,39 +143,33 @@ export function StartHereSection() {
   );
 }
 
-/** The quiet arranging strip — the one "Oh, by the way" on the site. */
+/** Compact arranging tile, right after the hero. */
 export function ArrangingStripSection() {
   return (
-    <section className="border-t border-black/5 px-6 py-14 lg:px-8 lg:py-20">
-      <div className="mx-auto max-w-6xl rounded-[2rem] border border-black/5 bg-white/80 p-8 shadow-card sm:p-10">
-        <div className="grid gap-8 lg:grid-cols-[1.3fr_0.7fr] lg:items-center">
-          <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.24em] text-steel">
-              Oh, by the way
-            </p>
-            <h2 className="mt-4 text-3xl font-bold tracking-[-0.04em] text-ink sm:text-4xl">
-              We also write for schools.
-            </h2>
-            <p className="mt-4 max-w-2xl text-lg leading-8 text-steel">
-              25+ years of custom battery and front ensemble books, written to
-              your students, your show, and your season — with a teacher-first
-              process from first draft to field.
-            </p>
-          </div>
-          <div className="flex flex-col gap-3 sm:flex-row lg:flex-col lg:items-start">
-            <Link
-              href="/write-with-us"
-              className="inline-flex items-center justify-center rounded-full bg-ink px-7 py-3 text-sm font-semibold text-white transition hover:bg-black"
-            >
-              Hear the writing
-            </Link>
-            <Link
-              href="/write-with-us#contact"
-              className="inline-flex items-center justify-center rounded-full border border-[#d7b26d] bg-[#f6ecda] px-7 py-3 text-sm font-semibold text-ink transition hover:border-[#c08c2e] hover:bg-[#efddb8]"
-            >
-              Get a quote
-            </Link>
-          </div>
+    <section className="px-6 pt-2 lg:px-8">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 rounded-[1.5rem] border border-black/5 bg-white/80 px-6 py-5 shadow-card sm:px-8">
+        <div>
+          <h2 className="text-xl font-bold tracking-[-0.03em] text-ink sm:text-2xl">
+            Looking for an arranger?
+          </h2>
+          <p className="mt-1 max-w-xl text-sm leading-6 text-steel">
+            We also write for schools — 25+ years of custom battery and front
+            ensemble books, written to your students and your show.
+          </p>
+        </div>
+        <div className="flex flex-wrap gap-3">
+          <Link
+            href="/write-with-us"
+            className="inline-flex items-center justify-center rounded-full bg-ink px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-black"
+          >
+            Hear the writing
+          </Link>
+          <Link
+            href="/write-with-us#contact"
+            className="inline-flex items-center justify-center rounded-full border border-[#d7b26d] bg-[#f6ecda] px-6 py-2.5 text-sm font-semibold text-ink transition hover:border-[#c08c2e] hover:bg-[#efddb8]"
+          >
+            Get a quote
+          </Link>
         </div>
       </div>
     </section>

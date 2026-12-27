@@ -15,7 +15,7 @@ export function WriterCard({ writer }: { writer: Writer }) {
   return (
     <article className="relative flex flex-col overflow-hidden rounded-[1.75rem] border border-black/5 bg-white/80 shadow-card transition-transform duration-300 hover:-translate-y-1">
       <div
-        className="relative flex aspect-[16/10] w-full items-center justify-center overflow-hidden"
+        className="relative flex aspect-[16/9] w-full items-center justify-center overflow-hidden"
         style={{ backgroundColor: writer.tileColor ?? "#f8efdf" }}
       >
         {writer.logo ? (
@@ -55,11 +55,11 @@ export function WriterCard({ writer }: { writer: Writer }) {
           {published ? "Featured writer" : "Writer we admire"}
         </span>
       </div>
-      <div className="flex flex-1 flex-col p-7">
-      <h3 className="text-3xl font-semibold tracking-[-0.03em] text-ink">
+      <div className="flex flex-1 flex-col p-5">
+      <h3 className="text-2xl font-semibold tracking-[-0.03em] text-ink">
         {writer.name}
       </h3>
-      <p className="mt-2 text-base leading-7 text-steel">{writer.descriptor}</p>
+      <p className="mt-2 text-sm leading-6 text-steel">{writer.descriptor}</p>
       <p className="mt-3 text-sm font-medium text-steel">{writer.region}</p>
       <ul className="mt-4 flex flex-wrap gap-2">
         {writer.specialties.map((specialty) => (
@@ -71,7 +71,7 @@ export function WriterCard({ writer }: { writer: Writer }) {
           </li>
         ))}
       </ul>
-      <div className="mt-auto flex flex-wrap gap-x-5 gap-y-2 pt-6">
+      <div className="mt-auto flex flex-wrap gap-x-5 gap-y-2 pt-4">
         {published ? (
           <Link
             href={`/writers/${writer.slug}`}
