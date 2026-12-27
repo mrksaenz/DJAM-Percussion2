@@ -91,7 +91,7 @@ export default function PrivacyPage() {
             </a>{" "}
             or use the{" "}
             <Link
-              href="/#contact"
+              href="/write-with-us#contact"
               className="font-semibold text-[#7e5a1f] underline decoration-[#f1c97f]/50 underline-offset-4 hover:decoration-[#c08c2e]"
             >
               contact form

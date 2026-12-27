@@ -52,7 +52,7 @@ export default function FromSketchToField() {
       <article className="px-6 py-16 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-3xl">
           <Link
-            href="/#insights"
+            href="/insights"
             className="inline-flex text-sm font-semibold text-[#7e5a1f] underline decoration-[#f1c97f]/50 underline-offset-4 transition hover:decoration-[#c08c2e]"
           >
             &larr; Back to Insights
@@ -168,7 +168,7 @@ export default function FromSketchToField() {
               come back with a quote.
             </p>
             <Link
-              href="/#contact"
+              href="/write-with-us#contact"
               className="mt-5 inline-flex items-center justify-center rounded-full bg-ink px-7 py-3 text-sm font-semibold text-white transition hover:bg-black"
             >
               Request a Quote
