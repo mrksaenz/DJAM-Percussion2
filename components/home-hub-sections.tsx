@@ -61,7 +61,7 @@ export function DirectoryHighlightsSection() {
               The directory
             </p>
             <h2 className="mt-4 text-4xl font-bold tracking-[-0.04em] text-ink sm:text-5xl">
-              Writers worth knowing
+              Writers Worth Knowing
             </h2>
           </div>
           <Link
@@ -107,7 +107,7 @@ export function StartHereSection() {
     <section className="border-t border-black/5 px-6 py-14 lg:px-8 lg:py-20">
       <div className="mx-auto max-w-6xl">
         <p className="text-sm font-semibold uppercase tracking-[0.24em] text-steel">
-          Start here, directors
+          Start here
         </p>
         <div className="mt-8 grid gap-5 md:grid-cols-3">
           {doors.map((door) => (

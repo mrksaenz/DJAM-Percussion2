@@ -24,9 +24,8 @@ export function HeroSection() {
             Great percussion writing deserves an audience.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-white sm:text-xl">
-            Features and a directory of marching &amp; indoor percussion
-            writers worth knowing — researched and written by a working
-            arranger, because good writing should be easy to find.
+            A directory of marching &amp; indoor percussion writers worth
+            knowing.
           </p>
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">
             <Link

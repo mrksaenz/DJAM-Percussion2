@@ -7,9 +7,9 @@ import { WriterCard } from "@/components/writer-card";
 import { writers } from "@/lib/writers";
 
 export const metadata: Metadata = {
-  title: "Marching & Indoor Percussion Writers Worth Knowing",
+  title: "Writers Worth Knowing | Percussion Writing",
   description:
-    "A directory of marching and indoor percussion writers worth knowing — featured by Percussion Writing, because good writing deserves an audience.",
+    "Marching and indoor percussion writers worth knowing — a directory by Percussion Writing.",
   alternates: { canonical: "/writers" },
 };
 
@@ -21,18 +21,15 @@ export default function WritersPage() {
       <section className="px-6 py-16 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-6xl">
           <p className="text-sm font-semibold uppercase tracking-[0.24em] text-steel">
-            Writers Worth Knowing
+            The directory
           </p>
           <h1 className="mt-4 max-w-4xl text-4xl font-bold tracking-[-0.05em] text-ink sm:text-5xl">
-            Great marching &amp; indoor percussion writers, featured because
-            good writing deserves an audience.
+            Writers Worth Knowing
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-steel">
-            We research the best percussion writing sites so directors
-            don&apos;t have to start from a blank search bar. Below are
-            writers we admire, with links straight to their work. As writers
-            agree to be featured, each feature covers their sound, one piece
-            to hear, and one craft tip — in their words, approved by them.
+            Writers we admire, with links straight to their work. Features
+            cover their sound, one piece to hear, and one craft tip — in
+            their words, approved by them.
             Not sure how to judge a book? Start with our{" "}
             <Link
               href="/learn"
