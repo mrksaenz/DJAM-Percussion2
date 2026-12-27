@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { WriterCard } from "@/components/writer-card";
+import { WriterCard, WriterLinkList } from "@/components/writer-card";
 import { learnGuides } from "@/lib/learn";
 import { publishedWriters, writers } from "@/lib/writers";
 
@@ -76,6 +76,7 @@ export function DirectoryHighlightsSection() {
             <WriterCard key={writer.slug} writer={writer} />
           ))}
         </div>
+        <WriterLinkList writers={writers} />
       </div>
     </section>
   );

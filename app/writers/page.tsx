@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { SiteBackdrop } from "@/components/site-backdrop";
-import { WriterCard } from "@/components/writer-card";
+import { WriterCard, WriterLinkList } from "@/components/writer-card";
 import { writers } from "@/lib/writers";
 
 export const metadata: Metadata = {
@@ -44,6 +44,7 @@ export default function WritersPage() {
               <WriterCard key={writer.slug} writer={writer} />
             ))}
           </div>
+          <WriterLinkList writers={writers} />
           <p className="mt-12 max-w-3xl text-base leading-7 text-steel">
             Looking for a custom book for your program?{" "}
             <Link

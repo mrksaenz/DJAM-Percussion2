@@ -1,6 +1,31 @@
 import Link from "next/link";
 import { specialtyLabels, type Writer } from "@/lib/writers";
 
+/** Simple plain links to each writer's site, under the tiles. */
+export function WriterLinkList({ writers }: { writers: Writer[] }) {
+  return (
+    <nav aria-label="Writer links" className="mt-10">
+      <p className="text-sm font-semibold uppercase tracking-[0.24em] text-steel">
+        Their sites
+      </p>
+      <ul className="mt-4 grid gap-x-8 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
+        {writers.map((writer) => (
+          <li key={writer.slug}>
+            <a
+              href={writer.siteUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-base font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
+            >
+              {writer.name} — {writer.siteLabel} ↗
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+}
+
 function initials(name: string): string {
   return name
     .split(" ")
