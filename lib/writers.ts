@@ -155,6 +155,19 @@ export const writers: Writer[] = [
     tileColor: "#111827",
     logo: "https://www.google.com/s2/favicons?domain=tapspace.com&sz=256",
   },
+  {
+    slug: "colin-mcnutt",
+    name: "Colin McNutt",
+    descriptor:
+      "Director of Percussion, Boston Crusaders (2025 DCI World Champions)",
+    siteUrl: "https://remo.com/profile/colin-mcnutt",
+    siteLabel: "remo.com profile",
+    specialties: ["battery", "full-ensemble"],
+    region: "Massachusetts / Northeast",
+    confirmed: false,
+    status: "admired",
+    tileColor: "#991b1b",
+  },
 ];
 
 export function getWriter(slug: string): Writer | undefined {
