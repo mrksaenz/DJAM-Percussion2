@@ -40,7 +40,7 @@ export default async function InsightPost({
       <article className="px-6 py-16 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-3xl">
           <Link
-            href="/#insights"
+            href="/insights"
             className="inline-flex text-sm font-semibold text-[#7e5a1f] underline decoration-[#f1c97f]/50 underline-offset-4 transition hover:decoration-[#c08c2e]"
           >
             &larr; Back to Insights
@@ -70,7 +70,7 @@ export default async function InsightPost({
               book built around them.
             </p>
             <Link
-              href="/#contact"
+              href="/write-with-us#contact"
               className="mt-6 inline-flex items-center justify-center rounded-full bg-[#f1c97f] px-7 py-3 text-sm font-semibold text-ink transition hover:bg-[#e3b45b]"
             >
               Request a Quote
