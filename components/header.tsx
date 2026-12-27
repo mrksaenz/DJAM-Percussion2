@@ -2,6 +2,7 @@ import Link from "next/link";
 
 const navigationItems = [
   { label: "Writers", href: "/writers" },
+  { label: "Directory", href: "/directory" },
   { label: "Learn", href: "/learn" },
   { label: "Insights", href: "/insights" },
   { label: "Write With Us", href: "/write-with-us" },
