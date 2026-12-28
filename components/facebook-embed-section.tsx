@@ -1,17 +1,17 @@
 export function FacebookEmbedSection() {
   return (
-    <section id="facebook" className="border-t border-black/5 px-6 py-20 lg:px-8 lg:py-28" aria-labelledby="facebook-heading">
+    <section id="facebook" className="border-t-[1.5px] border-ink bg-paper2/60 px-5 py-14 sm:px-6 lg:px-8 lg:py-20" aria-labelledby="facebook-heading">
       <div className="mx-auto max-w-6xl text-center">
-        <p className="text-sm font-semibold uppercase tracking-[0.24em] text-steel">
+        <p className="font-mono text-xs uppercase tracking-[0.2em] text-rosewood">
           Follow Along
         </p>
-        <h2 id="facebook-heading" className="mt-4 text-4xl font-bold tracking-[-0.04em] text-ink sm:text-5xl">
+        <h2 id="facebook-heading" className="mt-3 font-display text-4xl font-extrabold uppercase leading-[0.95] tracking-tight text-ink sm:text-5xl">
           Latest from Percussion Writing
         </h2>
-        <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-steel">
-          Writing tips and book excerpts from the Percussion Writing Facebook Page.
+        <p className="mx-auto mt-4 max-w-2xl font-serif text-xl italic leading-8 text-steel">
+          Guides, writer features, and teacher spotlights from the Percussion Writing Facebook Page.
         </p>
-        <div className="mt-12 flex justify-center">
+        <div className="mx-auto mt-10 flex max-w-[532px] justify-center border-[1.5px] border-ink bg-tape p-2">
           <iframe
             title="Latest from Percussion Writing on Facebook"
             src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61597084950218&tabs=timeline&width=500&height=600&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false"
