@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
@@ -27,6 +28,18 @@ export default function ResourcesPage() {
             We&apos;re one small site. These folks teach too — go learn from
             them.
           </p>
+          <figure className="mt-10">
+            <div className="relative aspect-[16/7] overflow-hidden border-[1.5px] border-ink">
+              <Image
+                src="/images/resources-rooftop-drums.svg"
+                alt="Drums on a rooftop with a city skyline behind them"
+                fill
+                sizes="(max-width: 1024px) 100vw, 72rem"
+                unoptimized
+                className="photo-grade object-cover"
+              />
+            </div>
+          </figure>
           <ul className="mt-12 divide-y divide-ink/15 border-y-[1.5px] border-ink">
             {resources.map((resource, index) => (
               <li key={resource.name}>

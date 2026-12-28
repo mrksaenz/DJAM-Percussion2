@@ -56,9 +56,6 @@ export function LearnStartHereSection() {
                 />
                 <span className="tape-label absolute left-3 top-3">Rehearsal</span>
               </div>
-              <figcaption className="mt-2 font-mono text-[0.65rem] uppercase tracking-[0.16em] text-steel">
-                Bass drum, tape and all. Real photo.
-              </figcaption>
             </figure>
           </div>
           <ol className="divide-y divide-ink/15 border-y-[1.5px] border-ink">
@@ -277,10 +274,11 @@ export function TeachersPreviewSection() {
         <figure>
           <div className="relative aspect-[4/3] overflow-hidden border-[1.5px] border-ink">
             <Image
-              src="/photo-trumpets-grass.jpg"
-              alt="Row of trumpets resting on grass at golden hour"
+              src="/images/teachers-tenor-line.svg"
+              alt="Tenor drum line on the field"
               fill
               sizes="(max-width: 1024px) 100vw, 36rem"
+                  unoptimized
               className="photo-grade object-cover"
             />
             <span
@@ -290,9 +288,6 @@ export function TeachersPreviewSection() {
               Golden hour, rehearsal done
             </span>
           </div>
-          <figcaption className="mt-2 font-mono text-[0.65rem] uppercase tracking-[0.16em] text-steel">
-            Real photo. Drive library slots for classroom shots coming.
-          </figcaption>
         </figure>
         <div>
           <SectionLabel>No. 04 — Teachers</SectionLabel>

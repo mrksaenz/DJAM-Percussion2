@@ -17,7 +17,7 @@ import {
 } from "@/components/home-hub-sections";
 
 export const metadata: Metadata = {
-  title: "Percussion Writing — Great Books. Great Teachers.",
+  title: "Percussion Writing — Great Beats. Great Teachers.",
   description:
     "A field guide for band directors: writers worth knowing, a directory of who writes marching percussion books, guides on what to look for, and teachers worth celebrating.",
   alternates: { canonical: "/" },

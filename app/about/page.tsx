@@ -99,7 +99,7 @@ export default function AboutPage() {
                 </span>
               </span>
               <span className="font-mono text-[0.68rem] uppercase tracking-[0.16em] text-rosewood">
-                Runs this site
+                Creator
               </span>
             </li>
           </ul>
@@ -127,9 +127,6 @@ export default function AboutPage() {
                 />
                 <span className="tape-label absolute left-3 top-3">El Paso, TX</span>
               </div>
-              <figcaption className="mt-2 font-mono text-[0.65rem] uppercase tracking-[0.16em] text-steel">
-                Mark Saenz — maintainer, writer, educator
-              </figcaption>
             </figure>
             <div>
               <h2 className="font-serif text-3xl font-medium text-ink">

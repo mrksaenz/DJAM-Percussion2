@@ -143,7 +143,7 @@ export function WriterCard({
   );
 }
 
-/** Mark, listed among the writers — maintainer and writer, not a secret,
+/** Mark, listed among the writers — creator, not a secret,
  * and never featured or scored on his own site. No photo here by design. */
 export function MaintainerCard({ offset = false }: { offset?: boolean }) {
   return (
@@ -163,7 +163,7 @@ export function MaintainerCard({ offset = false }: { offset?: boolean }) {
           className="tape-label absolute left-3 top-3"
           style={{ transform: "rotate(1.5deg)" }}
         >
-          Runs this site
+          Creator
         </span>
       </div>
       <div className="flex flex-1 flex-col p-5">
@@ -171,8 +171,7 @@ export function MaintainerCard({ offset = false }: { offset?: boolean }) {
           {maintainer.name}
         </h3>
         <p className="mt-2 text-sm leading-6 text-steel">
-          {maintainer.descriptor}. One of these people — listed here so you
-          can find everybody, including him.
+          {maintainer.descriptor}.
         </p>
         <p className="mt-3 font-mono text-[0.7rem] uppercase tracking-[0.16em] text-steel">
           {maintainer.region}

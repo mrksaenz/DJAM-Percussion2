@@ -198,7 +198,7 @@ export function formatFeatureDate(iso: string): string {
 export const maintainer = {
   name: "Mark Saenz",
   descriptor:
-    "Maintainer of this site · percussion writer & educator, El Paso, Texas",
+    "Creator of percussionwriting.com",
   region: "El Paso, Texas",
   specialties: ["battery", "front-ensemble"] as WriterSpecialty[],
   aboutHref: "/about",

@@ -34,10 +34,11 @@ export default function TeachersPage() {
             <figure>
               <div className="relative aspect-[4/3] overflow-hidden border-[1.5px] border-ink">
                 <Image
-                  src="/photo-trumpets-grass.jpg"
-                  alt="Row of trumpets resting on grass at golden hour"
+                  src="/images/teachers-tenor-line.svg"
+                  alt="Tenor drum line on the field"
                   fill
                   sizes="(max-width: 1024px) 100vw, 36rem"
+                  unoptimized
                   className="photo-grade object-cover"
                 />
                 <span
@@ -47,10 +48,6 @@ export default function TeachersPage() {
                   Rehearsal done
                 </span>
               </div>
-              <figcaption className="mt-2 font-mono text-[0.65rem] uppercase tracking-[0.16em] text-steel">
-                Real photo. Classroom and rehearsal shots join when teachers
-                send theirs.
-              </figcaption>
             </figure>
             <div className="space-y-5 leading-7 text-steel">
               <p>

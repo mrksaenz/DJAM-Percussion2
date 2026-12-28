@@ -51,18 +51,15 @@ export default function LearnPage() {
             <figure>
               <div className="relative aspect-[16/8] overflow-hidden border-[1.5px] border-ink">
                 <Image
-                  src="/photo-bass-drum.jpg"
-                  alt="Taped bass drum mallet resting on a bass drum"
+                  src="/images/learn-score-congas.svg"
+                  alt="Congas and a lit score in a dark front ensemble"
                   fill
                   sizes="(max-width: 1024px) 100vw, 30rem"
+                  unoptimized
                   className="photo-grade object-cover"
                 />
                 <span className="tape-label absolute left-3 top-3">Start here</span>
               </div>
-              <figcaption className="mt-2 font-mono text-[0.65rem] uppercase tracking-[0.16em] text-steel">
-                Real photo. Score-page and rehearsal slots join from the
-                Drive library.
-              </figcaption>
             </figure>
           </div>
 

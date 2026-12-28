@@ -20,7 +20,7 @@ export function Footer() {
         <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
           <div className="max-w-sm">
             <p className="font-serif text-2xl italic leading-snug">
-              Great books. Great teachers.
+              Great beats. Great teachers.
             </p>
             <p className="mt-3 text-sm leading-6 text-tape/75">
               A field guide for band directors, kept by Mark Saenz in El

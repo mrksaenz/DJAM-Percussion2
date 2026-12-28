@@ -30,7 +30,7 @@ export default function WritersPage() {
             Writers Worth Knowing
           </h1>
           <p className="mt-6 max-w-3xl font-serif text-xl leading-8 text-ink">
-            Everybody on one list — including the guy who runs this site.
+            Everybody on one list.
             Find someone. Features cover their sound, one piece to hear, and
             one craft tip, in their words and approved by them.
           </p>
