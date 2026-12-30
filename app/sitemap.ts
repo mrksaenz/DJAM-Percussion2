@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { insightCards } from "@/lib/content";
+import { directoryEntries } from "@/lib/directory";
 import { learnGuides } from "@/lib/learn";
 import { publishedWriters } from "@/lib/writers";
 
@@ -11,6 +12,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/writers`, changeFrequency: "weekly" as const, priority: 0.9 },
     ...publishedWriters().map((writer) => ({
       url: `${BASE}/writers/${writer.slug}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
+    { url: `${BASE}/directory`, changeFrequency: "weekly" as const, priority: 0.9 },
+    ...directoryEntries.map((entry) => ({
+      url: `${BASE}/directory/${entry.slug}`,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
