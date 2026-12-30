@@ -75,9 +75,12 @@ export default async function DirectoryEntryPage({
                   <span className="text-2xl text-steel">/30</span>
                 </p>
                 <p className="mt-3 text-base leading-7 text-steel">
-                  How well this fits a school program, across the six
-                  things directors ask about. Not a talent ranking — these
-                  folks can write.
+                  <Link
+                    href="/directory/how-we-score"
+                    className="font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
+                  >
+                    How the Director Fit Score works →
+                  </Link>
                 </p>
               </div>
 

@@ -187,21 +187,16 @@ export function DirectoryPreviewSection() {
         <h2 className="mt-3 font-display text-4xl font-extrabold uppercase leading-[0.95] tracking-tight sm:text-5xl">
           Who writes the book?
         </h2>
-        <div className="mt-4 max-w-3xl space-y-4 font-serif text-xl leading-8 text-tape/90">
-          <p>
-            These are the people and shops writing great percussion books
-            for school bands. We celebrate what they do — and we help you
-            find the right fit for your program.
-          </p>
-          <p className="text-lg leading-8 text-tape/80">
-            Our Director Fit Score looks at six things, each out of 5:
-            fit to your band, difficulty you can dial up or down,
-            electronics load, clear readable parts, support after you
-            buy, and value that&apos;s clear up front. It&apos;s not a
-            talent ranking. These folks can write. The score just helps
-            you match a great book to your band.
-          </p>
-        </div>
+        <p className="mt-4 max-w-3xl font-serif text-xl leading-8 text-tape/90">
+          Great people writing great books. We help you find the right fit
+          for your program.{" "}
+          <Link
+            href="/directory/how-we-score"
+            className="font-sans text-base font-semibold text-tape underline decoration-brass decoration-2 underline-offset-4 hover:decoration-tape"
+          >
+            How the Director Fit Score works →
+          </Link>
+        </p>
         <div className="mt-12 grid gap-10 lg:grid-cols-[1.3fr_1fr] lg:gap-16">
           <article className="relative border-[1.5px] border-tape/70 p-6 sm:p-8">
             {total !== undefined ? (

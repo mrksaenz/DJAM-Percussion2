@@ -27,34 +27,16 @@ export default function DirectoryPage() {
           <h1 className="mt-4 max-w-4xl text-4xl font-bold tracking-[-0.05em] text-ink sm:text-5xl">
             Who writes the books.
           </h1>
-          <div className="mt-6 max-w-3xl space-y-4 text-lg leading-8 text-steel">
-            <p>
-              These are the people and shops writing great percussion
-              books for school bands. We&apos;re glad they&apos;re out
-              there doing it. This directory helps you find the right
-              match for your program.
-            </p>
-            <p>
-              The <strong className="text-ink">Director Fit Score</strong>{" "}
-              is simple. Six things, each scored out of 5, for 30 total:
-            </p>
-            <ul className="grid gap-2 text-base leading-7 sm:grid-cols-2">
-              <li><strong className="text-ink">Fit to your band</strong> — can it be shaped around your kids and instruments?</li>
-              <li><strong className="text-ink">Difficulty dial</strong> — can you turn it up or down for your program?</li>
-              <li><strong className="text-ink">Electronics load</strong> — what gear, staff time, and show-day risk does it take?</li>
-              <li><strong className="text-ink">Readability &amp; parts</strong> — can your staff teach from it without fixing it first?</li>
-              <li><strong className="text-ink">Support &amp; revisions</strong> — what help do you get after you buy?</li>
-              <li><strong className="text-ink">Value</strong> — is the real cost clear up front?</li>
-            </ul>
-            <p>
-              It&apos;s not a talent ranking. These folks can write. A
-              lower score usually just means a book asks more of your
-              program — more electronics, less flexibility, harder parts.
-              For the right band, that might be exactly right. Every score
-              shows its reasons and links to the source, so you can judge
-              for yourself.
-            </p>
-          </div>
+          <p className="mt-6 max-w-3xl text-lg leading-8 text-steel">
+            Great people and shops writing books for school bands. Find the
+            right fit for your program.{" "}
+            <Link
+              href="/directory/how-we-score"
+              className="font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
+            >
+              How the Director Fit Score works →
+            </Link>
+          </p>
 
           <h2 className="mt-14 text-2xl font-semibold tracking-[-0.03em] text-ink">
             Featured entry
@@ -78,7 +60,7 @@ export default function DirectoryPage() {
           </div>
 
           <p className="mt-14 max-w-3xl text-base leading-7 text-steel">
-            Want to meet the writers first? Start with the{" "}
+            Meet the{" "}
             <Link
               href="/writers"
               className="font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
