@@ -62,8 +62,7 @@ export default function AboutPage() {
             The people
           </h2>
           <p className="mt-3 max-w-2xl leading-7 text-steel">
-            Everybody on one list, so you can find someone. Features run only
-            with each writer&apos;s permission.
+            Everybody on one list, so you can find someone great.
           </p>
           <ul className="mt-8 divide-y divide-ink/15 border-y-[1.5px] border-ink">
             {writers.map((writer) => (
@@ -143,7 +142,7 @@ export default function AboutPage() {
                   >
                     Arranging →
                   </Link>{" "}
-                  He is never scored in this site&apos;s directory.
+                  His own work isn&apos;t scored in the directory — that space is for celebrating everybody else.
                 </p>
               </div>
             </div>

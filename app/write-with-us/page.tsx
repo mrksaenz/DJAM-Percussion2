@@ -32,7 +32,7 @@ export default function WriteWithUsPage() {
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-steel">
             This site celebrates all writers. We write too — here's that
-            page, and we never score ourselves in the directory. 25+ years
+            page, and we keep the directory for celebrating everybody else. 25+ years
             of custom battery and front
             ensemble arranging, tailored to your personnel, your show, and
             your season. Not sure we&apos;re your fit?{" "}

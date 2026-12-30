@@ -143,8 +143,8 @@ export function WritersSection() {
             <SectionLabel>No. 02 — Writers</SectionLabel>
             <SectionTitle>Writers Worth Knowing</SectionTitle>
             <p className="mt-4 max-w-2xl font-serif text-xl italic leading-8 text-steel">
-              Writers we admire, links straight to their work. Features run
-              only when a writer says yes.
+              Great writers doing great work. Links straight to their sites
+              — go hear what they do.
             </p>
           </div>
           <Link
@@ -187,10 +187,21 @@ export function DirectoryPreviewSection() {
         <h2 className="mt-3 font-display text-4xl font-extrabold uppercase leading-[0.95] tracking-tight sm:text-5xl">
           Who writes the book?
         </h2>
-        <p className="mt-4 max-w-2xl font-serif text-xl italic leading-8 text-tape/85">
-          Everyone, factual. Scored on fit and transparency from cited
-          evidence — never on talent.
-        </p>
+        <div className="mt-4 max-w-3xl space-y-4 font-serif text-xl leading-8 text-tape/90">
+          <p>
+            These are the people and shops writing great percussion books
+            for school bands. We celebrate what they do — and we help you
+            find the right fit for your program.
+          </p>
+          <p className="text-lg leading-8 text-tape/80">
+            Our Director Fit Score looks at six things, each out of 5:
+            fit to your band, difficulty you can dial up or down,
+            electronics load, clear readable parts, support after you
+            buy, and value that&apos;s clear up front. It&apos;s not a
+            talent ranking. These folks can write. The score just helps
+            you match a great book to your band.
+          </p>
+        </div>
         <div className="mt-12 grid gap-10 lg:grid-cols-[1.3fr_1fr] lg:gap-16">
           <article className="relative border-[1.5px] border-tape/70 p-6 sm:p-8">
             {total !== undefined ? (
@@ -258,8 +269,9 @@ export function DirectoryPreviewSection() {
           </div>
         </div>
         <p className="mt-10 max-w-3xl font-mono text-[0.7rem] leading-6 tracking-wide text-tape/60">
-          Disclosure: this site is run by a percussion writer who also writes
-          for schools. He is never scored in this directory.
+          A quick note: Mark, who runs this site, writes for schools too.
+          His own work isn&apos;t scored here — this directory is for
+          celebrating everybody else.
         </p>
       </div>
     </section>
@@ -298,8 +310,7 @@ export function TeachersPreviewSection() {
           <p className="mt-4 max-w-xl leading-7 text-steel">
             A monthly Teacher Spotlight: one percussion teacher, a short
             Q&amp;A in their words, one thing that works. Small schools
-            first. First spotlight is in the works — it runs when the
-            teacher says yes, not before.
+            first. First spotlight is in the works.
           </p>
           <p className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
             <Link
@@ -374,8 +385,8 @@ export function JudgesChairSection() {
               in plain words, for school directors.
             </p>
             <p className="mt-3 leading-7 text-steel">
-              Interviews run when each judge approves theirs. Until then,
-              start with the design lens.
+              First interviews are in the works. Until then, start with
+              the design lens.
             </p>
           </div>
           <Link
@@ -407,7 +418,7 @@ export function QuietArrangingRow() {
           >
             here&apos;s that page →
           </Link>{" "}
-          We never score ourselves in the directory.
+          We keep the directory for celebrating everybody else.
         </p>
       </div>
     </section>

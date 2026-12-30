@@ -13,7 +13,7 @@ import { writers } from "@/lib/writers";
 export const metadata: Metadata = {
   title: "Writers Worth Knowing",
   description:
-    "Marching and indoor percussion writers worth knowing — links straight to their work, features only with their permission.",
+    "Marching and indoor percussion writers worth knowing — great people, great work, links straight to their sites.",
   alternates: { canonical: "/writers" },
 };
 
@@ -30,9 +30,9 @@ export default function WritersPage() {
             Writers Worth Knowing
           </h1>
           <p className="mt-6 max-w-3xl font-serif text-xl leading-8 text-ink">
-            Everybody on one list.
-            Find someone. Features cover their sound, one piece to hear, and
-            one craft tip, in their words and approved by them.
+            Everybody on one list. Find someone great. Features cover
+            their sound, one piece to hear, and one craft tip — in their
+            own words.
           </p>
           <p className="mt-4 max-w-3xl leading-7 text-steel">
             Not sure how to judge a book? Start with our{" "}
@@ -49,7 +49,7 @@ export default function WritersPage() {
             >
               directory
             </Link>{" "}
-            scores fit and transparency from evidence.
+            helps you find the right fit for your program.
           </p>
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:pb-8">
             {writers.map((writer, index) => (

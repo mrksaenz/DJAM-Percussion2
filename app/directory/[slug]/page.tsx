@@ -75,9 +75,9 @@ export default async function DirectoryEntryPage({
                   <span className="text-2xl text-steel">/30</span>
                 </p>
                 <p className="mt-3 text-base leading-7 text-steel">
-                  Fit and buying transparency from public evidence. Not a
-                  talent ranking. Evidence strength: {entry.evidenceStrength}.
-                  Last checked {entry.lastChecked}.
+                  How well this fits a school program, across the six
+                  things directors ask about. Not a talent ranking — these
+                  folks can write. Last checked {entry.lastChecked}.
                 </p>
               </div>
 
@@ -122,7 +122,7 @@ export default async function DirectoryEntryPage({
               )}
               {entry.watchOutFor && (
                 <p className="mt-3 text-base leading-7 text-steel">
-                  <strong className="text-ink">Watch out for:</strong>{" "}
+                  <strong className="text-ink">Good to know:</strong>{" "}
                   {entry.watchOutFor}
                 </p>
               )}
@@ -135,9 +135,9 @@ export default async function DirectoryEntryPage({
             </>
           ) : (
             <p className="mt-10 rounded-2xl border border-black/5 bg-white/70 p-5 text-base leading-7 text-steel">
-              Profile only — not enough public evidence to score yet. We
-              score when at least four of six criteria are evidenced in the
-              open. Last checked {entry.lastChecked}.
+              We&apos;re still doing our homework here, so no Director Fit
+              Score yet. The basics below are a good place to start —
+              go see their work. Last checked {entry.lastChecked}.
             </p>
           )}
 
@@ -147,14 +147,14 @@ export default async function DirectoryEntryPage({
               {entry.licensing}
             </p>
             <p>
-              <strong className="text-ink">Relationship:</strong>{" "}
+              <strong className="text-ink">Our connection:</strong>{" "}
               {entry.relationship}
             </p>
             <p>
-              Percussion Writing is run by Mark Saenz, who also writes custom
-              percussion books for schools. His own service is never scored,
-              and no one pays for placement. See a fact wrong? Tell us and
-              we fix it, dated, in the open.
+              This site is run by Mark Saenz, who writes for schools too.
+              His own work isn&apos;t scored here, and nobody pays to be
+              listed. See something we got wrong? Tell us — we&apos;ll
+              fix it and date the change.
             </p>
           </div>
         </div>

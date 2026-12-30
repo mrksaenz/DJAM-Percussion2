@@ -67,7 +67,7 @@ export const directoryEntries: DirectoryEntry[] = [
     licensing:
       "Director secures copyright permissions (Tresóna or ClicknClear) before a restricted show is leased. Lease is one season, not ownership.",
     relationship:
-      "Bryan Harmsen is a writer Mark admires and has invited to be featured. Drafts citing his ideas were shared with him Dec 2026; his approval is pending. No money changes hands.",
+      "Bryan Harmsen is a writer Mark admires and has invited to be featured here. No money changes hands — just respect for good work.",
     lastChecked: "Dec 27, 2026",
     featured: true,
     evidenceStrength: "moderate",
@@ -76,7 +76,7 @@ export const directoryEntries: DirectoryEntry[] = [
     watchOutFor:
       "One-season lease, copyright costs on top, and some shows carry a heavy sample load. Count the triggers before you commit.",
     directorsSay:
-      "No independent director reviews found yet. Company testimonials, where they exist, are curated — we label them that way and don't score from them.",
+      "We haven't found independent director reviews yet. Testimonials on a company site are their happiest customers talking, so we enjoy them but don't score from them.",
     score: [
       {
         name: "Fit to Your Band",
@@ -149,7 +149,7 @@ export const directoryEntries: DirectoryEntry[] = [
     offer:
       "Marching band and indoor percussion show packages by John Mapes, Ian Grom, and team. Product pages list price, difficulty, instrumentation, and what's included.",
     licensing: "Copyright permission required on shows using copyrighted material; stated per show.",
-    relationship: "Mapes & Grom are on Mark's Writers Worth Knowing list. No outreach yet.",
+    relationship: "Mapes & Grom are on Mark's Writers Worth Knowing list — writers he admires.",
     lastChecked: "Dec 27, 2026",
   },
   {
@@ -165,7 +165,7 @@ export const directoryEntries: DirectoryEntry[] = [
     offer:
       "Percussion sheet music publisher and home of Virtual Drumline. Not a show catalog — published literature with real editorial reviews.",
     licensing: "Published music; standard print/digital terms per title.",
-    relationship: "Co-founded by Jim Casella, on Mark's Writers Worth Knowing list. Outreach planned January 2027.",
+    relationship: "Co-founded by Jim Casella, a writer Mark admires.",
     lastChecked: "Dec 27, 2026",
   },
   {
@@ -181,7 +181,7 @@ export const directoryEntries: DirectoryEntry[] = [
     offer:
       "Manny Maldonado's team: catalog of marching shows plus custom writing, drill, guard, and coordination. Arrangements start at $850 per their site.",
     licensing: "They secure copyright clearance; third-party fees may apply.",
-    relationship: "Manny Maldonado is on Mark's Writers Worth Knowing list. No outreach yet.",
+    relationship: "Manny Maldonado is a writer Mark admires.",
     lastChecked: "Dec 27, 2026",
   },
   {
@@ -196,8 +196,8 @@ export const directoryEntries: DirectoryEntry[] = [
     model: "Hybrid",
     offer:
       "Indoor percussion and marching design out of Nashville, Shane Gwaltney's shop. One-stop design with testimonial-rich support claims.",
-    licensing: "Not publicly stated in what we've checked yet.",
-    relationship: "None.",
+    licensing: "Ask them about licensing — we couldn't find it spelled out on their site yet.",
+    relationship: "No connection — just a shop we think directors should know.",
     lastChecked: "Dec 27, 2026",
   },
   {
@@ -213,7 +213,7 @@ export const directoryEntries: DirectoryEntry[] = [
     offer:
       "Long-running percussion publisher: hundreds of marching features and indoor shows at school-friendly prices, levels and instrumentation listed.",
     licensing: "Published music; standard terms per title.",
-    relationship: "None.",
+    relationship: "No connection — just a shop we think directors should know.",
     lastChecked: "Dec 27, 2026",
   },
   {
@@ -229,7 +229,7 @@ export const directoryEntries: DirectoryEntry[] = [
     offer:
       "Marching shows with an 'Excellence for Smaller Bands' line — written for limited instrumentation, prices and inclusions listed per show.",
     licensing: "Site-based exclusivity included; copyright terms per show.",
-    relationship: "None.",
+    relationship: "No connection — just a shop we think directors should know.",
     lastChecked: "Dec 27, 2026",
   },
   {
@@ -245,7 +245,7 @@ export const directoryEntries: DirectoryEntry[] = [
     offer:
       "Grand Mesa Marching is Randall Standridge Music's marching division, aimed at developing bands with educational writing.",
     licensing: "Licensing costs disclosed on show pages; verify per show.",
-    relationship: "None.",
+    relationship: "No connection — just a shop we think directors should know.",
     lastChecked: "Dec 27, 2026",
   },
   {
@@ -261,7 +261,7 @@ export const directoryEntries: DirectoryEntry[] = [
     offer:
       "Big catalog — 200+ marching shows, prices and difficulty listed, notation files included so you can customize parts.",
     licensing: "Approximate licensing shown in catalog; director obtains required rights.",
-    relationship: "None.",
+    relationship: "No connection — just a shop we think directors should know.",
     lastChecked: "Dec 27, 2026",
   },
   {
@@ -276,8 +276,8 @@ export const directoryEntries: DirectoryEntry[] = [
     model: "Hybrid",
     offer:
       "John Fannin's shop: marching and indoor design with a budget/small-band focus (F.I.R.E. series) and a deep staff roster.",
-    licensing: "Not publicly stated in what we've checked yet.",
-    relationship: "None.",
+    licensing: "Ask them about licensing — we couldn't find it spelled out on their site yet.",
+    relationship: "No connection — just a shop we think directors should know.",
     lastChecked: "Dec 27, 2026",
   },
 ];

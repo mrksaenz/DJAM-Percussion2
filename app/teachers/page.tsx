@@ -8,7 +8,7 @@ import { SuggestSection } from "@/components/suggest-section";
 export const metadata: Metadata = {
   title: "Teachers — Spotlights Worth Celebrating",
   description:
-    "Monthly spotlights on percussion teachers doing it right — small schools first, in their words, with their permission. Nominate a teacher.",
+    "Monthly spotlights on percussion teachers doing it right — small schools first, in their own words. Nominate a teacher.",
   alternates: { canonical: "/teachers" },
 };
 
@@ -71,9 +71,8 @@ export default function TeachersPage() {
                 book?&rdquo;
               </p>
               <p className="border-[1.5px] border-ink bg-tape p-5 text-ink">
-                First spotlight: in the works. It runs when the teacher
-                approves it — permission first, photo only if they send one,
-                no rankings, ever.
+                First spotlight: in the works. Just celebration — no
+                rankings, ever.
               </p>
               <p>
                 Know someone?{" "}
