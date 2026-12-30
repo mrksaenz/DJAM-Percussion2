@@ -1,39 +1,26 @@
-import { CONTACT_EMAIL } from "@/lib/contact";
+import Link from "next/link";
+import { CONTACT_FORM_PATH } from "@/lib/contact";
 
-// "Suggest someone" — the site grows by nomination. Mailto with the
-// subject/body started, so suggesting takes a minute, not a form account.
-function mailto(subject: string, body: string): string {
-  return `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
-    subject,
-  )}&body=${encodeURIComponent(body)}`;
-}
+// "Suggest someone" — the site grows by nomination. Every path goes to
+// the contact form; no email address is published (Dec 29, 2026).
 
 const options = [
   {
     title: "Suggest a writer to showcase",
     body: "Someone writing great books who more directors should know. A name and a link is enough to start.",
-    href: mailto(
-      "Writer suggestion for Percussion Writing",
-      "Writer:\nTheir site:\nWhy directors should know them:\n",
-    ),
+    href: CONTACT_FORM_PATH,
     cta: "Suggest a writer",
   },
   {
     title: "Suggest a teacher to feature",
     body: "A percussion teacher doing it right, small schools especially. We'd love to celebrate them.",
-    href: mailto(
-      "Teacher spotlight suggestion for Percussion Writing",
-      "Teacher:\nSchool / program:\nWhat they do well:\nHow to reach them (if you know):\n",
-    ),
+    href: CONTACT_FORM_PATH,
     cta: "Suggest a teacher",
   },
   {
     title: "Help improve a page",
     body: "Wrong fact, dead link, missing writer in the directory, a better resource? Tell us. Corrections make this site.",
-    href: mailto(
-      "Percussion Writing — page correction or idea",
-      "Page:\nWhat should change:\nSource link (if you have one):\n",
-    ),
+    href: CONTACT_FORM_PATH,
     cta: "Send a correction",
   },
 ];

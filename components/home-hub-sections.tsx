@@ -35,7 +35,7 @@ export function LearnStartHereSection() {
         <div className="grid gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
           <div>
             <SectionLabel>No. 01 — Learn · Start here</SectionLabel>
-            <SectionTitle>What is the mission of the website?</SectionTitle>
+            <SectionTitle>Why this site exists</SectionTitle>
             <p className="mt-5 max-w-md font-serif text-xl leading-8 text-ink">
               Showcase and curate the best writers for percussion in the
               marching arts. Celebrate the craft, and the teachers behind
@@ -298,9 +298,8 @@ export function TeachersPreviewSection() {
             Writers get features. Teachers get the same respect.
           </p>
           <p className="mt-4 max-w-xl leading-7 text-steel">
-            A monthly Teacher Spotlight: one percussion teacher, a short
-            Q&amp;A in their words, one thing that works. Small schools
-            first.
+            Teacher Spotlights: one percussion teacher, a short Q&amp;A in
+            their words, one thing that works. Small schools first.
           </p>
           <p className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
             <Link
@@ -369,14 +368,15 @@ export function JudgesChairSection() {
         <div className="staff-lines mb-10" aria-hidden="true" />
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl">
-            <SectionLabel>Coming — From the judge&apos;s chair</SectionLabel>
+            <SectionLabel>From the judge&apos;s chair</SectionLabel>
             <p className="mt-4 font-serif text-2xl italic leading-snug text-ink sm:text-3xl">
-              What do judges hear first? We&apos;re asking working judges,
-              in plain words, for school directors.
+              What do judges hear first? The design lens looks at a book
+              the way a judge hears it — in plain words, for school
+              directors.
             </p>
             <p className="mt-3 leading-7 text-steel">
-              Start with the design lens while the first interviews come
-              together.
+              Musicality, pacing, electronics — what lands, and what
+              doesn&apos;t.
             </p>
           </div>
           <Link
@@ -401,7 +401,7 @@ export function QuietArrangingRow() {
           Looking for an arranger?
         </p>
         <p className="text-sm text-steel">
-          We also write for schools —{" "}
+          Custom books for schools —{" "}
           <Link
             href="/write-with-us"
             className="font-semibold text-ink underline decoration-brass/60 underline-offset-4 hover:decoration-rosewood"

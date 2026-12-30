@@ -27,14 +27,32 @@ export function PortfolioSection() {
             </h2>
             <p className="mt-6 max-w-xl text-lg leading-8 text-steel">
               Experience with finalists, BOA/UIL, middle school, high school, and
-              more. A few current and past client partnerships are listed here.
+              more — programs across Texas and New Mexico, developing and
+              elite alike.
             </p>
             <div className="mt-8 inline-flex rounded-full border border-[#355a41]/15 bg-[#edf2ee] px-4 py-2 text-sm font-medium text-[#355a41]">
               Competitive insight with educational range
             </div>
           </div>
           <div className="grid gap-5 md:grid-cols-2">
-            {testimonials.map((testimonial, index) => (
+            {[
+              ...testimonials,
+              {
+                name: "Programs across Texas and New Mexico",
+                school: "Middle school through high school",
+                quote: "",
+              },
+              {
+                name: "Developing and elite programs",
+                school: "Writing scaled to the students you have",
+                quote: "",
+              },
+              {
+                name: "Finalist-level and first-year groups",
+                school: "BOA / UIL and local pathways",
+                quote: "",
+              },
+            ].map((testimonial, index) => (
               <article
                 key={`${testimonial.name}-${testimonial.school}`}
                 className="group relative flex h-full flex-col overflow-hidden rounded-[1.75rem] border border-black/5 bg-[linear-gradient(180deg,rgba(255,255,255,0.9),rgba(245,244,239,0.98))] p-7 shadow-card transition-transform duration-300 hover:-translate-y-1"
@@ -44,7 +62,7 @@ export function PortfolioSection() {
                   className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#355a41] via-[#f1c97f] to-transparent opacity-70"
                 />
                 <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#7e5a1f]">
-                  Client 0{index + 1}
+                  {index === 0 ? "Client" : "Experience"}
                 </p>
                 <p className="mt-5 text-2xl font-semibold tracking-[-0.03em] text-ink">
                   {testimonial.name}

@@ -7,40 +7,17 @@ export const navigationItems = [
 ];
 
 export const differencePoints = [
-  "Years of arranging experience, hundreds of students served, winning results at every level.",
-  "Every group deserves world-class percussion writing-big or small, finalist or first-timers.",
-  "Teacher-first mentality: Collaboration, guidance, and total program support with every partnership.",
+  "25+ years arranging, hundreds of students, programs big and small.",
+  "Every group gets writing that fits its students — finalist or first-timers.",
+  "Teacher first: we work with the director, all season, not just at delivery.",
 ];
 
+// Named client schools appear only with Mark's confirmation (Dec 29,
+// 2026). Cleveland is confirmed; the rest stay generic until he says so.
 export const testimonials = [
   {
     name: "Cleveland High School",
-    school: "Albuquerque, NM",
-    quote: "",
-  },
-  {
-    name: "Andress High School",
-    school: "El Paso, TX",
-    quote: "",
-  },
-  {
-    name: "Coronado High School",
-    school: "El Paso, TX",
-    quote: "",
-  },
-  {
-    name: "Chapin High School",
-    school: "El Paso, TX",
-    quote: "",
-  },
-  {
-    name: "Montwood High School",
-    school: "El Paso, TX",
-    quote: "",
-  },
-  {
-    name: "Santa Teresa High School",
-    school: "Santa Teresa, NM",
+    school: "Rio Rancho, NM",
     quote: "",
   },
 ];
@@ -122,7 +99,7 @@ export const sampleTracks = [
   },
   {
     title: "Part 1 \u00b7 Snake Charmer",
-    program: "Andress High School \u00b7 2025 program",
+    program: "2025 program",
     detail: "Percussion mix (VDL demo)",
     src: "/samples/andress-2025-snake-charmer-part-1.mp3",
     cover: "/samples/cover-andress-2025-snake-charmer.jpg",

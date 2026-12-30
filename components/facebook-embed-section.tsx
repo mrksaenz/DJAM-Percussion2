@@ -1,6 +1,6 @@
 export function FacebookEmbedSection() {
   return (
-    <section id="facebook" className="border-t-[1.5px] border-ink bg-paper2/60 px-5 py-14 sm:px-6 lg:px-8 lg:py-20" aria-labelledby="facebook-heading">
+    <section id="facebook" className="hidden border-t-[1.5px] border-ink bg-paper2/60 px-5 py-14 sm:px-6 md:block lg:px-8 lg:py-20" aria-labelledby="facebook-heading">
       <div className="mx-auto max-w-6xl text-center">
         <p className="font-mono text-xs uppercase tracking-[0.2em] text-rosewood">
           Follow Along

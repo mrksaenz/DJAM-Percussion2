@@ -8,7 +8,7 @@ import { SuggestSection } from "@/components/suggest-section";
 export const metadata: Metadata = {
   title: "Teachers — Spotlights Worth Celebrating",
   description:
-    "Monthly spotlights on percussion teachers doing it right — small schools first, in their own words. Nominate a teacher.",
+    "Spotlights on percussion teachers doing it right — small schools first, in their own words. Nominate a teacher.",
   alternates: { canonical: "/teachers" },
 };
 
@@ -49,7 +49,7 @@ export default function TeachersPage() {
             </figure>
             <div className="space-y-5 leading-7 text-steel">
               <p>
-                <strong className="text-ink">Teacher Spotlight, monthly.</strong>{" "}
+                <strong className="text-ink">Teacher Spotlights.</strong>{" "}
                 One percussion teacher or director, a short Q&amp;A in their
                 words: their program, one thing that works, one piece of
                 advice. A permanent page that stays searchable, with a link

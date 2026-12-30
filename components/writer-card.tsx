@@ -70,6 +70,8 @@ export function WriterCard({
             src={writer.logo}
             alt={`${writer.name} logo`}
             loading="lazy"
+            decoding="async"
+            referrerPolicy="no-referrer"
             className="max-h-[55%] max-w-[60%] bg-tape object-contain p-4"
           />
         ) : writer.image ? (
@@ -80,6 +82,8 @@ export function WriterCard({
             src={writer.image}
             alt={writer.name}
             loading="lazy"
+            decoding="async"
+            referrerPolicy="no-referrer"
             className="photo-grade absolute inset-0 h-full w-full object-cover transition-transform duration-700 hover:scale-[1.03]"
             style={
               writer.imagePosition

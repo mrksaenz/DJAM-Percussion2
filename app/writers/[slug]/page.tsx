@@ -191,7 +191,7 @@ export default async function WriterFeaturePage({
                 href="/write-with-us"
                 className="font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
               >
-                We also write for schools
+                See our arranging page
               </Link>
               .
             </p>
