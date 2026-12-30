@@ -143,8 +143,8 @@ export function WritersSection() {
             <SectionLabel>No. 02 — Writers</SectionLabel>
             <SectionTitle>Writers Worth Knowing</SectionTitle>
             <p className="mt-4 max-w-2xl font-serif text-xl italic leading-8 text-steel">
-              Writers we admire, links straight to their work. Features run
-              only when a writer says yes.
+              Great writers doing great work. Links straight to their sites
+              — go hear what they do.
             </p>
           </div>
           <Link
@@ -187,9 +187,15 @@ export function DirectoryPreviewSection() {
         <h2 className="mt-3 font-display text-4xl font-extrabold uppercase leading-[0.95] tracking-tight sm:text-5xl">
           Who writes the book?
         </h2>
-        <p className="mt-4 max-w-2xl font-serif text-xl italic leading-8 text-tape/85">
-          Everyone, factual. Scored on fit and transparency from cited
-          evidence — never on talent.
+        <p className="mt-4 max-w-3xl font-serif text-xl leading-8 text-tape/90">
+          Great people writing great books. We help you find the right fit
+          for your program.{" "}
+          <Link
+            href="/directory/how-we-score"
+            className="font-sans text-base font-semibold text-tape underline decoration-brass decoration-2 underline-offset-4 hover:decoration-tape"
+          >
+            How the Director Fit Score works →
+          </Link>
         </p>
         <div className="mt-12 grid gap-10 lg:grid-cols-[1.3fr_1fr] lg:gap-16">
           <article className="relative border-[1.5px] border-tape/70 p-6 sm:p-8">
@@ -257,16 +263,12 @@ export function DirectoryPreviewSection() {
             </Link>
           </div>
         </div>
-        <p className="mt-10 max-w-3xl font-mono text-[0.7rem] leading-6 tracking-wide text-tape/60">
-          Disclosure: this site is run by a percussion writer who also writes
-          for schools. He is never scored in this directory.
-        </p>
       </div>
     </section>
   );
 }
 
-/** No. 04 — Teachers. Spotlight concept; first one pending permission. */
+/** No. 04 — Teachers. */
 export function TeachersPreviewSection() {
   return (
     <section className="px-5 py-14 sm:px-6 lg:px-8 lg:py-20">
@@ -298,8 +300,7 @@ export function TeachersPreviewSection() {
           <p className="mt-4 max-w-xl leading-7 text-steel">
             A monthly Teacher Spotlight: one percussion teacher, a short
             Q&amp;A in their words, one thing that works. Small schools
-            first. First spotlight is in the works — it runs when the
-            teacher says yes, not before.
+            first.
           </p>
           <p className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
             <Link
@@ -360,7 +361,7 @@ export function ResourcesPreviewSection() {
   );
 }
 
-/** From the judge's chair — teaser until interviews are approved. */
+/** From the judge's chair. */
 export function JudgesChairSection() {
   return (
     <section className="px-5 py-14 sm:px-6 lg:px-8">
@@ -374,8 +375,8 @@ export function JudgesChairSection() {
               in plain words, for school directors.
             </p>
             <p className="mt-3 leading-7 text-steel">
-              Interviews run when each judge approves theirs. Until then,
-              start with the design lens.
+              Start with the design lens while the first interviews come
+              together.
             </p>
           </div>
           <Link
@@ -406,8 +407,7 @@ export function QuietArrangingRow() {
             className="font-semibold text-ink underline decoration-brass/60 underline-offset-4 hover:decoration-rosewood"
           >
             here&apos;s that page →
-          </Link>{" "}
-          We never score ourselves in the directory.
+          </Link>
         </p>
       </div>
     </section>

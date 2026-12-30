@@ -8,7 +8,7 @@ import { directoryEntries, entryScore } from "@/lib/directory";
 export const metadata: Metadata = {
   title: "Percussion Writers Directory | Percussion Writing",
   description:
-    "Who writes marching percussion books, what they offer, and how clearly it fits a school program. Director Fit Scores from cited evidence — no invented ratings.",
+    "Great people and shops writing marching percussion books for school bands — and a plain Director Fit Score to help you find the right match for your program.",
   alternates: { canonical: "/directory" },
 };
 
@@ -28,19 +28,14 @@ export default function DirectoryPage() {
             Who writes the books.
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-steel">
-            Everyone we can verify, in one place. The{" "}
-            <strong className="text-ink">Director Fit Score</strong> measures
-            how clearly a writer or show fits a school program, based on
-            public evidence. It is not a ranking of musical talent. Every
-            score links to its evidence. Entries without enough evidence say
-            so — profile only, no score.
-          </p>
-          <p className="mt-4 max-w-3xl rounded-2xl border border-black/5 bg-white/70 p-5 text-base leading-7 text-steel">
-            Straight up: Percussion Writing is run by Mark Saenz, who also
-            writes custom percussion books for schools. Writers are listed
-            because their work may help directors — including when another
-            writer is the better fit. Mark&apos;s own service is never
-            scored. No pay-to-play, ever.
+            Great people and shops writing books for school bands. Find the
+            right fit for your program.{" "}
+            <Link
+              href="/directory/how-we-score"
+              className="font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
+            >
+              How the Director Fit Score works →
+            </Link>
           </p>
 
           <h2 className="mt-14 text-2xl font-semibold tracking-[-0.03em] text-ink">
@@ -53,12 +48,10 @@ export default function DirectoryPage() {
           </div>
 
           <h2 className="mt-14 text-2xl font-semibold tracking-[-0.03em] text-ink">
-            Profile only — not scored yet
+            More great options
           </h2>
           <p className="mt-3 max-w-3xl text-base leading-7 text-steel">
-            Factual basics, checked and linked. Scores come when public
-            evidence covers at least four of the six criteria. One featured
-            entry a week, in the open.
+            More shops worth knowing — go see their work.
           </p>
           <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {rest.map((entry) => (
@@ -67,8 +60,7 @@ export default function DirectoryPage() {
           </div>
 
           <p className="mt-14 max-w-3xl text-base leading-7 text-steel">
-            Run one of these shops and see a fact wrong? Tell us and we fix
-            it, dated, in the open. Want the curated side instead? Meet the{" "}
+            Meet the{" "}
             <Link
               href="/writers"
               className="font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
@@ -104,11 +96,7 @@ function EntryCard({ slug }: { slug: string }) {
           <span className="rounded-full bg-[#f6ecda] px-3 py-1 text-sm font-semibold text-ink">
             Director Fit {score}/30
           </span>
-        ) : (
-          <span className="rounded-full bg-black/5 px-3 py-1 text-sm font-medium text-steel">
-            Profile only
-          </span>
-        )}
+        ) : null}
         <Link
           href={`/directory/${entry.slug}`}
           className="text-sm font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"

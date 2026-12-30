@@ -60,7 +60,7 @@ export function Footer() {
           </nav>
         </div>
         <p className="mt-10 font-mono text-[0.68rem] uppercase tracking-[0.16em] text-tape/55">
-          Percussion Writing ·{" "}
+          Percussion Writing · Created by Mark Saenz ·{" "}
           <a href={`mailto:${CONTACT_EMAIL}`} className="underline-offset-4 hover:underline">
             {CONTACT_EMAIL}
           </a>

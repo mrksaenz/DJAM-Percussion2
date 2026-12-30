@@ -75,9 +75,12 @@ export default async function DirectoryEntryPage({
                   <span className="text-2xl text-steel">/30</span>
                 </p>
                 <p className="mt-3 text-base leading-7 text-steel">
-                  Fit and buying transparency from public evidence. Not a
-                  talent ranking. Evidence strength: {entry.evidenceStrength}.
-                  Last checked {entry.lastChecked}.
+                  <Link
+                    href="/directory/how-we-score"
+                    className="font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
+                  >
+                    How the Director Fit Score works →
+                  </Link>
                 </p>
               </div>
 
@@ -122,22 +125,15 @@ export default async function DirectoryEntryPage({
               )}
               {entry.watchOutFor && (
                 <p className="mt-3 text-base leading-7 text-steel">
-                  <strong className="text-ink">Watch out for:</strong>{" "}
+                  <strong className="text-ink">Good to know:</strong>{" "}
                   {entry.watchOutFor}
-                </p>
-              )}
-              {entry.directorsSay && (
-                <p className="mt-3 text-base leading-7 text-steel">
-                  <strong className="text-ink">What directors say:</strong>{" "}
-                  {entry.directorsSay}
                 </p>
               )}
             </>
           ) : (
             <p className="mt-10 rounded-2xl border border-black/5 bg-white/70 p-5 text-base leading-7 text-steel">
-              Profile only — not enough public evidence to score yet. We
-              score when at least four of six criteria are evidenced in the
-              open. Last checked {entry.lastChecked}.
+              Good people doing good work. Go see what they offer your
+              program.
             </p>
           )}
 
@@ -145,16 +141,6 @@ export default async function DirectoryEntryPage({
             <p>
               <strong className="text-ink">Licensing:</strong>{" "}
               {entry.licensing}
-            </p>
-            <p>
-              <strong className="text-ink">Relationship:</strong>{" "}
-              {entry.relationship}
-            </p>
-            <p>
-              Percussion Writing is run by Mark Saenz, who also writes custom
-              percussion books for schools. His own service is never scored,
-              and no one pays for placement. See a fact wrong? Tell us and
-              we fix it, dated, in the open.
             </p>
           </div>
         </div>

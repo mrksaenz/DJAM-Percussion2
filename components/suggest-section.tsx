@@ -20,7 +20,7 @@ const options = [
   },
   {
     title: "Suggest a teacher to feature",
-    body: "A percussion teacher doing it right, small schools especially. We'll ask their permission before anything runs.",
+    body: "A percussion teacher doing it right, small schools especially. We'd love to celebrate them.",
     href: mailto(
       "Teacher spotlight suggestion for Percussion Writing",
       "Teacher:\nSchool / program:\nWhat they do well:\nHow to reach them (if you know):\n",
