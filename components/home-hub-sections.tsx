@@ -268,17 +268,12 @@ export function DirectoryPreviewSection() {
             </Link>
           </div>
         </div>
-        <p className="mt-10 max-w-3xl font-mono text-[0.7rem] leading-6 tracking-wide text-tape/60">
-          A quick note: Mark, who runs this site, writes for schools too.
-          His own work isn&apos;t scored here — this directory is for
-          celebrating everybody else.
-        </p>
       </div>
     </section>
   );
 }
 
-/** No. 04 — Teachers. Spotlight concept; first one pending permission. */
+/** No. 04 — Teachers. */
 export function TeachersPreviewSection() {
   return (
     <section className="px-5 py-14 sm:px-6 lg:px-8 lg:py-20">
@@ -310,7 +305,7 @@ export function TeachersPreviewSection() {
           <p className="mt-4 max-w-xl leading-7 text-steel">
             A monthly Teacher Spotlight: one percussion teacher, a short
             Q&amp;A in their words, one thing that works. Small schools
-            first. First spotlight is in the works.
+            first.
           </p>
           <p className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
             <Link
@@ -371,7 +366,7 @@ export function ResourcesPreviewSection() {
   );
 }
 
-/** From the judge's chair — teaser until interviews are approved. */
+/** From the judge's chair. */
 export function JudgesChairSection() {
   return (
     <section className="px-5 py-14 sm:px-6 lg:px-8">
@@ -385,8 +380,8 @@ export function JudgesChairSection() {
               in plain words, for school directors.
             </p>
             <p className="mt-3 leading-7 text-steel">
-              First interviews are in the works. Until then, start with
-              the design lens.
+              Start with the design lens while the first interviews come
+              together.
             </p>
           </div>
           <Link
@@ -417,8 +412,7 @@ export function QuietArrangingRow() {
             className="font-semibold text-ink underline decoration-brass/60 underline-offset-4 hover:decoration-rosewood"
           >
             here&apos;s that page →
-          </Link>{" "}
-          We keep the directory for celebrating everybody else.
+          </Link>
         </p>
       </div>
     </section>

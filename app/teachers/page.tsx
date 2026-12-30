@@ -12,9 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/teachers" },
 };
 
-// Teachers pillar (Dec 28, 2026). No spotlight publishes without the
-// teacher's permission — the first is pending replies, so this page is
-// the concept, the promise, and the nomination door. No names, no dates.
+// Teachers pillar: spotlights, program features, roundtables.
 export default function TeachersPage() {
   return (
     <main className="min-h-screen bg-paper">
@@ -71,8 +69,7 @@ export default function TeachersPage() {
                 book?&rdquo;
               </p>
               <p className="border-[1.5px] border-ink bg-tape p-5 text-ink">
-                First spotlight: in the works. Just celebration — no
-                rankings, ever.
+                Just celebration — no rankings, ever.
               </p>
               <p>
                 Know someone?{" "}

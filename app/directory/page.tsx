@@ -55,12 +55,6 @@ export default function DirectoryPage() {
               for yourself.
             </p>
           </div>
-          <p className="mt-6 max-w-3xl rounded-2xl border border-black/5 bg-white/70 p-5 text-base leading-7 text-steel">
-            A quick note: this site is run by Mark Saenz, who writes for
-            schools too. His own work isn&apos;t scored here. Everybody
-            listed earned their spot by doing good work for directors,
-            and nobody pays to be here.
-          </p>
 
           <h2 className="mt-14 text-2xl font-semibold tracking-[-0.03em] text-ink">
             Featured entry
@@ -75,9 +69,7 @@ export default function DirectoryPage() {
             More great options
           </h2>
           <p className="mt-3 max-w-3xl text-base leading-7 text-steel">
-            More shops worth knowing. We&apos;re adding Director Fit
-            Scores one at a time as we do the homework on each — a new
-            featured entry every week.
+            More shops worth knowing — go see their work.
           </p>
           <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {rest.map((entry) => (
@@ -86,9 +78,7 @@ export default function DirectoryPage() {
           </div>
 
           <p className="mt-14 max-w-3xl text-base leading-7 text-steel">
-            Run one of these shops and see something we got wrong? Tell
-            us — we&apos;ll fix it and date the change. Want to meet the
-            writers first? Start with the{" "}
+            Want to meet the writers first? Start with the{" "}
             <Link
               href="/writers"
               className="font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
@@ -124,11 +114,7 @@ function EntryCard({ slug }: { slug: string }) {
           <span className="rounded-full bg-[#f6ecda] px-3 py-1 text-sm font-semibold text-ink">
             Director Fit {score}/30
           </span>
-        ) : (
-          <span className="rounded-full bg-black/5 px-3 py-1 text-sm font-medium text-steel">
-            Score coming soon
-          </span>
-        )}
+        ) : null}
         <Link
           href={`/directory/${entry.slug}`}
           className="text-sm font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"

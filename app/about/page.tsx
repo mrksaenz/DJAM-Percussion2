@@ -142,7 +142,6 @@ export default function AboutPage() {
                   >
                     Arranging →
                   </Link>{" "}
-                  His own work isn&apos;t scored in the directory — that space is for celebrating everybody else.
                 </p>
               </div>
             </div>

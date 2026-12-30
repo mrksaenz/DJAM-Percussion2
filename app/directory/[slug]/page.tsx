@@ -77,7 +77,7 @@ export default async function DirectoryEntryPage({
                 <p className="mt-3 text-base leading-7 text-steel">
                   How well this fits a school program, across the six
                   things directors ask about. Not a talent ranking — these
-                  folks can write. Last checked {entry.lastChecked}.
+                  folks can write.
                 </p>
               </div>
 
@@ -126,18 +126,11 @@ export default async function DirectoryEntryPage({
                   {entry.watchOutFor}
                 </p>
               )}
-              {entry.directorsSay && (
-                <p className="mt-3 text-base leading-7 text-steel">
-                  <strong className="text-ink">What directors say:</strong>{" "}
-                  {entry.directorsSay}
-                </p>
-              )}
             </>
           ) : (
             <p className="mt-10 rounded-2xl border border-black/5 bg-white/70 p-5 text-base leading-7 text-steel">
-              We&apos;re still doing our homework here, so no Director Fit
-              Score yet. The basics below are a good place to start —
-              go see their work. Last checked {entry.lastChecked}.
+              Good people doing good work. Go see what they offer your
+              program.
             </p>
           )}
 
@@ -145,16 +138,6 @@ export default async function DirectoryEntryPage({
             <p>
               <strong className="text-ink">Licensing:</strong>{" "}
               {entry.licensing}
-            </p>
-            <p>
-              <strong className="text-ink">Our connection:</strong>{" "}
-              {entry.relationship}
-            </p>
-            <p>
-              This site is run by Mark Saenz, who writes for schools too.
-              His own work isn&apos;t scored here, and nobody pays to be
-              listed. See something we got wrong? Tell us — we&apos;ll
-              fix it and date the change.
             </p>
           </div>
         </div>

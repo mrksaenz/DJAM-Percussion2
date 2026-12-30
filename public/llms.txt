@@ -1,16 +1,16 @@
 # Percussion Writing
 
-> Percussion Writing is an education-first hub for marching percussion: writers worth knowing, a directory of who writes marching percussion books (scored on fit and transparency from cited evidence), guides for band directors on what to look for in a great book, and teacher spotlights. Kept by Mark Saenz, a percussion writer and educator who also writes custom books for schools.
+> Percussion Writing is an education-first hub for marching percussion: writers worth knowing, a directory of who writes marching percussion books , guides for band directors on what to look for in a great book, and teacher spotlights. Created by Mark Saenz.
 
 ## What is here
 - Learn: guides on judging a percussion book — pedagogy (sticking, skill progression, readability, balance) and design (musicality, pacing, electronics)
-- Writers Worth Knowing: percussion writers worth knowing, links to their work; features only with each writer's permission
-- Directory: who writes marching percussion books, Director Fit Score from cited evidence; the site maintainer is never scored
-- Teachers: monthly spotlights celebrating percussion teachers, small schools first, permission-gated
+- Writers Worth Knowing: percussion writers worth knowing, links to their work
+- Directory: who writes marching percussion books, Director Fit Score to help directors find the right match
+- Teachers: monthly spotlights celebrating percussion teachers, small schools first
 - Resources: Marching Arts Education, Halftime Magazine, Vic Firth/Zildjian Education, PAS, Music for All, Tapspace, WGI, DCI
-- Arranging: custom battery and front ensemble books for schools (quiet page, /write-with-us)
+- Arranging: custom battery and front ensemble books for schools
 
-## About the maintainer
+## About the creator
 Mark Saenz is the Instrumental Music Facilitator for El Paso Independent School District and an adjunct percussion professor at UTEP, and plays in the El Paso Symphony Orchestra percussion section. He holds Bachelor's and Master's degrees in Music Education from New Mexico State University.
 
 ## Links
