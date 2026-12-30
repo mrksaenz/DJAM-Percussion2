@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { CONTACT_EMAIL } from "@/lib/contact";
 import { writers } from "@/lib/writers";
 
 // Field-green footer. Arranging lives here, quiet, one row — the shop in
@@ -32,7 +31,7 @@ export function Footer() {
                 href="/write-with-us"
                 className="font-semibold text-tape underline decoration-brass underline-offset-4 hover:decoration-tape"
               >
-                We also write for schools →
+                See the arranging page →
               </Link>
             </p>
           </div>
@@ -61,9 +60,9 @@ export function Footer() {
         </div>
         <p className="mt-10 font-mono text-[0.68rem] uppercase tracking-[0.16em] text-tape/55">
           Percussion Writing · Created by Mark Saenz ·{" "}
-          <a href={`mailto:${CONTACT_EMAIL}`} className="underline-offset-4 hover:underline">
-            {CONTACT_EMAIL}
-          </a>
+          <Link href="/write-with-us#contact" className="underline-offset-4 hover:underline">
+            Contact
+          </Link>
         </p>
       </div>
       <div

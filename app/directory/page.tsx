@@ -29,7 +29,9 @@ export default function DirectoryPage() {
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-steel">
             Great people and shops writing books for school bands. Find the
-            right fit for your program.{" "}
+            right fit for your program. Scores are rolling out entry by
+            entry — the first featured entry is below, more are on the
+            way.{" "}
             <Link
               href="/directory/how-we-score"
               className="font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"

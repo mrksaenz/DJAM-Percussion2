@@ -81,7 +81,10 @@ export default function HowWeScorePage() {
               A lower score usually just means a book asks more of your
               program. For the right band, that might be exactly right.
             </p>
-            <p>Every score shows its reasons. Judge for yourself.</p>
+            <p>
+              Scores are rolling out entry by entry, and every score shows
+              its reasons. Judge for yourself.
+            </p>
           </div>
 
           <p className="mt-10">
