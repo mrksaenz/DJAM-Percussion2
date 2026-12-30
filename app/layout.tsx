@@ -28,7 +28,7 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.percussionwriting.com"),
   title: {
-    default: "Percussion Writing — Great Beats. Great Teachers.",
+    default: "Percussion Writing — Great percussion writing deserves an audience",
     template: "%s | Percussion Writing",
   },
   description:
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://www.percussionwriting.com/",
     siteName: "Percussion Writing",
-    title: "Percussion Writing — Great Beats. Great Teachers.",
+    title: "Percussion Writing — Great percussion writing deserves an audience",
     description:
       "Celebrating the people who write marching percussion — and the teachers who bring it to life.",
     images: [
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Percussion Writing — Great Beats. Great Teachers.",
+    title: "Percussion Writing — Great percussion writing deserves an audience",
     description:
       "Writers worth knowing, guides for directors, teachers worth celebrating.",
     images: ["/photo-brass-bell.jpg"],

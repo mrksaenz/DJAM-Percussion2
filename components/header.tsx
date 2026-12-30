@@ -21,7 +21,7 @@ export function Header() {
             Writing
           </span>
           <span className="mt-1 block font-mono text-[0.62rem] uppercase tracking-[0.18em] text-steel">
-            Est. El Paso, TX
+            For band directors
           </span>
         </Link>
         <nav aria-label="Site" className="hidden items-center gap-7 md:flex">

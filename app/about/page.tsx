@@ -9,7 +9,7 @@ import { maintainer, writers } from "@/lib/writers";
 export const metadata: Metadata = {
   title: "About — Why This Site Exists",
   description:
-    "Percussion Writing celebrates the people who write marching percussion and the teachers who bring it to life. Kept by Mark Saenz in El Paso, Texas.",
+    "Percussion Writing celebrates the people who write marching percussion and the teachers who bring it to life. Kept by Mark Saenz.",
   alternates: { canonical: "/about" },
 };
 
@@ -125,7 +125,6 @@ export default function AboutPage() {
                   sizes="20rem"
                   className="photo-grade object-cover"
                 />
-                <span className="tape-label absolute left-3 top-3">El Paso, TX</span>
               </div>
             </figure>
             <div>

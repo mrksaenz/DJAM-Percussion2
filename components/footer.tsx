@@ -20,11 +20,11 @@ export function Footer() {
         <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
           <div className="max-w-sm">
             <p className="font-serif text-2xl italic leading-snug">
-              Great beats. Great teachers.
+              Great Beats. Great Teachers.
             </p>
             <p className="mt-3 text-sm leading-6 text-tape/75">
-              A field guide for band directors, kept by Mark Saenz in El
-              Paso, Texas. Writers and teachers first.
+              A field guide for band directors everywhere. Writers and
+              teachers first.
             </p>
             <p className="mt-4 text-sm text-tape/75">
               Looking for an arranger?{" "}
@@ -60,7 +60,7 @@ export function Footer() {
           </nav>
         </div>
         <p className="mt-10 font-mono text-[0.68rem] uppercase tracking-[0.16em] text-tape/55">
-          Percussion Writing · El Paso, TX ·{" "}
+          Percussion Writing ·{" "}
           <a href={`mailto:${CONTACT_EMAIL}`} className="underline-offset-4 hover:underline">
             {CONTACT_EMAIL}
           </a>

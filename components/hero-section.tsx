@@ -23,12 +23,10 @@ export function HeroSection() {
       </div>
       <div className="relative mx-auto max-w-6xl px-5 pb-16 pt-14 sm:px-6 lg:px-8 lg:pb-24 lg:pt-20">
         <p className="font-mono text-[0.72rem] uppercase tracking-[0.22em] text-tape/85">
-          A field guide for band directors — El Paso, TX
+          Writers Worth Knowing
         </p>
-        <h1 className="mt-5 font-display text-[clamp(2.9rem,11vw,6.5rem)] font-black uppercase leading-[0.92] tracking-tight">
-          Great beats.
-          <br />
-          Great teachers.
+        <h1 className="mt-5 max-w-4xl font-display text-[clamp(2.6rem,8vw,5.2rem)] font-black leading-[0.98] tracking-tight">
+          Great percussion writing deserves an audience.
         </h1>
         <p className="mt-6 max-w-xl font-serif text-xl italic leading-8 text-tape/95 sm:text-2xl sm:leading-9">
           Celebrating the people who write marching percussion — and the
@@ -49,7 +47,7 @@ export function HeroSection() {
           </Link>
         </p>
         <span className="tape-label mt-12" style={{ transform: "rotate(1.5deg)" }}>
-          Writers Worth Knowing — 2027
+          A field guide for band directors
         </span>
       </div>
     </section>

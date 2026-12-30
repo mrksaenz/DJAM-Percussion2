@@ -35,15 +35,15 @@ export function LearnStartHereSection() {
         <div className="grid gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
           <div>
             <SectionLabel>No. 01 — Learn · Start here</SectionLabel>
-            <SectionTitle>What is a percussion book?</SectionTitle>
+            <SectionTitle>What is the mission of the website?</SectionTitle>
             <p className="mt-5 max-w-md font-serif text-xl leading-8 text-ink">
-              A marching percussion arrangement written for one specific
-              school and its wind book. Judged one way: is it appropriate
-              and effective for <em>that</em> band?
+              Showcase and curate the best writers for percussion in the
+              marching arts. Celebrate the craft, and the teachers behind
+              it.
             </p>
             <p className="mt-4 max-w-md leading-7 text-steel">
-              These guides teach you to judge any writer&apos;s book —
-              including ours — before you commit a season to it.
+              Education first: plain guides that help any band director,
+              anywhere, know what to look for.
             </p>
             <figure className="mt-8 max-w-md">
               <div className="relative aspect-[16/7] overflow-hidden border-[1.5px] border-ink">
