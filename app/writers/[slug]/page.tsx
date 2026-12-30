@@ -188,10 +188,10 @@ export default async function WriterFeaturePage({
               </Link>
               . Looking for a custom book?{" "}
               <Link
-                href="/write-with-us#contact"
+                href="/write-with-us"
                 className="font-semibold text-ink underline decoration-[#c08c2e]/35 underline-offset-4 transition hover:decoration-[#c08c2e]"
               >
-                Get a quote
+                We also write for schools
               </Link>
               .
             </p>
