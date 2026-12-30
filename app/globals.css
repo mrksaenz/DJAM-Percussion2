@@ -4,6 +4,14 @@
 
 :root {
   color-scheme: light;
+  --paper: #f3ede1;
+  --paper-2: #e9dfcc;
+  --ink: #171410;
+  --field: #1e3a2e;
+  --rosewood: #7a3b26;
+  --brass: #b98a2f;
+  --tape: #fffdf6;
+  --line: rgba(23, 20, 16, 0.13);
 }
 
 html {
@@ -11,51 +19,94 @@ html {
 }
 
 body {
-  background:
-    radial-gradient(circle at top left, rgba(255, 255, 255, 0.95), rgba(247, 245, 238, 0.92) 32%, rgba(238, 234, 224, 0.9) 65%, rgba(229, 236, 230, 0.85) 100%);
-  color: #111111;
-  font-family: var(--font-sans), sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
 }
 
 ::selection {
-  background: #111111;
-  color: #f5f4ef;
+  background: var(--field);
+  color: var(--tape);
 }
 
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  background:
-    radial-gradient(circle at 12% 16%, rgba(255, 196, 107, 0.22), transparent 28%),
-    radial-gradient(circle at 84% 18%, rgba(88, 141, 102, 0.16), transparent 24%),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.38), rgba(255, 255, 255, 0.08));
-  z-index: -2;
+/* Five hairlines, like a staff. Section divider, once per page area —
+   not wallpaper. */
+.staff-lines {
+  height: 30px;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    var(--line) 0,
+    var(--line) 1px,
+    transparent 1px,
+    transparent 7px
+  );
 }
 
-body::after {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  background-image:
-    linear-gradient(rgba(17, 17, 17, 0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(17, 17, 17, 0.025) 1px, transparent 1px);
-  background-size: 32px 32px;
-  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.28), transparent 40%);
-  z-index: -1;
+.staff-lines-light {
+  height: 30px;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 253, 246, 0.22) 0,
+    rgba(255, 253, 246, 0.22) 1px,
+    transparent 1px,
+    transparent 7px
+  );
 }
 
-.section-sheen {
-  position: relative;
+/* Yard-line tape label over a photo corner. Slightly imperfect on purpose. */
+.tape-label {
+  display: inline-block;
+  background: var(--tape);
+  color: var(--ink);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.6rem;
+  transform: rotate(-2deg);
 }
 
-.section-sheen::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.22), transparent 30%);
-  mix-blend-mode: screen;
+/* Real photos, one consistent grade. */
+.photo-grade {
+  filter: saturate(0.88) contrast(1.05);
+}
+
+/* Oversized outline numeral behind a section (scores, guide numbers). */
+.outline-numeral {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(23, 20, 16, 0.18);
+}
+
+.outline-numeral-light {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(255, 253, 246, 0.25);
+}
+
+/* Footer names band. Slow, pauses on hover, off for reduced motion. */
+@keyframes names-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.names-marquee {
+  animation: names-marquee 60s linear infinite;
+}
+
+.names-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .names-marquee {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
 }

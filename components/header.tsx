@@ -1,58 +1,50 @@
 import Link from "next/link";
 
+// Education first, shop last (Dec 28, 2026): Learn leads, Arranging is a
+// quiet footer link, and there is no quote button in the header.
 const navigationItems = [
+  { label: "Learn", href: "/learn" },
   { label: "Writers", href: "/writers" },
   { label: "Directory", href: "/directory" },
-  { label: "Learn", href: "/learn" },
-  { label: "Insights", href: "/insights" },
-  { label: "Write With Us", href: "/write-with-us" },
+  { label: "Teachers", href: "/teachers" },
   { label: "About", href: "/about" },
 ];
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-50 border-b border-black/5 bg-white/68 backdrop-blur-xl">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-6 py-4 lg:px-8">
-        <Link href="/" className="flex items-center gap-3 text-ink">
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-black/10 bg-white/80 text-xs font-bold tracking-[0.2em] shadow-card">
-            PW
+    <header className="sticky top-0 z-50 border-b-[1.5px] border-ink bg-paper">
+      <div className="mx-auto flex max-w-6xl items-end justify-between gap-4 px-5 py-4 sm:px-6 lg:px-8">
+        <Link href="/" className="shrink-0 text-ink">
+          <span className="block font-display text-lg font-extrabold uppercase leading-[0.95] tracking-tight sm:text-xl">
+            Percussion
+            <br />
+            Writing
           </span>
-          <span className="leading-tight">
-            <span className="block text-sm font-semibold tracking-[0.22em] uppercase">
-              Percussion Writing
-            </span>
-            <span className="block text-[0.65rem] font-medium tracking-[0.14em] text-steel">
-              by Mark Saenz
-            </span>
+          <span className="mt-1 block font-mono text-[0.62rem] uppercase tracking-[0.18em] text-steel">
+            For band directors
           </span>
         </Link>
-        <nav className="hidden items-center gap-7 lg:flex">
+        <nav aria-label="Site" className="hidden items-center gap-7 md:flex">
           {navigationItems.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="whitespace-nowrap text-sm font-medium text-steel transition-colors hover:text-ink"
+              className="whitespace-nowrap font-mono text-[0.8rem] font-medium uppercase tracking-[0.14em] text-ink underline-offset-4 transition-colors hover:text-rosewood hover:underline"
             >
               {item.label}
             </Link>
           ))}
         </nav>
-        <Link
-          href="/write-with-us#contact"
-          className="shrink-0 rounded-full border border-[#d7b26d] bg-[#f6ecda] px-4 py-2 text-sm font-semibold text-ink transition hover:border-[#c08c2e] hover:bg-[#efddb8]"
-        >
-          Get a quote
-        </Link>
       </div>
       <nav
         aria-label="Site"
-        className="mx-auto flex max-w-6xl flex-wrap gap-x-5 gap-y-1 px-6 pb-3 lg:hidden"
+        className="mx-auto flex max-w-6xl flex-wrap gap-x-5 gap-y-1 px-5 pb-3 sm:px-6 md:hidden"
       >
         {navigationItems.map((item) => (
           <Link
             key={item.href}
             href={item.href}
-            className="whitespace-nowrap py-1 text-sm font-medium text-steel transition-colors hover:text-ink"
+            className="whitespace-nowrap py-2.5 font-mono text-[0.78rem] font-medium uppercase tracking-[0.14em] text-ink"
           >
             {item.label}
           </Link>

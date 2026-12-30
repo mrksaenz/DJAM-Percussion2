@@ -1,47 +1,54 @@
 import Image from "next/image";
 import Link from "next/link";
 
+// Hero: Mark's front-ensemble photo (Drive library, Dec 28, 2026),
+// huge type, one text link. Photo is embedded in an SVG wrapper because
+// the GitHub connector push carries text only; swap for the plain JPG
+// when binary upload is available.
 export function HeroSection() {
   return (
-    <section className="px-6 pb-14 pt-12 lg:px-8 lg:pb-20 lg:pt-16">
-      <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2.5rem] border border-black/5 shadow-card ring-1 ring-white/25">
-        <div className="absolute inset-0">
-          <Image
-            src="/photo-brass-bell.jpg"
-            alt="Marching band brass bell reflecting the field"
-            fill
-            priority
-            className="object-cover object-center"
-          />
-          <div className="absolute inset-0 bg-[linear-gradient(110deg,rgba(10,10,10,0.8),rgba(10,10,10,0.5)_45%,rgba(10,10,10,0.34)_70%,rgba(245,241,232,0.34)_100%)]" />
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_78%_24%,rgba(255,201,127,0.34),transparent_18%),radial-gradient(circle_at_22%_18%,rgba(63,112,76,0.18),transparent_24%)]" />
-        </div>
-        <div className="relative p-8 sm:p-10 lg:p-12">
-          <p className="inline-flex rounded-full border border-[#d5b57a] bg-[#f8efdf] px-4 py-2 text-xs font-semibold uppercase tracking-[0.28em] text-[#7e5a1f]">
-            Writers Worth Knowing
-          </p>
-          <h1 className="mt-6 max-w-4xl text-4xl font-extrabold tracking-[-0.05em] text-white sm:text-6xl lg:text-[4.6rem] lg:leading-[1.02]">
-            Great percussion writing deserves an audience.
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-8 text-white sm:text-xl">
-            A directory of marching &amp; indoor percussion writers worth
-            knowing.
-          </p>
-          <div className="mt-10 flex flex-col gap-4 sm:flex-row">
-            <Link
-              href="/writers"
-              className="inline-flex items-center justify-center rounded-full bg-ink px-7 py-3 text-sm font-semibold text-white shadow-[0_14px_30px_rgba(17,17,17,0.22)] transition hover:bg-black"
-            >
-              Meet the writers
-            </Link>
-            <Link
-              href="/write-with-us"
-              className="inline-flex items-center justify-center rounded-full border border-white/25 bg-white/10 px-7 py-3 text-sm font-semibold text-white transition hover:border-white/50 hover:bg-white/20"
-            >
-              Need a book written?
-            </Link>
-          </div>
-        </div>
+    <section className="relative overflow-hidden bg-field text-tape">
+      <div className="absolute inset-0">
+        <Image
+          src="/images/hero-front-ensemble.svg"
+          alt="Front ensemble set up in an arena"
+          fill
+          priority
+          sizes="100vw"
+          unoptimized
+          className="photo-grade object-cover object-[68%_center]"
+        />
+        <div className="absolute inset-0 bg-field/55" />
+        <div className="absolute inset-0 bg-[linear-gradient(100deg,rgba(23,20,16,0.72),rgba(23,20,16,0.28)_55%,rgba(23,20,16,0.05))]" />
+      </div>
+      <div className="relative mx-auto max-w-6xl px-5 pb-16 pt-14 sm:px-6 lg:px-8 lg:pb-24 lg:pt-20">
+        <p className="font-mono text-[0.72rem] uppercase tracking-[0.22em] text-tape/85">
+          Writers Worth Knowing
+        </p>
+        <h1 className="mt-5 max-w-4xl font-display text-[clamp(2.6rem,8vw,5.2rem)] font-black leading-[0.98] tracking-tight">
+          Great percussion writing deserves an audience.
+        </h1>
+        <p className="mt-6 max-w-xl font-serif text-xl italic leading-8 text-tape/95 sm:text-2xl sm:leading-9">
+          Celebrating the people who write marching percussion — and the
+          teachers who bring it to life.
+        </p>
+        <p className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
+          <Link
+            href="/learn"
+            className="py-1 font-mono text-[0.85rem] font-medium uppercase tracking-[0.16em] text-tape underline decoration-brass decoration-2 underline-offset-8 transition hover:decoration-tape"
+          >
+            Start with Learn →
+          </Link>
+          <Link
+            href="/writers"
+            className="py-1 font-mono text-[0.85rem] font-medium uppercase tracking-[0.16em] text-tape/85 underline decoration-tape/40 underline-offset-8 transition hover:text-tape hover:decoration-tape"
+          >
+            Meet the writers
+          </Link>
+        </p>
+        <span className="tape-label mt-12" style={{ transform: "rotate(1.5deg)" }}>
+          A field guide for band directors
+        </span>
       </div>
     </section>
   );

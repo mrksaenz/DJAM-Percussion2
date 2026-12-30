@@ -191,3 +191,16 @@ export function formatFeatureDate(iso: string): string {
     year: "numeric",
   });
 }
+
+// Mark is part of these people, not a secret behind them (Dec 28, 2026):
+// listed among the writers as maintainer/writer so visitors see everybody
+// and find someone. He is never featured, dated, or scored on his own site.
+export const maintainer = {
+  name: "Mark Saenz",
+  descriptor:
+    "Creator of percussionwriting.com",
+  region: "El Paso, Texas",
+  specialties: ["battery", "front-ensemble"] as WriterSpecialty[],
+  aboutHref: "/about",
+  arrangingHref: "/write-with-us",
+};

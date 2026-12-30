@@ -1,16 +1,22 @@
 # Percussion Writing
 
-> Percussion Writing is the marching percussion arranging business of Mark Saenz: custom battery and front ensemble books for school programs at every level, written in collaboration with the band director.
+> Percussion Writing is an education-first hub for marching percussion: writers worth knowing, a directory of who writes marching percussion books (scored on fit and transparency from cited evidence), guides for band directors on what to look for in a great book, and teacher spotlights. Kept by Mark Saenz, a percussion writer and educator who also writes custom books for schools.
 
-## About
-Mark Saenz is the Instrumental Music Facilitator for El Paso Independent School District and an adjunct percussion professor at UTEP, and plays in the El Paso Symphony Orchestra percussion section. He holds Bachelor's and Master's degrees in Music Education from New Mexico State University and was Director of Bands at Coronado High School in El Paso.
+## What is here
+- Learn: guides on judging a percussion book — pedagogy (sticking, skill progression, readability, balance) and design (musicality, pacing, electronics)
+- Writers Worth Knowing: percussion writers worth knowing, links to their work; features only with each writer's permission
+- Directory: who writes marching percussion books, Director Fit Score from cited evidence; the site maintainer is never scored
+- Teachers: monthly spotlights celebrating percussion teachers, small schools first, permission-gated
+- Resources: Marching Arts Education, Halftime Magazine, Vic Firth/Zildjian Education, PAS, Music for All, Tapspace, WGI, DCI
+- Arranging: custom battery and front ensemble books for schools (quiet page, /write-with-us)
 
-## What is offered
-- Custom marching battery and front ensemble writing
-- Programs from middle school to competitive finalists
-- A teacher-first process: clear orchestration, educational value, and writing shaped around the ensemble's voice
+## About the maintainer
+Mark Saenz is the Instrumental Music Facilitator for El Paso Independent School District and an adjunct percussion professor at UTEP, and plays in the El Paso Symphony Orchestra percussion section. He holds Bachelor's and Master's degrees in Music Education from New Mexico State University.
 
 ## Links
 - Home: https://www.percussionwriting.com/
+- Learn: https://www.percussionwriting.com/learn
+- Writers: https://www.percussionwriting.com/writers
+- Directory: https://www.percussionwriting.com/directory
+- Teachers: https://www.percussionwriting.com/teachers
 - Sitemap: https://www.percussionwriting.com/sitemap.xml
-- Contact: use the form at https://www.percussionwriting.com/write-with-us#contact

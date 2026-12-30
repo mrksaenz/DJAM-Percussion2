@@ -11,7 +11,7 @@ import { SiteBackdrop } from "@/components/site-backdrop";
 import { TailoredSection } from "@/components/tailored-section";
 
 export const metadata: Metadata = {
-  title: "Custom Marching Percussion Arranging for Schools",
+  title: "Arranging — Custom Marching Percussion Books for Schools",
   description:
     "Custom battery and front ensemble books by Mark Saenz, a Texas percussion arranger and educator with 25+ years of writing experience. Hear real books, see real scores, and request a quote.",
   alternates: { canonical: "/write-with-us" },
@@ -25,14 +25,15 @@ export default function WriteWithUsPage() {
       <section className="px-6 pb-4 pt-16 lg:px-8 lg:pt-24">
         <div className="mx-auto max-w-6xl">
           <p className="text-sm font-semibold uppercase tracking-[0.24em] text-steel">
-            Write with us
+            Arranging
           </p>
           <h1 className="mt-4 max-w-4xl text-4xl font-bold tracking-[-0.05em] text-ink sm:text-5xl">
             Custom percussion books, written for your students.
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-steel">
-            Alongside researching great percussion writing, we write for
-            schools too. 25+ years of custom battery and front
+            This site celebrates all writers. We write too — here's that
+            page, and we never score ourselves in the directory. 25+ years
+            of custom battery and front
             ensemble arranging, tailored to your personnel, your show, and
             your season. Not sure we&apos;re your fit?{" "}
             <Link
