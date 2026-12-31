@@ -172,11 +172,10 @@ export function WritersSection() {
 
 /** No. 03 — Directory preview. Dark scoreboard section, honest score. */
 export function DirectoryPreviewSection() {
-  const featured =
-    directoryEntries.find((entry) => entry.featured && entry.score) ??
-    directoryEntries[0];
-  const total = featured.score?.reduce((sum, c) => sum + c.score, 0);
-  const others = directoryEntries.filter((entry) => entry.slug !== featured.slug);
+  const featuredEntries = directoryEntries.filter(
+    (entry) => entry.featured && entry.score,
+  );
+  const others = directoryEntries.filter((entry) => !entry.featured);
 
   return (
     <section className="relative overflow-hidden bg-field px-5 py-14 text-tape sm:px-6 lg:px-8 lg:py-20">
@@ -198,44 +197,54 @@ export function DirectoryPreviewSection() {
           </Link>
         </p>
         <div className="mt-12 grid gap-10 lg:grid-cols-[1.3fr_1fr] lg:gap-16">
-          <article className="relative border-[1.5px] border-tape/70 p-6 sm:p-8">
-            {total !== undefined ? (
-              <span
-                aria-hidden="true"
-                className="outline-numeral-light pointer-events-none absolute -top-4 right-3 font-display text-8xl font-black leading-none"
-              >
-                {total}
-              </span>
-            ) : null}
-            <p className="font-mono text-[0.7rem] uppercase tracking-[0.18em] text-brass">
-              Featured entry
-            </p>
-            <h3 className="mt-3 font-serif text-3xl font-medium">
-              {featured.name}
-            </h3>
-            {total !== undefined ? (
-              <p className="mt-2 font-mono text-sm uppercase tracking-[0.16em] text-tape/85">
-                Director Fit Score{" "}
-                <span className="text-2xl font-medium text-tape">{total}</span>
-                /30
-              </p>
-            ) : null}
-            <p className="mt-4 leading-7 text-tape/85">{featured.offer}</p>
-            {featured.bestFor ? (
-              <p className="mt-4 leading-7 text-tape/85">
-                <span className="font-mono text-[0.7rem] uppercase tracking-[0.16em] text-brass">
-                  Best for{" "}
-                </span>
-                {featured.bestFor}
-              </p>
-            ) : null}
-            <Link
-              href={`/directory/${featured.slug}`}
-              className="mt-6 inline-flex py-1 font-mono text-[0.8rem] font-medium uppercase tracking-[0.14em] text-tape underline decoration-brass decoration-2 underline-offset-8 hover:decoration-tape"
-            >
-              Read the entry →
-            </Link>
-          </article>
+          <div className="grid gap-5 sm:grid-cols-2">
+            {featuredEntries.map((featured) => {
+              const total = featured.score?.reduce((sum, c) => sum + c.score, 0);
+              return (
+                <article
+                  key={featured.slug}
+                  className="relative border-[1.5px] border-tape/70 p-6 sm:p-8"
+                >
+                  {total !== undefined ? (
+                    <span
+                      aria-hidden="true"
+                      className="outline-numeral-light pointer-events-none absolute -top-4 right-3 font-display text-8xl font-black leading-none"
+                    >
+                      {total}
+                    </span>
+                  ) : null}
+                  <p className="font-mono text-[0.7rem] uppercase tracking-[0.18em] text-brass">
+                    Featured entry
+                  </p>
+                  <h3 className="mt-3 font-serif text-3xl font-medium">
+                    {featured.name}
+                  </h3>
+                  {total !== undefined ? (
+                    <p className="mt-2 font-mono text-sm uppercase tracking-[0.16em] text-tape/85">
+                      Director Fit Score{" "}
+                      <span className="text-2xl font-medium text-tape">{total}</span>
+                      /30
+                    </p>
+                  ) : null}
+                  <p className="mt-4 leading-7 text-tape/85">{featured.offer}</p>
+                  {featured.bestFor ? (
+                    <p className="mt-4 leading-7 text-tape/85">
+                      <span className="font-mono text-[0.7rem] uppercase tracking-[0.16em] text-brass">
+                        Best for{" "}
+                      </span>
+                      {featured.bestFor}
+                    </p>
+                  ) : null}
+                  <Link
+                    href={`/directory/${featured.slug}`}
+                    className="mt-6 inline-flex py-1 font-mono text-[0.8rem] font-medium uppercase tracking-[0.14em] text-tape underline decoration-brass decoration-2 underline-offset-8 hover:decoration-tape"
+                  >
+                    Read the entry →
+                  </Link>
+                </article>
+              );
+            })}
+          </div>
           <div>
             <p className="font-mono text-[0.7rem] uppercase tracking-[0.18em] text-tape/70">
               Also in the directory
