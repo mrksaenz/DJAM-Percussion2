@@ -125,12 +125,74 @@ export const directoryEntries: DirectoryEntry[] = [
     siteLabel: "box-six.com",
     type: "Show company",
     specialties: ["Full percussion", "Indoor", "Electronics"],
-    levels: "All",
+    levels: "A / Open / World indoor; Beg/Int–Int/Adv marching",
     region: "National",
-    model: "Catalog-leased",
+    model: "Hybrid",
     offer:
-      "Marching band and indoor percussion show packages by John Mapes, Ian Grom, and team. Product pages list price, difficulty, instrumentation, and what's included.",
-    licensing: "Copyright permission required on shows using copyrighted material; stated per show.",
+      "Marching band and indoor percussion show packages by John Mapes, Ian Grom, and team, plus limited custom design. Product pages list price, difficulty, instrumentation, and what's included.",
+    licensing:
+      "Copyright permission required on shows using copyrighted material; stated per show. Who secures it is not publicly stated — confirm in writing.",
+    featured: true,
+    bestFor:
+      "A/Open/World indoor groups and Beg/Int–Int/Adv marching bands that want both difficulty versions in hand, circuit exclusivity, and prices listed before the first email.",
+    watchOutFor:
+      "One-season use, no refunds, standard two-synth MainStage rig. Notation files and adjustments cost extra (amounts by inquiry); copyright publisher fees sit on top of the listed price.",
+    score: [
+      {
+        name: "Fit to Your Band",
+        question: "Can this be shaped around my kids and instruments?",
+        score: 4,
+        evidence:
+          "Catalog plus limited custom, circuit exclusivity, reduced-winds parts made for your group. Notation files are a paid add-on.",
+        sourceLabel: "Box Six FAQ",
+        sourceUrl: "https://box-six.com/faq",
+      },
+      {
+        name: "Difficulty Dial",
+        question: "Can I turn difficulty up or down without rewriting it myself?",
+        score: 4,
+        evidence:
+          "Buy the higher level and the lower-level parts are free. Marching in Int/Adv and Beg/Int, winds graded 2–5.",
+        sourceLabel: "Box Six product pages",
+        sourceUrl: "https://box-six.com",
+      },
+      {
+        name: "Electronics Load",
+        question: "What does this cost in gear, staff time, and show-day risk?",
+        score: 3,
+        evidence:
+          "Two synths standard, MainStage files and click tracks included. No no-synth fallback publicly stated.",
+        sourceLabel: "Box Six FAQ",
+        sourceUrl: "https://box-six.com/faq",
+      },
+      {
+        name: "Readability & Parts",
+        question: "Can my staff teach from these parts without fixing them?",
+        score: 4,
+        evidence:
+          "Perusal scores on request and an itemized package. No public sample parts — ask for the perusal.",
+        sourceLabel: "Box Six FAQ",
+        sourceUrl: "https://box-six.com/faq",
+      },
+      {
+        name: "Support & Revisions",
+        question: "What happens after I pay?",
+        score: 3,
+        evidence:
+          "48-hour inquiry response, adjustments for a fee, payment plans. No published revision policy.",
+        sourceLabel: "Box Six FAQ",
+        sourceUrl: "https://box-six.com/faq",
+      },
+      {
+        name: "Value & Price Transparency",
+        question: "Do I know the real cost before a sales call?",
+        score: 4,
+        evidence:
+          "Prices listed per show (indoor $1,100–$1,400 and marching $1,500–$1,800 examples), approximate copyright fees flagged per show. Notation and custom fees are inquire-only.",
+        sourceLabel: "Box Six product pages",
+        sourceUrl: "https://box-six.com",
+      },
+    ],
   },
   {
     slug: "tapspace",
