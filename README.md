@@ -23,4 +23,4 @@ npm run build
 
 ## Deployment
 
-The project is configured for Vercel with `next build` and `.next` output.
+The project is configured for Vercel with `next build` and `.next` output. Production deploys from `main`.
